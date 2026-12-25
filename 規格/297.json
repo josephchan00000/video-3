@@ -77,7 +77,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "A ball on a chair. Why won't anyone sit?"
   },
   {
    "t": [
@@ -91,7 +92,8 @@
    "y": [
     1363,
     1466
-   ]
+   ],
+   "en": "Neon Museum of Art. Opening night."
   },
   {
    "t": [
@@ -105,7 +107,8 @@
    "y": [
     1400,
     1503
-   ]
+   ],
+   "en": "It sits, and yet it is not seated."
   },
   {
    "t": [
@@ -119,7 +122,8 @@
    "y": [
     1405,
     1498
-   ]
+   ],
+   "en": "No. It is the chair that is being sat."
   },
   {
    "t": [
@@ -133,7 +137,8 @@
    "y": [
     1409,
     1494
-   ]
+   ],
+   "en": "Meta. Decentralized. Fuzz."
   },
   {
    "t": [
@@ -147,7 +152,8 @@
    "y": [
     1398,
     1499
-   ]
+   ],
+   "en": "It hasn't said a single word."
   },
   {
    "t": [
@@ -161,7 +167,8 @@
    "y": [
     1398,
     1499
-   ]
+   ],
+   "en": "So brave."
   },
   {
    "t": [
@@ -175,7 +182,8 @@
    "y": [
     1398,
     1499
-   ]
+   ],
+   "en": "Performance art!"
   },
   {
    "t": [
@@ -189,7 +197,8 @@
    "y": [
     1398,
     1499
-   ]
+   ],
+   "en": "There you are."
   },
   {
    "t": [
@@ -203,7 +212,8 @@
    "y": [
     1400,
     1503
-   ]
+   ],
+   "en": "He has returned it to life."
   },
   {
    "t": [
@@ -217,7 +227,8 @@
    "y": [
     1398,
     1499
-   ]
+   ],
+   "en": "Now that it's empty, it's even stronger."
   },
   {
    "t": [
@@ -228,7 +239,8 @@
    "need": 2.5,
    "words": 8,
    "text": "作品名稱：《來不及收》。／",
-   "y": null
+   "y": null,
+   "en": "Title: \"Didn't Get Around to Cleaning It Up\""
   }
  ],
  "labels": [
@@ -481,8 +493,13 @@
    54.04
   ]
  ],
- "ig": "霓虹美術館，開幕夜。\n展場正中間，一張椅子，一顆球。\n\n策展人：「它坐著，卻沒有坐下。」\n資深策展人：「不。是椅子，在被它坐。」\n策展人的策展人：「後設的、去中心化的、毛。」\n\n然後清潔組來了。\n\n你看展的時候，有沒有對著滅火器想很久？🧯\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #當代藝術 #看展",
+ "ig": "霓虹美術館，開幕夜。\n展場正中間，一張椅子，一顆球。\n\n策展人：「它坐著，卻沒有坐下。」\n資深策展人：「不。是椅子，在被它坐。」\n策展人的策展人：「後設的、去中心化的、毛。」\n\n然後清潔組來了。\n\n你看展的時候，有沒有對著滅火器想很久？🧯\n\nOpening night. One chair, one ball. \"It sits, and yet it is not seated.\" \"No. It is the chair that is being sat.\" Then the cleaner walks in 🧹 Ever stared at a fire extinguisher in a museum?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #當代藝術 #看展",
  "threads": "「它坐著，卻沒有坐下。」\n「不。是椅子，在被它坐。」\n「後設的、去中心化的、毛。」\n\n清潔組：「原來在這裡。」（拿走）\n\n你有沒有對著滅火器想很久過？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "a3e1e589d193c83c7d98e81a0cbea9c285c53a56",
+ "en": {
+  "title": "A ball on a chair. Why won't anyone sit?",
+  "ig": "Opening night. One chair, one ball. \"It sits, and yet it is not seated.\" \"No. It is the chair that is being sat.\" Then the cleaner walks in 🧹 Ever stared at a fire extinguisher in a museum?"
+ }
 }
