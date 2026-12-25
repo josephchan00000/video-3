@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "What if you pull the thread tight?"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1375,
     1488
-   ]
+   ],
+   "en": "One stitch is a blade of grass."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1376,
     1484
-   ]
+   ],
+   "en": "A hundred stitches, a riverbank."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1375,
     1485
-   ]
+   ],
+   "en": "Two people, two kinds of thread."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1375,
     1488
-   ]
+   ],
+   "en": "The ball is a knot."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1385,
     1475
-   ]
+   ],
+   "en": "Pull the thread, and they run."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1376,
     1484
-   ]
+   ],
+   "en": "The kite got a very long thread."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1385,
     1475
-   ]
+   ],
+   "en": "On the back, a whole afternoon."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1375,
     1487
-   ]
+   ],
+   "en": "Don't pull the loose end."
   }
  ],
  "labels": [],
@@ -223,8 +232,13 @@
    47.75
   ]
  ],
- "ig": "一針，是一根草。\n一百針，是一條河堤。\n兩個人，用兩種線。球，是一個結。\n\n線一拉緊，他們就跑起來。\n翻到背面，是一整個下午。\n\n線頭，不要拉。\n\n你最近一次慢慢做完一件事，是什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #刺繡 #河堤",
+ "ig": "一針，是一根草。\n一百針，是一條河堤。\n兩個人，用兩種線。球，是一個結。\n\n線一拉緊，他們就跑起來。\n翻到背面，是一整個下午。\n\n線頭，不要拉。\n\n你最近一次慢慢做完一件事，是什麼？\n\nOne stitch is a blade of grass, a hundred are a riverbank, and the ball is a knot. Pull the thread tight and they start running. 🪡 Just don't pull the loose end.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #刺繡 #河堤",
  "threads": "用針線繡一個河堤的下午，球是一個結。\n\n線一拉緊，他們就跑起來。\n\n看到線頭，你會忍住不拉嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "bfdb796a876e37870455c03882a3b6edd6e9355d",
+ "en": {
+  "title": "What if you pull the thread tight?",
+  "ig": "One stitch is a blade of grass, a hundred are a riverbank, and the ball is a knot. Pull the thread tight and they start running. 🪡 Just don't pull the loose end."
+ }
 }

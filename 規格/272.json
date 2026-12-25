@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "This challenge flew over seven courts"
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1379,
     1464
-   ]
+   ],
+   "en": "Someone folded a challenge into a plane"
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     376,
     487
-   ]
+   ],
+   "en": "and dropped it from the sky."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     375,
     485
-   ]
+   ],
+   "en": "Over the ice,"
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     375,
     488
-   ]
+   ],
+   "en": "over the desert,"
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     375,
     486
-   ]
+   ],
+   "en": "over the night market,"
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     375,
     486
-   ]
+   ],
+   "en": "through a thunderstorm,"
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     375,
     488
-   ]
+   ],
+   "en": "over the whole city,"
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     1365,
     1478
-   ]
+   ],
+   "en": "it landed at your feet."
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     365,
     478
-   ]
+   ],
+   "en": "Open it."
   },
   {
    "t": [
@@ -213,7 +223,8 @@
    "y": [
     359,
     482
-   ]
+   ],
+   "en": "There's only a time on it."
   }
  ],
  "labels": [],
@@ -255,8 +266,13 @@
    48.08
   ]
  ],
- "ig": "有人把挑戰書，折成了飛機✈️\n\n從天上，丟了下來。\n\n飛過冰原，飛過沙漠，\n飛過夜市，飛過一場雷雨，\n飛過整座城市。\n\n落在你腳邊。\n\n打開來。\n上面只有時間。\n\n傳給那個，你想約他打一場的人。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #紙飛機 #療癒",
+ "ig": "有人把挑戰書，折成了飛機✈️\n\n從天上，丟了下來。\n\n飛過冰原，飛過沙漠，\n飛過夜市，飛過一場雷雨，\n飛過整座城市。\n\n落在你腳邊。\n\n打開來。\n上面只有時間。\n\n傳給那個，你想約他打一場的人。\n\nSomeone folded a challenge into a paper plane and dropped it from the sky. Over the ice, the desert, the night market, a thunderstorm, the whole city, it landed at your feet. There's only a time on it. ✈️ Would you go?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #紙飛機 #療癒",
  "threads": "有人把挑戰書折成飛機，從天上丟了下來。\n\n飛過七座球場，落在你腳邊。\n\n打開來，上面只有時間。\n\n傳給那個，你想約他打一場的人。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "a420f23f9d9fceb15ff3791012f3844e997f02b3",
+ "en": {
+  "title": "This challenge flew over seven courts",
+  "ig": "Someone folded a challenge into a paper plane and dropped it from the sky. Over the ice, the desert, the night market, a thunderstorm, the whole city, it landed at your feet. There's only a time on it. ✈️ Would you go?"
+ }
 }
