@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "400 eyes. One eye test."
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1384,
     1479
-   ]
+   ],
+   "en": "Next. …All four of you?"
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1373,
     1490
-   ]
+   ],
+   "en": "Which way is the gap?"
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1371,
     1493
-   ]
+   ],
+   "en": "Right."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1371,
     1493
-   ]
+   ],
+   "en": "Up."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1371,
     1493
-   ]
+   ],
+   "en": "Good. Cover one eye."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1380,
     1484
-   ]
+   ],
+   "en": "…You meant keep one, right?"
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1371,
     1493
-   ]
+   ],
+   "en": "Last one. And this?"
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1371,
     1493
-   ]
+   ],
+   "en": "(400 eyes squinting)"
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     1371,
     1493
-   ]
+   ],
+   "en": "Better like this?"
   },
   {
    "t": [
@@ -209,7 +219,8 @@
    "y": [
     1371,
     1493
-   ]
+   ],
+   "en": "Or like this?"
   },
   {
    "t": [
@@ -223,7 +234,8 @@
    "y": [
     1371,
     1493
-   ]
+   ],
+   "en": "…Where's the ball?"
   }
  ],
  "labels": [],
@@ -265,8 +277,13 @@
    50.33
   ]
  ],
- "ig": "四位一起來驗光，加起來四百顆眼睛。\n\n最大的缺口，右邊。第二個，上面。全部答對。\n醫生說遮住一隻眼，他們遮了九十九隻。\n指到最小那個，四百顆一起瞇起來。\n\n眼睛這麼多，近視起來很可怕。\n\n你最小可以看到第幾排？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #視力檢查 #眼科",
+ "ig": "四位一起來驗光，加起來四百顆眼睛。\n\n最大的缺口，右邊。第二個，上面。全部答對。\n醫生說遮住一隻眼，他們遮了九十九隻。\n指到最小那個，四百顆一起瞇起來。\n\n眼睛這麼多，近視起來很可怕。\n\n你最小可以看到第幾排？\n\nFour patients, 400 eyes 👁️ The doctor says to cover one, so they cover 99 each. Then comes the smallest line, and all 400 squint at once.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #視力檢查 #眼科",
  "threads": "醫生：好，遮住一隻眼。\n\n他們一人遮了九十九隻。\n\n你上次驗光看到第幾排？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "29f6666e95d230a5cdbc4983ec3fdff0e1bfa0f6",
+ "en": {
+  "title": "400 eyes. One eye test.",
+  "ig": "Four patients, 400 eyes 👁️ The doctor says to cover one, so they cover 99 each. Then comes the smallest line, and all 400 squint at once."
+ }
 }
