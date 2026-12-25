@@ -77,7 +77,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "This ball looks out. So why is it in?"
   },
   {
    "t": [
@@ -91,7 +92,8 @@
    "y": [
     1360,
     1466
-   ]
+   ],
+   "en": "Case report: this ball was out."
   },
   {
    "t": [
@@ -105,7 +107,8 @@
    "y": [
     1365,
     1461
-   ]
+   ],
+   "en": "From the side, it's outside the line."
   },
   {
    "t": [
@@ -119,7 +122,8 @@
    "y": [
     296,
     1461
-   ]
+   ],
+   "en": "Now look from right above."
   },
   {
    "t": [
@@ -133,7 +137,8 @@
    "y": [
     1359,
     1467
-   ]
+   ],
+   "en": "The mark touches the line."
   },
   {
    "t": [
@@ -147,7 +152,8 @@
    "y": [
     1360,
     1466
-   ]
+   ],
+   "en": "Even one millimeter counts as in."
   },
   {
    "t": [
@@ -161,7 +167,8 @@
    "y": [
     1369,
     1457
-   ]
+   ],
+   "en": "Fast balls look farther out than they land."
   },
   {
    "t": [
@@ -175,7 +182,8 @@
    "y": [
     1365,
     1461
-   ]
+   ],
+   "en": "84% of the bad \"out\" calls were in."
   },
   {
    "t": [
@@ -189,7 +197,8 @@
    "y": [
     1365,
     1456
-   ]
+   ],
+   "en": "To see it right, look along the line."
   },
   {
    "t": [
@@ -203,7 +212,8 @@
    "y": [
     1375,
     1451
-   ]
+   ],
+   "en": "Put balls near the line. Guess, then check."
   },
   {
    "t": [
@@ -217,7 +227,8 @@
    "y": [
     780,
     1467
-   ]
+   ],
+   "en": "Case closed. It was in."
   }
  ],
  "labels": [
@@ -407,7 +418,7 @@
    52.54
   ]
  ],
- "ig": "這顆球看起來出界，其實是好球。\n\n只要球印碰到線，一公釐也算進。\n從旁邊看很容易看錯，要從正上方，或順著線看過去。\n\n有人查過職業大賽，喊錯的 83 球裡，84% 其實是界內。\n眼睛會把很快的球，看得比較遠。\n\n今天就練這個：把球放在線邊，先猜進還是出，再走過去看。\n\n你冤枉過幾球？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球規則 #網球教學",
+ "ig": "這顆球看起來出界，其實是好球。\n\n只要球印碰到線，一公釐也算進。\n從旁邊看很容易看錯，要從正上方，或順著線看過去。\n\n有人查過職業大賽，喊錯的 83 球裡，84% 其實是界內。\n眼睛會把很快的球，看得比較遠。\n\n今天就練這個：把球放在線邊，先猜進還是出，再走過去看。\n\n你冤枉過幾球？\n\nIt looks out, but it's in 🔍 If the mark touches the line, even by a millimeter, it counts. In one study of pro matches, 84% of wrong calls were balls that had actually landed in.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球規則 #網球教學",
  "threads": "這顆球看起來出界，其實是好球：球印碰到線一公釐，就算進。\n\n要看準，就順著線看過去。你冤枉過幾球？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -427,5 +438,10 @@
    "US Patent 10,004,948；Rod Cross, Hawk-Eye footprints 2014"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "21410b60dbd0cd31e80909048212adbe725455a0",
+ "en": {
+  "title": "This ball looks out. So why is it in?",
+  "ig": "It looks out, but it's in 🔍 If the mark touches the line, even by a millimeter, it counts. In one study of pro matches, 84% of wrong calls were balls that had actually landed in."
+ }
 }
