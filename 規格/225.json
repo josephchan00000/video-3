@@ -77,7 +77,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Late at the net? Know when to go"
   },
   {
    "t": [
@@ -91,7 +92,8 @@
    "y": [
     137,
     1467
-   ]
+   ],
+   "en": "Poaching is Red Light, Green Light."
   },
   {
    "t": [
@@ -105,7 +107,8 @@
    "y": [
     1359,
     1468
-   ]
+   ],
+   "en": "He's looking at you: don't move."
   },
   {
    "t": [
@@ -119,7 +122,8 @@
    "y": [
     1359,
     1468
-   ]
+   ],
+   "en": "Act natural."
   },
   {
    "t": [
@@ -133,7 +137,8 @@
    "y": [
     406,
     1462
-   ]
+   ],
+   "en": "Go too early, and he hits behind you."
   },
   {
    "t": [
@@ -147,7 +152,8 @@
    "y": [
     250,
     1458
-   ]
+   ],
+   "en": "When the ball bounces, he looks down at it."
   },
   {
    "t": [
@@ -161,7 +167,8 @@
    "y": [
     1365,
     1462
-   ]
+   ],
+   "en": "Bounce to hit: about half a second."
   },
   {
    "t": [
@@ -175,7 +182,8 @@
    "y": [
     1359,
     1462
-   ]
+   ],
+   "en": "Now. Go!"
   },
   {
    "t": [
@@ -189,7 +197,8 @@
    "y": [
     1369,
     1458
-   ]
+   ],
+   "en": "Run diagonally forward, not sideways."
   },
   {
    "t": [
@@ -203,7 +212,8 @@
    "y": [
     1372,
     1449
-   ]
+   ],
+   "en": "Practice just one thing: watch his head."
   },
   {
    "t": [
@@ -217,7 +227,8 @@
    "y": [
     1360,
     1467
-   ]
+   ],
+   "en": "Green light… red light!"
   },
   {
    "t": [
@@ -231,7 +242,8 @@
    "y": [
     1359,
     1468
-   ]
+   ],
+   "en": "…Did you just move?"
   }
  ],
  "labels": [
@@ -446,7 +458,7 @@
    46.46
   ]
  ],
- "ig": "搶網，就是玩木頭人。\n\n他看著你，不准動。\n球彈起來，他會低頭看球，就是現在，衝！\n\n落地到打到大約半秒，太早跑，他會改打你身後。\n要往前斜著衝，不是橫著跑。\n\n今天只練一件事：盯他的頭。\n\n雙打的時候，你比較敢搶網，還是等搭檔打？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #雙打",
+ "ig": "搶網，就是玩木頭人。\n\n他看著你，不准動。\n球彈起來，他會低頭看球，就是現在，衝！\n\n落地到打到大約半秒，太早跑，他會改打你身後。\n要往前斜著衝，不是橫著跑。\n\n今天只練一件事：盯他的頭。\n\n雙打的時候，你比較敢搶網，還是等搭檔打？\n\nPoaching at the net is Red Light, Green Light: freeze while he looks at you, and go when he looks down at the ball 🚦 That's about half a second.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #雙打",
  "threads": "搶網就是木頭人：他看你，不准動；他低頭看球，衝。\n\n太早跑會被打身後。你雙打敢搶網嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -470,5 +482,10 @@
    "Tennis.com「Poacher's Bible: Attack at an angle」"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "67c88dbfd6fbddfd79e136ad211aa03e26ed2f8c",
+ "en": {
+  "title": "Late at the net? Know when to go",
+  "ig": "Poaching at the net is Red Light, Green Light: freeze while he looks at you, and go when he looks down at the ball 🚦 That's about half a second."
+ }
 }
