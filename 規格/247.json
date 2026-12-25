@@ -3,12 +3,12 @@
  "series": "霓虹網球教室",
  "ep": 74,
  "color": "#00F0FF",
- "name": "來不及的時候_切就對了",
- "file": "影片/247_來不及的時候_切就對了.mp4",
- "cover": "首圖/247_來不及的時候_切就對了.jpg",
- "music": "音軌/247_來不及的時候_切就對了_音樂.m4a",
- "sfx": "音軌/247_來不及的時候_切就對了_音效.m4a",
- "key": "該切",
+ "name": "被逼到角落_別硬打切一顆",
+ "file": "影片/247_被逼到角落_別硬打切一顆.mp4",
+ "cover": "首圖/247_被逼到角落_別硬打切一顆.jpg",
+ "music": "音軌/247_被逼到角落_別硬打切一顆_音樂.m4a",
+ "sfx": "音軌/247_被逼到角落_別硬打切一顆_音效.m4a",
+ "key": "切一顆",
  "size": [
   1080,
   1920
@@ -65,11 +65,12 @@
    ],
    "need": 3.25,
    "words": 11,
-   "text": "被逼到角落／該抽還是該切？",
+   "text": "被逼到角落／別硬打，切一顆",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Stuck in the corner? Don't smash. Slice."
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1381,
     1482
-   ]
+   ],
+   "en": "Emergency: you're stuck in the corner."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1376,
     1484
-   ]
+   ],
+   "en": "Don't try to blast it."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1376,
     1487
-   ]
+   ],
+   "en": "Please follow the signs."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1376,
     1484
-   ]
+   ],
+   "en": "One: open the racket face a little."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1381,
     1479
-   ]
+   ],
+   "en": "Two: slice down through it, high to low."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1376,
     1487
-   ]
+   ],
+   "en": "The ball floats"
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1376,
     1484
-   ]
+   ],
+   "en": "and buys you almost half a second."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1376,
     1484
-   ]
+   ],
+   "en": "Use it to get back to the middle."
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     1392,
     1468
-   ]
+   ],
+   "en": "Today: ten balls, all slices."
   },
   {
    "t": [
@@ -209,7 +219,8 @@
    "y": [
     1381,
     1482
-   ]
+   ],
+   "en": "\"Please remain calm and slice.\""
   }
  ],
  "labels": [
@@ -281,7 +292,7 @@
    45.96
   ]
  ],
- "ig": "緊急狀況：被逼到角落。這時候，不要硬抽。\n\n① 拍面打開一點\n② 從高往低，切過去\n③ 球用飄的，替你多買將近半秒\n④ 這半秒，走回中間\n\n今天就練：十球，全部用切的。\n\n請保持冷靜，切球。\n\n你被拉到最旁邊的時候，會切、會抽，還是直接放棄？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #切球",
+ "ig": "緊急狀況：被逼到角落。這時候，不要硬抽。\n\n① 拍面打開一點\n② 從高往低，切過去\n③ 球用飄的，替你多買將近半秒\n④ 這半秒，走回中間\n\n今天就練：十球，全部用切的。\n\n請保持冷靜，切球。\n\n你被拉到最旁邊的時候，會切、會抽，還是直接放棄？\n\nEmergency: pulled into the corner 🚨 Don't blast it. Open the racket face, slice from high to low, and the floating ball buys you almost half a second to get back to the middle. Please remain calm.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #切球",
  "threads": "被逼到角落，硬抽常常是送分。\n\n切一顆慢慢飄過去，多買將近半秒，走回中間。\n\n你是切派還是抽派？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -297,5 +308,10 @@
    "一般切球教學共同講法（TennisPlayer.net〈One Hand Backhand Slice〉）"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "31c445bb2a7ff6648c3e888d96092080800a11b7",
+ "en": {
+  "title": "Stuck in the corner? Don't smash. Slice.",
+  "ig": "Emergency: pulled into the corner 🚨 Don't blast it. Open the racket face, slice from high to low, and the floating ball buys you almost half a second to get back to the middle. Please remain calm."
+ }
 }

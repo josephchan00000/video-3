@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "He only says one word. What does it mean?"
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1383,
     1469
-   ]
+   ],
+   "en": "He watches tennis and says one word."
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     1131,
     1400
-   ]
+   ],
+   "en": "Wow."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1131,
     1400
-   ]
+   ],
+   "en": "Wow."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     1361,
     1493
-   ]
+   ],
+   "en": "Used to be 3-ply."
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     1361,
     1491
-   ]
+   ],
+   "en": "Now, 4-ply."
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     1122,
     1409
-   ]
+   ],
+   "en": "Wow."
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     1383,
     1468
-   ]
+   ],
+   "en": "\"Can you say anything else?\""
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     1131,
     1400
-   ]
+   ],
+   "en": "Wow."
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     1383,
     1468
-   ]
+   ],
+   "en": "His \"wow\" has seventeen meanings."
   },
   {
    "t": [
@@ -213,7 +223,8 @@
    "y": [
     1383,
     1468
-   ]
+   ],
+   "en": "Nobody has ever heard number seventeen."
   },
   {
    "t": [
@@ -227,7 +238,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "Championship point."
   },
   {
    "t": [
@@ -241,7 +253,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "He said nothing."
   },
   {
    "t": [
@@ -255,7 +268,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "Champ, say a few words."
   },
   {
    "t": [
@@ -269,7 +283,8 @@
    "y": [
     1259,
     1500
-   ]
+   ],
+   "en": "…Wow."
   },
   {
    "t": [
@@ -283,7 +298,8 @@
    "y": [
     1137,
     1394
-   ]
+   ],
+   "en": "…Wow."
   }
  ],
  "labels": [
@@ -498,8 +514,13 @@
    54.83
   ]
  ],
- "ig": "他看球，只會說一個字。\n\n好球：哇。\n球打爆轉播的攝影機：哇。（那台，很貴。）\n衛生紙廣告：哇。（科技。）\n「你能不能說點別的？」：哇。（不能。）\n\n他的哇，有十七種意思。\n第十七種，沒有人聽過。\n……直到冠軍拿起麥克風。\n\n你朋友裡面，誰是只會說「哇」的那一個？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應影片 #看球",
+ "ig": "他看球，只會說一個字。\n\n好球：哇。\n球打爆轉播的攝影機：哇。（那台，很貴。）\n衛生紙廣告：哇。（科技。）\n「你能不能說點別的？」：哇。（不能。）\n\n他的哇，有十七種意思。\n第十七種，沒有人聽過。\n……直到冠軍拿起麥克風。\n\n你朋友裡面，誰是只會說「哇」的那一個？\n\nHe watches tennis and says one word: wow. It has seventeen meanings: nice shot, that was expensive, no… Nobody has ever heard number seventeen 🐯 Then the champion picks up the microphone.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應影片 #看球",
  "threads": "他看球只會說「哇」。\n\n好球，哇。\n攝影機被打爆，哇。（那台，很貴。）\n「你能不能說點別的？」哇。（不能。）\n\n你們群組裡，誰是只會說「哇」的那個？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "31c445bb2a7ff6648c3e888d96092080800a11b7",
+ "en": {
+  "title": "He only says one word. What does it mean?",
+  "ig": "He watches tennis and says one word: wow. It has seventeen meanings: nice shot, that was expensive, no… Nobody has ever heard number seventeen 🐯 Then the champion picks up the microphone."
+ }
 }
