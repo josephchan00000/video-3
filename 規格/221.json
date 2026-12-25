@@ -65,7 +65,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Through the keyhole: why won't he open?"
   },
   {
    "t": [
@@ -79,7 +80,8 @@
    "y": [
     1387,
     1484
-   ]
+   ],
+   "en": "Outside the door, someone stands."
   },
   {
    "t": [
@@ -93,7 +95,8 @@
    "y": [
     1384,
     1488
-   ]
+   ],
+   "en": "Every day, it's the same person."
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "y": [
     1331,
     1540
-   ]
+   ],
+   "en": "Someone brings lunch. He takes it."
   },
   {
    "t": [
@@ -121,7 +125,8 @@
    "y": [
     1331,
     1540
-   ]
+   ],
+   "en": "Someone brings an umbrella. He takes it."
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "y": [
     1384,
     1488
-   ]
+   ],
+   "en": "The door stays shut."
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "y": [
     1384,
     1488
-   ]
+   ],
+   "en": "(I gave it a little push)"
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "y": [
     1384,
     1488
-   ]
+   ],
+   "en": "He turned around."
   },
   {
    "t": [
@@ -177,7 +185,8 @@
    "y": [
     1384,
     1488
-   ]
+   ],
+   "en": "Not today, either."
   }
  ],
  "labels": [],
@@ -219,8 +228,13 @@
    48.67
   ]
  ],
- "ig": "鑰匙孔外面，每天站著同一個人。\n\n有人遞便當，他收下。\n有人遞傘，他也收下。\n門，還是不開。\n\n有一天晚上我輕輕推了一下，他回頭了。\n\n你覺得門後面關著的，是什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #霓虹社區 #守門人",
+ "ig": "鑰匙孔外面，每天站著同一個人。\n\n有人遞便當，他收下。\n有人遞傘，他也收下。\n門，還是不開。\n\n有一天晚上我輕輕推了一下，他回頭了。\n\n你覺得門後面關著的，是什麼？\n\nThrough the keyhole, the same person stands outside every day. He takes the lunch. He takes the umbrella. The door stays shut 🗝️ What do you think is behind it?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #霓虹社區 #守門人",
  "threads": "鑰匙孔外面每天站著同一個人。\n\n便當收下，傘也收下，門就是不開。\n\n你覺得門後面關著的是什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "94f6f5aafda80e164f45a7c3c92d9cfc289e35a6",
+ "en": {
+  "title": "Through the keyhole: why won't he open?",
+  "ig": "Through the keyhole, the same person stands outside every day. He takes the lunch. He takes the umbrella. The door stays shut 🗝️ What do you think is behind it?"
+ }
 }

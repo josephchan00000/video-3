@@ -3,12 +3,12 @@
  "series": "霓虹網球教室",
  "ep": 72,
  "color": "#00F0FF",
- "name": "網球教室_收拍會說話",
- "file": "影片/242_網球教室_收拍會說話.mp4",
- "cover": "首圖/242_網球教室_收拍會說話.jpg",
- "music": "音軌/242_網球教室_收拍會說話_音樂.m4a",
- "sfx": "音軌/242_網球教室_收拍會說話_音效.m4a",
- "key": "停在哪裡",
+ "name": "看他怎麼收拍_就知道是什麼球",
+ "file": "影片/242_看他怎麼收拍_就知道是什麼球.mp4",
+ "cover": "首圖/242_看他怎麼收拍_就知道是什麼球.jpg",
+ "music": "音軌/242_看他怎麼收拍_就知道是什麼球_音樂.m4a",
+ "sfx": "音軌/242_看他怎麼收拍_就知道是什麼球_音效.m4a",
+ "key": "是什麼球",
  "size": [
   1080,
   1920
@@ -57,11 +57,12 @@
    ],
    "need": 3.75,
    "words": 13,
-   "text": "球拍停在哪裡／就知道球往哪去？",
+   "text": "看他怎麼收拍／就知道是什麼球",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "His finish tells you what's coming"
   },
   {
    "t": [
@@ -75,7 +76,8 @@
    "y": [
     1349,
     1447
-   ]
+   ],
+   "en": "The finish tells you everything."
   },
   {
    "t": [
@@ -89,7 +91,8 @@
    "y": [
     1333,
     1462
-   ]
+   ],
+   "en": "Over the shoulder."
   },
   {
    "t": [
@@ -103,7 +106,8 @@
    "y": [
     1353,
     1443
-   ]
+   ],
+   "en": "Topspin: high over the net, drops fast."
   },
   {
    "t": [
@@ -117,7 +121,8 @@
    "y": [
     1333,
     1462
-   ]
+   ],
+   "en": "At the waist."
   },
   {
    "t": [
@@ -131,7 +136,8 @@
    "y": [
     1349,
     1447
-   ]
+   ],
+   "en": "Flat and fast, lowest over the net."
   },
   {
    "t": [
@@ -145,7 +151,8 @@
    "y": [
     1333,
     1462
-   ]
+   ],
+   "en": "Over the head."
   },
   {
    "t": [
@@ -159,7 +166,8 @@
    "y": [
     1349,
     1447
-   ]
+   ],
+   "en": "Most spin. It jumps off the bounce."
   },
   {
    "t": [
@@ -173,7 +181,8 @@
    "y": [
     1333,
     1462
-   ]
+   ],
+   "en": "Same landing spot,"
   },
   {
    "t": [
@@ -187,7 +196,8 @@
    "y": [
     1347,
     1449
-   ]
+   ],
+   "en": "three totally different paths."
   },
   {
    "t": [
@@ -201,7 +211,8 @@
    "y": [
     1349,
     1447
-   ]
+   ],
+   "en": "Read the trail, know the shot."
   }
  ],
  "labels": [
@@ -325,7 +336,7 @@
    46.33
   ]
  ],
- "ig": "把拍頭走的路，用光畫出來✨\n\n收在肩膀：上旋，過網高、掉得快。\n收在腰：又平又快，過網最低。\n收在頭上：最轉，落地會跳起來。\n\n同一個落點，過網的高度差很多：\n腰 0.9 公尺、肩膀 1.4 公尺、頭上 1.7 公尺。\n\n下次對打，先看他拍子停在哪裡。\n\n你平常收在哪裡？肩膀、腰，還是頭上？\n\n（數字是用空氣阻力和旋轉力算的，三球都落在底線內兩公尺）\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #正拍",
+ "ig": "把拍頭走的路，用光畫出來✨\n\n收在肩膀：上旋，過網高、掉得快。\n收在腰：又平又快，過網最低。\n收在頭上：最轉，落地會跳起來。\n\n同一個落點，過網的高度差很多：\n腰 0.9 公尺、肩膀 1.4 公尺、頭上 1.7 公尺。\n\n下次對打，先看他拍子停在哪裡。\n\n你平常收在哪裡？肩膀、腰，還是頭上？\n\n（數字是用空氣阻力和旋轉力算的，三球都落在底線內兩公尺）\n\nWe drew each swing with light ✨ Finish over the shoulder: topspin. At the waist: flat and fast. Over the head: the most spin. Watch where the racket stops, and you know what's coming.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #正拍",
  "threads": "收在肩膀：上旋。\n收在腰：又平又快。\n收在頭上：最轉，落地會跳。\n\n線條畫完，球路就寫在上面。\n\n你平常收在哪裡？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -345,5 +356,10 @@
    "球在拍面上只有約 0.004 秒；收拍反映的是碰到球之前拍子怎麼走"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "94f6f5aafda80e164f45a7c3c92d9cfc289e35a6",
+ "en": {
+  "title": "His finish tells you what's coming",
+  "ig": "We drew each swing with light ✨ Finish over the shoulder: topspin. At the waist: flat and fast. Over the head: the most spin. Watch where the racket stops, and you know what's coming."
+ }
 }
