@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Printed 3 days ago. Why is it still wet?"
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1387,
     1473
-   ]
+   ],
+   "en": "No camera can catch the palace waves."
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     1374,
     1489
-   ]
+   ],
+   "en": "So we carve them."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1384,
     1479
-   ]
+   ],
+   "en": "Cut by cut, we keep the wave."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     1379,
     1481
-   ]
+   ],
+   "en": "The last cut is a person."
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     1374,
     1488
-   ]
+   ],
+   "en": "Light blue, printed once."
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     1374,
     1486
-   ]
+   ],
+   "en": "Dark blue, printed again."
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     1374,
     1486
-   ]
+   ],
+   "en": "Yellow, just a touch."
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     1387,
     1473
-   ]
+   ],
+   "en": "Three days later, someone heard waves."
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     1374,
     1486
-   ]
+   ],
+   "en": "The tide in the print is still rising."
   },
   {
    "t": [
@@ -213,7 +223,8 @@
    "y": [
     1374,
     1489
-   ]
+   ],
+   "en": "Printed, and still wet."
   }
  ],
  "labels": [],
@@ -247,8 +258,13 @@
    46.08
   ]
  ],
- "ig": "潮汐宮的浪，相機拍不到。\n所以，用刻的。\n\n一刀一刀把浪留下來，\n最後一刀，是一個很小的人。\n淺藍印一次，深藍再印一次，黃色只印一點。\n\n掛了三天，有人半夜聽見浪聲。\n\n印出來，還是濕的。🌊\n\n如果你家牆上那張畫會動，你想要它是海，還是山？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #版畫 #木刻",
+ "ig": "潮汐宮的浪，相機拍不到。\n所以，用刻的。\n\n一刀一刀把浪留下來，\n最後一刀，是一個很小的人。\n淺藍印一次，深藍再印一次，黃色只印一點。\n\n掛了三天，有人半夜聽見浪聲。\n\n印出來，還是濕的。🌊\n\n如果你家牆上那張畫會動，你想要它是海，還是山？\n\nNo camera can catch these waves, so they carve them. Light blue once, dark blue again, a touch of yellow. The print has been hanging for three days, and it's still wet. 🌊\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #版畫 #木刻",
  "threads": "潮汐宮的浪拍不到，只好用刻的。\n印好三天了，還是濕的。\n\n如果牆上那張畫會動，你想要海，還是山？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "a420f23f9d9fceb15ff3791012f3844e997f02b3",
+ "en": {
+  "title": "Printed 3 days ago. Why is it still wet?",
+  "ig": "No camera can catch these waves, so they carve them. Light blue once, dark blue again, a touch of yellow. The print has been hanging for three days, and it's still wet. 🌊"
+ }
 }

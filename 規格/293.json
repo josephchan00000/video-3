@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "A month on the Moon for one ball?"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1394,
     1486
-   ]
+   ],
+   "en": "The moon base has one window."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1389,
     1495
-   ]
+   ],
+   "en": "He plays one set a day."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1389,
     1491
-   ]
+   ],
+   "en": "Then he comes back to wait."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1394,
     1489
-   ]
+   ],
+   "en": "Once a month, it comes."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1389,
     1496
-   ]
+   ],
+   "en": "...Here it is."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1390,
     1490
-   ]
+   ],
+   "en": "Everyone is up there."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1394,
     1486
-   ]
+   ],
+   "en": "One tennis ball can cover it."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1389,
     1493
-   ]
+   ],
+   "en": "...That one's bigger."
   }
  ],
  "labels": [],
@@ -223,7 +232,7 @@
    55.0
   ]
  ],
- "ig": "月面基地，只有一扇窗。\n\n他每天打一盤，打完就回來等。\n等一個月，才等得到一次。\n\n然後，窗戶亮了。🌏\n\n伸直手，一顆網球就遮得住的那顆，\n上面有你認識的每一個人。\n\n離家很遠的時候，你最想看到什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #地球 #月球",
+ "ig": "月面基地，只有一扇窗。\n\n他每天打一盤，打完就回來等。\n等一個月，才等得到一次。\n\n然後，窗戶亮了。🌏\n\n伸直手，一顆網球就遮得住的那顆，\n上面有你認識的每一個人。\n\n離家很遠的時候，你最想看到什麼？\n\nThe moon base has only one window. He plays a set every day, then comes back to wait. Once a month it comes: a ball so big that everyone he knows is on it. 🌍 One tennis ball is enough to cover it.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #地球 #月球",
  "threads": "在月球的邊邊，地球差不多一個月才升起來一次。\n\n他每天打一盤網球，打完就回來窗邊等。🌏\n等到的那天，他拿網球比了一下，剛好遮得住。\n\n離家很遠的時候，你最想看到什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -235,5 +244,10 @@
    "從月面看，地球的視直徑 1.8～2.0 度（Gorkavyi et al. 2023, Atmos. Meas. Tech. 16）；網球直徑 6.7 公分，放在兩公尺外就是 1.9 度，拿在手上一定遮得住"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "a420f23f9d9fceb15ff3791012f3844e997f02b3",
+ "en": {
+  "title": "A month on the Moon for one ball?",
+  "ig": "The moon base has only one window. He plays a set every day, then comes back to wait. Once a month it comes: a ball so big that everyone he knows is on it. 🌍 One tennis ball is enough to cover it."
+ }
 }
