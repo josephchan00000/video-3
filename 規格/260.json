@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "What do NPCs do after you leave?"
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1377,
     1445
-   ]
+   ],
+   "en": "Every village has a guy at the gate."
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     1327,
     1438
-   ]
+   ],
+   "en": "Welcome to Neon Village."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1327,
     1433
-   ]
+   ],
+   "en": "Welcome to Neon Village."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     1302,
     1382
-   ]
+   ],
+   "en": "Do you play tennis?"
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     1327,
     1438
-   ]
+   ],
+   "en": "Welcome to Neon Village."
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     1358,
     1465
-   ]
+   ],
+   "en": "After you leave."
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     389,
     1461
-   ]
+   ],
+   "en": "Thirty years of backhand practice."
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     1365,
     1455
-   ]
+   ],
+   "en": "The village music? That's him too."
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     1327,
     1433
-   ]
+   ],
+   "en": "Welcome to Neon Village."
   },
   {
    "t": [
@@ -213,7 +223,8 @@
    "y": [
     1358,
     1462
-   ]
+   ],
+   "en": "(racket swinging)"
   }
  ],
  "labels": [
@@ -377,8 +388,13 @@
    52.58
   ]
  ],
- "ig": "歡迎來到霓虹社區。\n\n你第一天來，他這樣說。\n第三十六天，他也這樣說。\n你問他會不會打網球，他還是這樣說。\n\n你走了以後。\n\n隨便仔，路人，Lv.999。\n他的反拍練了三十年，連村莊的配樂都是他打出來的。🎾\n\n你玩遊戲會認真跟路人講話，還是一路狂按跳過？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #遊戲 #路人角色",
+ "ig": "歡迎來到霓虹社區。\n\n你第一天來，他這樣說。\n第三十六天，他也這樣說。\n你問他會不會打網球，他還是這樣說。\n\n你走了以後。\n\n隨便仔，路人，Lv.999。\n他的反拍練了三十年，連村莊的配樂都是他打出來的。🎾\n\n你玩遊戲會認真跟路人講話，還是一路狂按跳過？\n\n\"Welcome to Neon Village.\" He says it on day 1. He says it on day 365. Then you leave, and the NPC picks up his racket 🎾 Do you actually talk to NPCs, or just mash skip?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #遊戲 #路人角色",
  "threads": "遊戲裡那個永遠只會說「歡迎來到霓虹社區」的路人，等級 999。\n\n你走了以後，他用一顆球把整個村莊的配樂打出來。🎾\n\n你玩遊戲會認真跟路人講話，還是一路狂按跳過？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "21410b60dbd0cd31e80909048212adbe725455a0",
+ "en": {
+  "title": "What do NPCs do after you leave?",
+  "ig": "\"Welcome to Neon Village.\" He says it on day 1. He says it on day 365. Then you leave, and the NPC picks up his racket 🎾 Do you actually talk to NPCs, or just mash skip?"
+ }
 }
