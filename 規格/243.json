@@ -57,7 +57,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Open the door: the sea. Again: yesterday"
   },
   {
    "t": [
@@ -71,7 +72,8 @@
    "y": [
     1355,
     1466
-   ]
+   ],
+   "en": "Who is it?"
   },
   {
    "t": [
@@ -85,7 +87,8 @@
    "y": [
     1369,
     1450
-   ]
+   ],
+   "en": "There's nobody in the hallway."
   },
   {
    "t": [
@@ -99,7 +102,8 @@
    "y": [
     1373,
     1447
-   ]
+   ],
+   "en": "The knocking is coming from him."
   },
   {
    "t": [
@@ -113,7 +117,8 @@
    "y": [
     1355,
     1466
-   ]
+   ],
+   "en": "It's the sea."
   },
   {
    "t": [
@@ -127,7 +132,8 @@
    "y": [
     1355,
     1466
-   ]
+   ],
+   "en": "Another knock."
   },
   {
    "t": [
@@ -141,7 +147,8 @@
    "y": [
     1355,
     1466
-   ]
+   ],
+   "en": "It's yesterday."
   },
   {
    "t": [
@@ -155,7 +162,8 @@
    "y": [
     1365,
     1455
-   ]
+   ],
+   "en": "Weren't you supposed to open tomorrow?"
   },
   {
    "t": [
@@ -169,7 +177,8 @@
    "y": [
     1369,
     1452
-   ]
+   ],
+   "en": "…Your ball landed in my house."
   }
  ],
  "labels": [],
@@ -199,8 +208,13 @@
    46.0
   ]
  ],
- "ig": "叩叩叩。\n「誰啊？」\n\n走廊上一個人也沒有。\n敲門聲，是從他身上來的。\n\n打開，是海。\n再打開，是昨天。\n再打開……🚪\n\n你家最近一次有人敲門，是誰？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #門 #鄰居",
+ "ig": "叩叩叩。\n「誰啊？」\n\n走廊上一個人也沒有。\n敲門聲，是從他身上來的。\n\n打開，是海。\n再打開，是昨天。\n再打開……🚪\n\n你家最近一次有人敲門，是誰？\n\nKnock knock. Nobody in the hallway, because the knocking is coming from the door himself 🚪 Behind him: the sea. Behind that: yesterday.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #門 #鄰居",
  "threads": "一扇門聽到有人敲門，打開自己，後面是海。\n再打開，是昨天。\n再打開，是一個拿著你的球的鄰居。\n\n你把球打進別人家過嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "1bfb4697a1b13a64ae441648b9e2da63c23b2693",
+ "en": {
+  "title": "Open the door: the sea. Again: yesterday",
+  "ig": "Knock knock. Nobody in the hallway, because the knocking is coming from the door himself 🚪 Behind him: the sea. Behind that: yesterday."
+ }
 }
