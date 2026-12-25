@@ -65,7 +65,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "You hit the open spot. Why's he there?"
   },
   {
    "t": [
@@ -79,7 +80,8 @@
    "y": [
     1382,
     1478
-   ]
+   ],
+   "en": "Music stops, everyone grabs an empty chair."
   },
   {
    "t": [
@@ -93,7 +95,8 @@
    "y": [
     1386,
     1473
-   ]
+   ],
+   "en": "You hit the open side. He's already running."
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "y": [
     1374,
     1490
-   ]
+   ],
+   "en": "All for nothing."
   },
   {
    "t": [
@@ -121,7 +125,8 @@
    "y": [
     1386,
     1474
-   ]
+   ],
+   "en": "This time, hit the chair he just left."
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "y": [
     1378,
     1485
-   ]
+   ],
+   "en": "Feet going right, he can't turn back."
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "y": [
     1390,
     1473
-   ]
+   ],
+   "en": "Stopping and turning takes him 1.8 seconds."
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "The ball gets there in 1.3."
   },
   {
    "t": [
@@ -177,7 +185,8 @@
    "y": [
     1386,
     1474
-   ]
+   ],
+   "en": "Watch his feet. Standing: hit the open side."
   },
   {
    "t": [
@@ -191,7 +200,8 @@
    "y": [
     1374,
     1486
-   ]
+   ],
+   "en": "Running? Hit it behind him."
   },
   {
    "t": [
@@ -205,7 +215,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "Today: your partner runs first."
   },
   {
    "t": [
@@ -219,7 +230,8 @@
    "y": [
     1390,
     1473
-   ]
+   ],
+   "en": "Hit the chair he just left for a point."
   },
   {
    "t": [
@@ -233,7 +245,8 @@
    "y": [
     1382,
     1478
-   ]
+   ],
+   "en": "Weren't you sitting here a second ago?"
   }
  ],
  "labels": [
@@ -312,7 +325,7 @@
    49.25
   ]
  ],
- "ig": "大風吹：音樂一停，大家都往空椅子衝。\n你的對手也一樣，你往空檔打，他早就在跑了。\n\n這種時候，打他剛離開的那張椅子。\n他煞車、停住、再回頭，大約要 1.8 秒；你的球 1.3 秒就到了。\n\n怎麼判斷？看他的腳：\n① 腳還站著，打空檔\n② 腳已經在跑，打他背後\n\n今天就練：隊友先跑，你把球打回他剛離開的地方，打中算一分，先拿十分的贏。\n\n你比較常打空檔，還是打他背後？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #大風吹",
+ "ig": "大風吹：音樂一停，大家都往空椅子衝。\n你的對手也一樣，你往空檔打，他早就在跑了。\n\n這種時候，打他剛離開的那張椅子。\n他煞車、停住、再回頭，大約要 1.8 秒；你的球 1.3 秒就到了。\n\n怎麼判斷？看他的腳：\n① 腳還站著，打空檔\n② 腳已經在跑，打他背後\n\n今天就練：隊友先跑，你把球打回他剛離開的地方，打中算一分，先拿十分的贏。\n\n你比較常打空檔，還是打他背後？\n\nIt's like musical chairs: everyone runs to the empty seat 🪑 If his feet are already moving, hit behind him. The ball gets there before he can turn back.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #大風吹",
  "threads": "明明打到空檔，他還是接得到，因為他早就在跑了。\n\n這時候打他剛離開的地方。\n他煞車再回頭要 1.8 秒，球 1.3 秒就到。\n\n你比較常打空檔，還是打他背後？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -332,5 +345,10 @@
    "Sportplan〈Double reward points〉：打到對手正在離開的地方加倍給分"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "29f6666e95d230a5cdbc4983ec3fdff0e1bfa0f6",
+ "en": {
+  "title": "You hit the open spot. Why's he there?",
+  "ig": "It's like musical chairs: everyone runs to the empty seat 🪑 If his feet are already moving, hit behind him. The ball gets there before he can turn back."
+ }
 }
