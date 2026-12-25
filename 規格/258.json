@@ -77,7 +77,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "25 seconds after a lost point. What now?"
   },
   {
    "t": [
@@ -91,7 +92,8 @@
    "y": [
     1348,
     1460
-   ]
+   ],
+   "en": "Warning: point lost."
   },
   {
    "t": [
@@ -105,7 +107,8 @@
    "y": [
     1348,
     1460
-   ]
+   ],
+   "en": "Captain, what do we do?"
   },
   {
    "t": [
@@ -119,7 +122,8 @@
    "y": [
     1366,
     1442
-   ]
+   ],
+   "en": "70% of a match isn't spent hitting."
   },
   {
    "t": [
@@ -133,7 +137,8 @@
    "y": [
     1348,
     1460
-   ]
+   ],
+   "en": "For that part, run the checklist."
   },
   {
    "t": [
@@ -147,7 +152,8 @@
    "y": [
     1348,
     1460
-   ]
+   ],
+   "en": "Back to the net. Check."
   },
   {
    "t": [
@@ -161,7 +167,8 @@
    "y": [
     1348,
     1460
-   ]
+   ],
+   "en": "Walk and breathe in, four seconds."
   },
   {
    "t": [
@@ -175,7 +182,8 @@
    "y": [
     1348,
     1460
-   ]
+   ],
+   "en": "Breathe out, six seconds."
   },
   {
    "t": [
@@ -189,7 +197,8 @@
    "y": [
     386,
     1454
-   ]
+   ],
+   "en": "Next: think only about where to serve."
   },
   {
    "t": [
@@ -203,7 +212,8 @@
    "y": [
     386,
     1460
-   ]
+   ],
+   "en": "Three bounces. Check."
   },
   {
    "t": [
@@ -217,7 +227,8 @@
    "y": [
     1336,
     1479
-   ]
+   ],
+   "en": "Cleared to serve."
   },
   {
    "t": [
@@ -231,7 +242,8 @@
    "y": [
     1348,
     1460
-   ]
+   ],
+   "en": "Next point."
   },
   {
    "t": [
@@ -245,7 +257,8 @@
    "y": [
     1348,
     1460
-   ]
+   ],
+   "en": "Warning: another point lost."
   },
   {
    "t": [
@@ -259,7 +272,8 @@
    "y": [
     1348,
     1460
-   ]
+   ],
+   "en": "Breathe."
   },
   {
    "t": [
@@ -273,7 +287,8 @@
    "y": [
     1337,
     1478
-   ]
+   ],
+   "en": "Check."
   }
  ],
  "labels": [
@@ -514,7 +529,7 @@
    50.17
   ]
  ],
- "ig": "「警告，剛掉一分。機長，怎麼辦？」\n\n一場球，七成以上的時間其實沒在打球。\n那段時間，照表走：\n\n☑ 轉身，背對球網\n☑ 走路，吸氣 4 秒\n☑ 吐氣 6 秒\n☑ 下一球，只想發哪邊\n☑ 拍球三下，發\n\n規則上，分跟分之間最多 25 秒。這支片子的檢查表就是照真的 25 秒跑的，可以跟著走一次。\n\n又掉一分？一樣，從頭唸。\n\n你掉分以後，第一個動作是什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #運動心理",
+ "ig": "「警告，剛掉一分。機長，怎麼辦？」\n\n一場球，七成以上的時間其實沒在打球。\n那段時間，照表走：\n\n☑ 轉身，背對球網\n☑ 走路，吸氣 4 秒\n☑ 吐氣 6 秒\n☑ 下一球，只想發哪邊\n☑ 拍球三下，發\n\n規則上，分跟分之間最多 25 秒。這支片子的檢查表就是照真的 25 秒跑的，可以跟著走一次。\n\n又掉一分？一樣，從頭唸。\n\n你掉分以後，第一個動作是什麼？\n\n\"Warning: point lost. Captain, what do we do?\" Run the checklist ✈️ Turn your back to the net, walk, breathe in for 4 and out for 6, pick where to serve, bounce three times. Lost another? Start again from the top.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #運動心理",
  "threads": "掉分以後那 25 秒，你都在幹嘛？\n\n機師飛一萬次也照表唸：\n轉身，走路，吸氣 4 秒吐氣 6 秒，想好發哪邊，拍球，發。\n\n每一分都走一樣的流程，就不會慌。\n你有固定的發球前動作嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -538,5 +553,10 @@
    "這支片子的示範，次數固定就好，不是規定"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "c82ac56a11fd6e18a1a0d755bc08d7a57643e731",
+ "en": {
+  "title": "25 seconds after a lost point. What now?",
+  "ig": "\"Warning: point lost. Captain, what do we do?\" Run the checklist ✈️ Turn your back to the net, walk, breathe in for 4 and out for 6, pick where to serve, bounce three times. Lost another? Start again from the top."
+ }
 }
