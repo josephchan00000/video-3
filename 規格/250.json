@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Can you fold an ice field from paper?"
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1383,
     1470
-   ]
+   ],
+   "en": "The ice field began as a sheet of paper."
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     1370,
     1482
-   ]
+   ],
+   "en": "One fold, and it's a mountain."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1370,
     1479
-   ]
+   ],
+   "en": "A few more, and it's him."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     1370,
     1482
-   ]
+   ],
+   "en": "His opponent takes two sheets."
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     1370,
     1482
-   ]
+   ],
+   "en": "One puff of air, and it's a ball."
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     1379,
     1471
-   ]
+   ],
+   "en": "They played all winter long."
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     1386,
     1466
-   ]
+   ],
+   "en": "Spring came, and unfolded them one by one."
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     1389,
     1460
-   ]
+   ],
+   "en": "The creases left behind made a court."
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     1367,
     1482
-   ]
+   ],
+   "en": "Unfold. Start again."
   }
  ],
  "labels": [],
@@ -241,8 +251,13 @@
    52.5
   ]
  ],
- "ig": "冰原，本來是一張白紙。\n\n摺一下，是山。\n再摺幾下，是他。\n對手比較胖，要兩張。\n吹一口氣，是球。\n\n他們打了一整個冬天。\n春天一到，一摺一摺攤開。\n留下來的摺痕，剛好是一座球場。\n\n你小時候最會摺什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #摺紙 #origami",
+ "ig": "冰原，本來是一張白紙。\n\n摺一下，是山。\n再摺幾下，是他。\n對手比較胖，要兩張。\n吹一口氣，是球。\n\n他們打了一整個冬天。\n春天一到，一摺一摺攤開。\n留下來的摺痕，剛好是一座球場。\n\n你小時候最會摺什麼？\n\nOne sheet of white paper: a mountain, a penguin, a whole winter of tennis. In spring it unfolds, and the creases make a court 🐧\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #摺紙 #origami",
  "threads": "一張白紙，摺成山、摺成企鵝、摺成球，打了一整個冬天。\n\n攤開來，摺痕剛好是一座球場。\n\n你小時候最會摺什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "c616e24b94428cf55ccf783ba6acfea127c59acc",
+ "en": {
+  "title": "Can you fold an ice field from paper?",
+  "ig": "One sheet of white paper: a mountain, a penguin, a whole winter of tennis. In spring it unfolds, and the creases make a court 🐧"
+ }
 }
