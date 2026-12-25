@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Shield at 3%. It's asking for a sub"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     254,
     1473
-   ]
+   ],
+   "en": "Captain! Shield at ten percent!"
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1368,
     1480
-   ]
+   ],
+   "en": "They're serving again!"
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1368,
     1480
-   ]
+   ],
+   "en": "Seven percent!"
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1368,
     1481
-   ]
+   ],
+   "en": "Everybody, lean left!"
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1368,
     1480
-   ]
+   ],
+   "en": "Five percent!"
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     254,
     1481
-   ]
+   ],
+   "en": "Shield, hold on!"
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     254,
     1483
-   ]
+   ],
+   "en": "The shield is one guy."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "One guy. Four hours straight."
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     1368,
     1483
-   ]
+   ],
+   "en": "Three percent!"
   },
   {
    "t": [
@@ -209,7 +219,8 @@
    "y": [
     1375,
     1476
-   ]
+   ],
+   "en": "\"…Can someone sub in for me?\""
   }
  ],
  "labels": [
@@ -277,8 +288,13 @@
    49.29
   ]
  ],
- "ig": "「艦長！護盾剩百分之十！」\n「他們又發球了！」\n「所有人，往左倒！」\n「護盾，給我撐住！」\n\n然後鏡頭切到外面。\n\n護盾，是一個人。\n一個人，撐了四小時。\n\n「……可以換人擋嗎？」\n\n你們公司的護盾，是誰？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #太空",
+ "ig": "「艦長！護盾剩百分之十！」\n「他們又發球了！」\n「所有人，往左倒！」\n「護盾，給我撐住！」\n\n然後鏡頭切到外面。\n\n護盾，是一個人。\n一個人，撐了四小時。\n\n「……可以換人擋嗎？」\n\n你們公司的護盾，是誰？\n\n\"Captain! Shield at ten percent!\" \"Everybody, lean left!\" Then we cut outside. The shield is one guy, four hours in 🛡️ Who's the shield where you work?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #太空",
  "threads": "「艦長！護盾剩百分之三！」\n\n護盾其實是一個人，拿著球拍站在船外面。\n\n他說：「……可以換人擋嗎？」\n\n每個公司都有一個這樣的人。你們那邊是誰？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "3563d651ce27cb8388e5be5738c9913983c86224",
+ "en": {
+  "title": "Shield at 3%. It's asking for a sub",
+  "ig": "\"Captain! Shield at ten percent!\" \"Everybody, lean left!\" Then we cut outside. The shield is one guy, four hours in 🛡️ Who's the shield where you work?"
+ }
 }

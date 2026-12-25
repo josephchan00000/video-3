@@ -3,12 +3,12 @@
  "series": "霓虹網球教室",
  "ep": 68,
  "color": "#00F0FF",
- "name": "半截擊_剛冒出頭就打",
- "file": "影片/231_半截擊_剛冒出頭就打.mp4",
- "cover": "首圖/231_半截擊_剛冒出頭就打.jpg",
- "music": "音軌/231_半截擊_剛冒出頭就打_音樂.m4a",
- "sfx": "音軌/231_半截擊_剛冒出頭就打_音效.m4a",
- "key": "什麼時候打",
+ "name": "球掉在腳邊_別等它彈起來",
+ "file": "影片/231_球掉在腳邊_別等它彈起來.mp4",
+ "cover": "首圖/231_球掉在腳邊_別等它彈起來.jpg",
+ "music": "音軌/231_球掉在腳邊_別等它彈起來_音樂.m4a",
+ "sfx": "音軌/231_球掉在腳邊_別等它彈起來_音效.m4a",
+ "key": "別等",
  "size": [
   1080,
   1920
@@ -65,11 +65,12 @@
    ],
    "need": 4.0,
    "words": 14,
-   "text": "球彈到腳邊／你都等到什麼時候打？",
+   "text": "球掉在腳邊／別等它彈起來",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Ball at your feet? Don't let it rise"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1366,
     1501
-   ]
+   ],
+   "en": "It pops up? Whack it."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1378,
     1489
-   ]
+   ],
+   "en": "Let it grow, and you're too late."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1370,
     1497
-   ]
+   ],
+   "en": "Hit it as soon as it peeks out."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1374,
     1493
-   ]
+   ],
+   "en": "Under 0.1 seconds after the bounce."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1074,
     1493
-   ]
+   ],
+   "en": "Contact is below the knee."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1074,
     1497
-   ]
+   ],
+   "en": "So bend your knees first."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1374,
     1493
-   ]
+   ],
+   "en": "No backswing. Just block it."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1368,
     1499
-   ]
+   ],
+   "en": "The racket always gets there first."
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     1368,
     1499
-   ]
+   ],
+   "en": "Don't let it grow."
   }
  ],
  "labels": [
@@ -263,7 +273,7 @@
    47.79
   ]
  ],
- "ig": "半截擊，跟打地鼠是同一件事。\n\n球彈到腳邊，不要等它長高。\n落地不到 0.1 秒就碰，碰球點低過膝蓋。\n\n所以膝蓋先蹲，拍面放好，不用拉拍，擋住就好。\n\n你遇到腳邊球，是擋回去還是往後退？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #半截擊 #打地鼠",
+ "ig": "半截擊，跟打地鼠是同一件事。\n\n球彈到腳邊，不要等它長高。\n落地不到 0.1 秒就碰，碰球點低過膝蓋。\n\n所以膝蓋先蹲，拍面放好，不用拉拍，擋住就好。\n\n你遇到腳邊球，是擋回去還是往後退？\n\nA half volley is a game of whack-a-mole. Hit the ball right after the bounce, before it rises 🔨 Bend your knees, skip the backswing, and just block it.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #半截擊 #打地鼠",
  "threads": "腳邊球不要等它彈高。\n\n膝蓋先蹲，拍子放在球要冒出來的地方，擋住就好，不用拉拍。\n\n你都擋回去，還是往後退？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -275,5 +285,10 @@
    "自己算的：球彈起來每秒約 3 公尺，0.1 秒大約升 30 公分，還不到膝蓋"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "3563d651ce27cb8388e5be5738c9913983c86224",
+ "en": {
+  "title": "Ball at your feet? Don't let it rise",
+  "ig": "A half volley is a game of whack-a-mole. Hit the ball right after the bounce, before it rises 🔨 Bend your knees, skip the backswing, and just block it."
+ }
 }
