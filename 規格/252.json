@@ -61,7 +61,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "He fixed the net. And tied up the court."
   },
   {
    "t": [
@@ -75,7 +76,8 @@
    "y": [
     1358,
     1461
-   ]
+   ],
+   "en": "Hi, everyone. Today we fix the net."
   },
   {
    "t": [
@@ -89,7 +91,8 @@
    "y": [
     1352,
     1467
-   ]
+   ],
+   "en": "Tools are all ready."
   },
   {
    "t": [
@@ -103,7 +106,8 @@
    "y": [
     1351,
     1468
-   ]
+   ],
+   "en": "If it's loose, tighten it."
   },
   {
    "t": [
@@ -117,7 +121,8 @@
    "y": [
     1351,
     1468
-   ]
+   ],
+   "en": "If it's not loose, tighten it too."
   },
   {
    "t": [
@@ -131,7 +136,8 @@
    "y": [
     1351,
     1468
-   ]
+   ],
+   "en": "Hear that?"
   },
   {
    "t": [
@@ -145,7 +151,8 @@
    "y": [
     1351,
     1468
-   ]
+   ],
+   "en": "That means it's tight enough."
   },
   {
    "t": [
@@ -159,7 +166,8 @@
    "y": [
     1351,
     1468
-   ]
+   ],
+   "en": "See? Easy."
   }
  ],
  "labels": [
@@ -245,8 +253,13 @@
    42.08
   ]
  ],
- "ig": "居家修繕・有我就好🔧\n\n今天修網子。\n\n步驟一：鬆掉的，鎖緊。\n步驟二：沒鬆的，也鎖緊。\n\n有聲音？那就是夠緊了。\n\n看吧，很簡單。\n\n（倒塌）\n\n標記一個，家裡什麼都要自己修的人。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #居家修繕 #我爸",
+ "ig": "居家修繕・有我就好🔧\n\n今天修網子。\n\n步驟一：鬆掉的，鎖緊。\n步驟二：沒鬆的，也鎖緊。\n\n有聲音？那就是夠緊了。\n\n看吧，很簡單。\n\n（倒塌）\n\n標記一個，家裡什麼都要自己修的人。\n\nHome repair: I've got this 🔧 Today we fix the net. Step one: if it's loose, tighten it. Step two: if it's not loose, tighten it too. See? Easy.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #居家修繕 #我爸",
  "threads": "鬆掉的，鎖緊。\n沒鬆的，也鎖緊。\n\n有聲音？那就是夠緊了。\n\n看吧，很簡單。（倒塌）\n\n每個家裡，都有這樣一個人。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "bc06ccf6ac8a134030d76ef9edefdf1421c5222a",
+ "en": {
+  "title": "He fixed the net. And tied up the court.",
+  "ig": "Home repair: I've got this 🔧 Today we fix the net. Step one: if it's loose, tighten it. Step two: if it's not loose, tighten it too. See? Easy."
+ }
 }
