@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "A cucumber goes for a facial…"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1373,
     1476
-   ]
+   ],
+   "en": "This afternoon is all yours."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1373,
     1478
-   ]
+   ],
+   "en": "Slow down. Slower."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1378,
     1474
-   ]
+   ],
+   "en": "You're water, from head to toe."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1373,
     1477
-   ]
+   ],
+   "en": "Let every bump relax."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1373,
     1479
-   ]
+   ],
+   "en": "Last step: deep hydration."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1373,
     1479
-   ]
+   ],
+   "en": "Cucumber slices."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "need": 1.8,
    "words": 0,
    "text": "……",
-   "y": null
+   "y": null,
+   "en": "…"
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1373,
     1479
-   ]
+   ],
+   "en": "…That's my cousin."
   }
  ],
  "labels": [
@@ -243,8 +252,12 @@
    48.33
   ]
  ],
- "ig": "今天下午，只屬於你。\n\n放慢。再放慢。\n你全身上下，都是水分。\n疙瘩，慢慢打開。\n\n最後一步，深層保濕。\n\n美容師打開蓋子。\n\n小黃瓜片。\n\n……那是我表哥。\n\n你有沒有遇過，走進去才發現不太對的店？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #做臉",
+ "ig": "今天下午，只屬於你。\n\n放慢。再放慢。\n你全身上下，都是水分。\n疙瘩，慢慢打開。\n\n最後一步，深層保濕。\n\n美容師打開蓋子。\n\n小黃瓜片。\n\n……那是我表哥。\n\n你有沒有遇過，走進去才發現不太對的店？\n\nA cucumber books a spa day. Everything is perfect, right up to the last step. 🥒\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #做臉",
  "threads": "小黃瓜去做臉。\n\n燈光很柔，毛巾很白，水聲很慢。\n\n最後一步，美容師端出小黃瓜片。\n\n他說：「……那是我表哥。」\n\n你遇過最尷尬的療程是什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "en": {
+  "title": "A cucumber goes for a facial…",
+  "ig": "A cucumber books a spa day. Everything is perfect, right up to the last step. 🥒"
+ }
 }
