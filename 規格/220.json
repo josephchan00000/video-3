@@ -61,7 +61,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Drink when you're thirsty? Too late."
   },
   {
    "t": [
@@ -75,7 +76,8 @@
    "y": [
     274,
     390
-   ]
+   ],
+   "en": "It's hot, and he says he's not thirsty."
   },
   {
    "t": [
@@ -89,7 +91,8 @@
    "y": [
     274,
     386
-   ]
+   ],
+   "en": "He's already sweated out a big bottle."
   },
   {
    "t": [
@@ -103,7 +106,8 @@
    "y": [
     287,
     377
-   ]
+   ],
+   "en": "You can lose 1 to 2.5 liters an hour."
   },
   {
    "t": [
@@ -117,7 +121,8 @@
    "y": [
     293,
     371
-   ]
+   ],
+   "en": "By the time you're thirsty, 1.5 may be gone."
   },
   {
    "t": [
@@ -131,7 +136,8 @@
    "y": [
     279,
     381
-   ]
+   ],
+   "en": "Low on water, your focus goes first."
   },
   {
    "t": [
@@ -145,7 +151,8 @@
    "y": [
     279,
     387
-   ]
+   ],
+   "en": "Three balls. And the net is swimming."
   },
   {
    "t": [
@@ -159,7 +166,8 @@
    "y": [
     287,
     377
-   ]
+   ],
+   "en": "Left: drinks at every changeover."
   },
   {
    "t": [
@@ -173,7 +181,8 @@
    "y": [
     279,
     385
-   ]
+   ],
+   "en": "Four to eight sips is plenty."
   },
   {
    "t": [
@@ -187,7 +196,8 @@
    "y": [
     287,
     379
-   ]
+   ],
+   "en": "Right: chugs it all at the end. Too late."
   },
   {
    "t": [
@@ -201,7 +211,8 @@
    "y": [
     290,
     376
-   ]
+   ],
+   "en": "Today: drink at the very first changeover."
   },
   {
    "t": [
@@ -215,7 +226,8 @@
    "y": [
     283,
     376
-   ]
+   ],
+   "en": "Drink till you feel good. Don't force it."
   },
   {
    "t": [
@@ -229,7 +241,8 @@
    "y": [
     271,
     395
-   ]
+   ],
+   "en": "…Is this one real?"
   }
  ],
  "labels": [
@@ -296,7 +309,7 @@
    53.25
   ]
  ],
- "ig": "等到口渴才喝水，常常已經太晚了。🌵\n\n大熱天打單打，一小時會流掉 1 到 2.5 公升的汗。\n可是身體常常要少了 1.5 公升，才會開始覺得渴。\n\n做法很簡單：\n每次換邊，不渴也喝四到八口。\n喝到舒服就好，不用硬灌。\n最後才灌一大瓶，肚子先滿，身體還是來不及。\n\n今天就練：第一次換邊就喝，不要等第二次。\n\n如果你在球場上看到一台冰涼的販賣機在走路，請先坐下來。\n\n你上場都帶多大瓶的水？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #運動補水 #網球教學",
+ "ig": "等到口渴才喝水，常常已經太晚了。🌵\n\n大熱天打單打，一小時會流掉 1 到 2.5 公升的汗。\n可是身體常常要少了 1.5 公升，才會開始覺得渴。\n\n做法很簡單：\n每次換邊，不渴也喝四到八口。\n喝到舒服就好，不用硬灌。\n最後才灌一大瓶，肚子先滿，身體還是來不及。\n\n今天就練：第一次換邊就喝，不要等第二次。\n\n如果你在球場上看到一台冰涼的販賣機在走路，請先坐下來。\n\n你上場都帶多大瓶的水？\n\nIf you wait until you're thirsty, it's often too late 🌵 In hot singles you can lose 1 to 2.5 liters an hour. Take four to eight sips at every changeover, thirsty or not, and don't force it down. And if you see a vending machine walking on court, please sit down. How big is your bottle?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #運動補水 #網球教學",
  "threads": "大熱天打球，一小時流掉 1 到 2.5 公升的汗。\n可是常常少了 1.5 公升，才會覺得渴。\n\n所以每次換邊，不渴也喝四到八口，喝到舒服就好。\n\n看到販賣機在走路的人，請先坐下。🌵\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -324,5 +337,10 @@
    "開玩笑的畫面，不是醫學說法"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "ec68dd962aaaa0e3fe054581db2277f376cb31ea",
+ "en": {
+  "title": "Drink when you're thirsty? Too late.",
+  "ig": "If you wait until you're thirsty, it's often too late 🌵 In hot singles you can lose 1 to 2.5 liters an hour. Take four to eight sips at every changeover, thirsty or not, and don't force it down. And if you see a vending machine walking on court, please sit down. How big is your bottle?"
+ }
 }

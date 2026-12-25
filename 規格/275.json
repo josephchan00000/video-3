@@ -77,7 +77,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "A sticker loses a corner every move"
   },
   {
    "t": [
@@ -91,7 +92,8 @@
    "y": [
     1390,
     1489
-   ]
+   ],
+   "en": "I'm a sticker."
   },
   {
    "t": [
@@ -105,7 +107,8 @@
    "y": [
     1390,
     1489
-   ]
+   ],
+   "en": "My first home was a fridge."
   },
   {
    "t": [
@@ -119,7 +122,8 @@
    "y": [
     1392,
     1487
-   ]
+   ],
+   "en": "The bottle sweats every day. Slippery."
   },
   {
    "t": [
@@ -133,7 +137,8 @@
    "y": [
     1391,
     1488
-   ]
+   ],
+   "en": "The taxi was a bit windy."
   },
   {
    "t": [
@@ -147,7 +152,8 @@
    "y": [
     1390,
     1489
-   ]
+   ],
+   "en": "The umpire's chair had the best view."
   },
   {
    "t": [
@@ -161,7 +167,8 @@
    "y": [
     1391,
     1488
-   ]
+   ],
+   "en": "Four homes, four corners."
   },
   {
    "t": [
@@ -175,7 +182,8 @@
    "y": [
     1396,
     1483
-   ]
+   ],
+   "en": "No corners left to peel, so I stick better."
   },
   {
    "t": [
@@ -189,7 +197,8 @@
    "y": [
     1400,
     1479
-   ]
+   ],
+   "en": "Someone fixed me up with paper tape."
   },
   {
    "t": [
@@ -203,7 +212,8 @@
    "y": [
     1390,
     1489
-   ]
+   ],
+   "en": "This time, nobody peeled me off."
   },
   {
    "t": [
@@ -217,7 +227,8 @@
    "y": [
     1396,
     1483
-   ]
+   ],
+   "en": "Can I live on the back of your phone?"
   }
  ],
  "labels": [],
@@ -263,8 +274,13 @@
    48.79
   ]
  ],
- "ig": "他是一張貼紙，叫貼紙人。\n\n貼過冰箱、水壺、計程車，還有裁判椅。\n每被撕一次，就少一個角。\n\n四個地方，四個角，剛好用完。\n\n後來有人用紙膠帶，一角一角把他補回去。\n他說，這次想待久一點。\n\n可以貼在你手機背面嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #手帳 #貼紙",
+ "ig": "他是一張貼紙，叫貼紙人。\n\n貼過冰箱、水壺、計程車，還有裁判椅。\n每被撕一次，就少一個角。\n\n四個地方，四個角，剛好用完。\n\n後來有人用紙膠帶，一角一角把他補回去。\n他說，這次想待久一點。\n\n可以貼在你手機背面嗎？\n\nHe's a sticker, and every time he moves, he loses a corner 🩹 A fridge, a bottle, a taxi, an umpire's chair: four homes, four corners. Then someone taped him back together, one corner at a time. He'd like to stay longer this time. Can he live on the back of your phone?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #手帳 #貼紙",
  "threads": "貼紙人貼過冰箱、水壺、計程車和裁判椅。\n每被撕一次，就少一個角。\n\n現在他用紙膠帶補好了，可以貼在你手機背面嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "ec68dd962aaaa0e3fe054581db2277f376cb31ea",
+ "en": {
+  "title": "A sticker loses a corner every move",
+  "ig": "He's a sticker, and every time he moves, he loses a corner 🩹 A fridge, a bottle, a taxi, an umpire's chair: four homes, four corners. Then someone taped him back together, one corner at a time. He'd like to stay longer this time. Can he live on the back of your phone?"
+ }
 }
