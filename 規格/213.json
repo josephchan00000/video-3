@@ -3,12 +3,12 @@
  "series": "霓虹世界檔案",
  "ep": 71,
  "color": "#A855F7",
- "name": "霓虹招牌會動",
- "file": "影片/213_霓虹招牌會動.mp4",
- "cover": "首圖/213_霓虹招牌會動.jpg",
- "music": "音軌/213_霓虹招牌會動_音樂.m4a",
- "sfx": "音軌/213_霓虹招牌會動_音效.m4a",
- "key": "四十年",
+ "name": "招牌壞了一格_他永遠打不到球",
+ "file": "影片/213_招牌壞了一格_他永遠打不到球.mp4",
+ "cover": "首圖/213_招牌壞了一格_他永遠打不到球.jpg",
+ "music": "音軌/213_招牌壞了一格_他永遠打不到球_音樂.m4a",
+ "sfx": "音軌/213_招牌壞了一格_他永遠打不到球_音效.m4a",
+ "key": "永遠打不到",
  "size": [
   1080,
   1920
@@ -61,11 +61,12 @@
    ],
    "need": 2.75,
    "words": 9,
-   "text": "三格燈管／能演四十年？",
+   "text": "招牌壞了一格／他永遠打不到球",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "One light broke, so he never hits it"
   },
   {
    "t": [
@@ -79,7 +80,8 @@
    "y": [
     1439,
     1516
-   ]
+   ],
+   "en": "On this street, a man serves every day."
   },
   {
    "t": [
@@ -93,7 +95,8 @@
    "y": [
     1427,
     1529
-   ]
+   ],
+   "en": "Three sets of neon light up in turn."
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "y": [
     1420,
     1536
-   ]
+   ],
+   "en": "One motion,"
   },
   {
    "t": [
@@ -121,7 +125,8 @@
    "y": [
     1420,
     1536
-   ]
+   ],
+   "en": "and he played it for forty years."
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "y": [
     1436,
     1520
-   ]
+   ],
+   "en": "Click, click, click. It never stopped."
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "y": [
     1432,
     1523
-   ]
+   ],
+   "en": "One day, the third one broke."
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "y": [
     1420,
     1532
-   ]
+   ],
+   "en": "Toss. Swing."
   },
   {
    "t": [
@@ -177,7 +185,8 @@
    "y": [
     1442,
     1513
-   ]
+   ],
+   "en": "One light out, and he never hits it again."
   }
  ],
  "labels": [
@@ -344,8 +353,13 @@
    46.33
   ]
  ],
- "ig": "街上第一個會動的畫面，是招牌。\n\n三格燈管，輪流亮：拋球，揮拍，打中。同一個動作，他演了四十年。\n\n有一天，第三格壞了。拋球，揮拍，拋球，揮拍。\n\n壞了一格，他就永遠沒打到。\n\n（除非有人，從樓下打一顆上來。）\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #霓虹燈 #老招牌",
+ "ig": "街上第一個會動的畫面，是招牌。\n\n三格燈管，輪流亮：拋球，揮拍，打中。同一個動作，他演了四十年。\n\n有一天，第三格壞了。拋球，揮拍，拋球，揮拍。\n\n壞了一格，他就永遠沒打到。\n\n（除非有人，從樓下打一顆上來。）\n\nThree sets of neon, lit in turn: toss, swing, hit. He played the same serve for forty years 🌃 Then the third one broke, and he never hit it again. Unless someone sends a ball up from the street.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #霓虹燈 #老招牌",
  "threads": "拋球，揮拍，打中。\n\n招牌上的人，演了四十年。\n\n壞了一格，他就永遠沒打到。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "55c9bc421149ddccd8b080c2017ad4a548540d64",
+ "en": {
+  "title": "One light broke, so he never hits it",
+  "ig": "Three sets of neon, lit in turn: toss, swing, hit. He played the same serve for forty years 🌃 Then the third one broke, and he never hit it again. Unless someone sends a ball up from the street."
+ }
 }
