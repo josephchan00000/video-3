@@ -65,7 +65,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Clay: slide before you hit, not after"
   },
   {
    "t": [
@@ -79,7 +80,8 @@
    "y": [
     1328,
     1427
-   ]
+   ],
+   "en": "Sliding on clay is like curling."
   },
   {
    "t": [
@@ -93,7 +95,8 @@
    "y": [
     1333,
     1423
-   ]
+   ],
+   "en": "The usual mistake: hit, then slide."
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "y": [
     1324,
     1431
-   ]
+   ],
+   "en": "Then you can't get back."
   },
   {
    "t": [
@@ -121,7 +125,8 @@
    "y": [
     1324,
     1431
-   ]
+   ],
+   "en": "Learn this today"
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "y": [
     1332,
     1423
-   ]
+   ],
+   "en": "Start sliding a meter or two early."
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "y": [
     1328,
     1427
-   ]
+   ],
+   "en": "Front foot out, knee bent."
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "y": [
     1332,
     1423
-   ]
+   ],
+   "en": "Stop just as you hit the ball."
   },
   {
    "t": [
@@ -177,7 +185,8 @@
    "y": [
     1324,
     1431
-   ]
+   ],
+   "en": "Sliding is just braking slowly."
   },
   {
    "t": [
@@ -191,7 +200,8 @@
    "y": [
     317,
     622
-   ]
+   ],
+   "en": "Sweep!"
   },
   {
    "t": [
@@ -205,7 +215,8 @@
    "y": [
     312,
     627
-   ]
+   ],
+   "en": "Sweep!"
   },
   {
    "t": [
@@ -219,7 +230,8 @@
    "y": [
     1300,
     1456
-   ]
+   ],
+   "en": "...Stop."
   }
  ],
  "labels": [
@@ -379,7 +391,7 @@
    47.96
   ]
  ],
- "ig": "紅土滑步，看冰壺就懂。🧹\n\n最常見的錯：打完才滑。球是打到了，人也滑走了。\n\n今天就學這個：\n1️⃣ 離球還差一兩公尺，就先開始滑\n2️⃣ 前腳伸出去，膝蓋彎著\n3️⃣ 停下來的時候，剛好打到\n\n滑，就是慢慢煞車。力氣分散開來，膝蓋比較輕鬆，也比較快回到中間。\n\n第一次練，先不要拿球，跑幾步、滑一下，抓到「在哪裡會停」就好。\n\n再掃！再掃！……停。\n\n你們那邊有紅土嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #紅土",
+ "ig": "紅土滑步，看冰壺就懂。🧹\n\n最常見的錯：打完才滑。球是打到了，人也滑走了。\n\n今天就學這個：\n1️⃣ 離球還差一兩公尺，就先開始滑\n2️⃣ 前腳伸出去，膝蓋彎著\n3️⃣ 停下來的時候，剛好打到\n\n滑，就是慢慢煞車。力氣分散開來，膝蓋比較輕鬆，也比較快回到中間。\n\n第一次練，先不要拿球，跑幾步、滑一下，抓到「在哪裡會停」就好。\n\n再掃！再掃！……停。\n\n你們那邊有紅土嗎？\n\nIf you slide after the hit, you can't get back for the next ball. Start sliding a meter or two early, front foot out, knee bent, and stop just as you hit. Curling explains it best. 🥌\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #紅土",
  "threads": "紅土滑步的重點只有一個：先滑，再打。\n\n離球還差一兩公尺就開始滑，停下來的時候剛好打到。\n打完才滑，人就跟冰壺一樣，一路滑出去。\n\n再掃！再掃！……停。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -403,5 +415,10 @@
    "示意圖"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "06f5d2331d1480fee882083450022af94dc189a4",
+ "en": {
+  "title": "Clay: slide before you hit, not after",
+  "ig": "If you slide after the hit, you can't get back for the next ball. Start sliding a meter or two early, front foot out, knee bent, and stop just as you hit. Curling explains it best. 🥌"
+ }
 }
