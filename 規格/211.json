@@ -3,12 +3,12 @@
  "series": "霓虹網球教室",
  "ep": 62,
  "color": "#00F0FF",
- "name": "打深一點_地段決定一切",
- "file": "影片/211_打深一點_地段決定一切.mp4",
- "cover": "首圖/211_打深一點_地段決定一切.jpg",
- "music": "音軌/211_打深一點_地段決定一切_音樂.m4a",
- "sfx": "音軌/211_打深一點_地段決定一切_音效.m4a",
- "key": "付錢",
+ "name": "球打多深_他才會往後退",
+ "file": "影片/211_球打多深_他才會往後退.mp4",
+ "cover": "首圖/211_球打多深_他才會往後退.jpg",
+ "music": "音軌/211_球打多深_他才會往後退_音樂.m4a",
+ "sfx": "音軌/211_球打多深_他才會往後退_音效.m4a",
+ "key": "往後退",
  "size": [
   1080,
   1920
@@ -61,11 +61,12 @@
    ],
    "need": 4.0,
    "words": 14,
-   "text": "球落在這一排／對手為什麼要付錢？",
+   "text": "球打多深／他才會往後退？",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "How deep before he has to back up?"
   },
   {
    "t": [
@@ -79,7 +80,8 @@
    "y": [
     1370,
     1497
-   ]
+   ],
+   "en": "Tonight's game: Hit It Deeper."
   },
   {
    "t": [
@@ -93,7 +95,8 @@
    "y": [
     1367,
     1500
-   ]
+   ],
+   "en": "Next to the net, it's cheap."
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "y": [
     1370,
     1497
-   ]
+   ],
+   "en": "Closer to the baseline, it's pricey."
   },
   {
    "t": [
@@ -121,7 +125,8 @@
    "y": [
     1370,
     1497
-   ]
+   ],
+   "en": "Hit it short, and he steps in."
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "y": [
     1370,
     1497
-   ]
+   ],
+   "en": "You win 41% of those."
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "y": [
     1370,
     1497
-   ]
+   ],
+   "en": "Hit it deep, and he has to back up."
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "y": [
     1368,
     1499
-   ]
+   ],
+   "en": "You win 50% of those."
   },
   {
    "t": [
@@ -177,7 +185,8 @@
    "y": [
     1365,
     1502
-   ]
+   ],
+   "en": "1.5 meters inside the baseline:"
   },
   {
    "t": [
@@ -191,7 +200,8 @@
    "y": [
     1368,
     1499
-   ]
+   ],
+   "en": "buy the whole row."
   },
   {
    "t": [
@@ -205,7 +215,8 @@
    "y": [
     1297,
     1570
-   ]
+   ],
+   "en": "Every step back, he pays."
   },
   {
    "t": [
@@ -219,7 +230,8 @@
    "y": [
     1374,
     1493
-   ]
+   ],
+   "en": "That's one expensive toll."
   }
  ],
  "labels": [
@@ -284,7 +296,7 @@
    50.58
   ]
  ],
- "ig": "網球場也有地段。\n\n接發球落在發球區，這一分贏四成一。落在後半場，贏五成。\n同樣一顆球，只差落點，就差了快一成。\n\n目標設在底線前一公尺半，那一排最貴。\n對手只能一直往後退，每退一步都在付過路費。\n\n你的球，通常落在哪一格？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #打深一點 #桌遊",
+ "ig": "網球場也有地段。\n\n接發球落在發球區，這一分贏四成一。落在後半場，贏五成。\n同樣一顆球，只差落點，就差了快一成。\n\n目標設在底線前一公尺半，那一排最貴。\n對手只能一直往後退，每退一步都在付過路費。\n\n你的球，通常落在哪一格？\n\nA tennis court has good neighborhoods, too 🎲 A return that lands in the service box wins 41% of the points. Land it in the back half, and it's 50%. Aim 1.5 meters inside the baseline, the most expensive row, and make him pay for every step back. Where do your balls usually land?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #打深一點 #桌遊",
  "threads": "球落在發球區，贏四成一。\n落在後半場，贏五成。\n\n網球場也是看地段的，越靠底線越貴。\n\n你的球通常落在哪一格？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -296,5 +308,10 @@
    "練習目標，不是統計數字；球場底線到發球線 5.485 公尺"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "55c9bc421149ddccd8b080c2017ad4a548540d64",
+ "en": {
+  "title": "How deep before he has to back up?",
+  "ig": "A tennis court has good neighborhoods, too 🎲 A return that lands in the service box wins 41% of the points. Land it in the back half, and it's 50%. Aim 1.5 meters inside the baseline, the most expensive row, and make him pay for every step back. Where do your balls usually land?"
+ }
 }
