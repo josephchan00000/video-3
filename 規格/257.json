@@ -93,7 +93,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "10 levels of spicy. How far can you go?"
   },
   {
    "t": [
@@ -107,7 +108,8 @@
    "y": [
     1349,
     1458
-   ]
+   ],
+   "en": "The spice challenge. Ten levels."
   },
   {
    "t": [
@@ -121,7 +123,8 @@
    "y": [
     1352,
     1455
-   ]
+   ],
+   "en": "The rule: one bite, one ball."
   },
   {
    "t": [
@@ -135,7 +138,8 @@
    "y": [
     1346,
     1461
-   ]
+   ],
+   "en": "Level one. Not bad."
   },
   {
    "t": [
@@ -149,7 +153,8 @@
    "y": [
     1343,
     1464
-   ]
+   ],
+   "en": "Level three… a little warm."
   },
   {
    "t": [
@@ -163,7 +168,8 @@
    "y": [
     1359,
     1448
-   ]
+   ],
+   "en": "Level five. I can hear the ocean."
   },
   {
    "t": [
@@ -177,7 +183,8 @@
    "y": [
     1343,
     1464
-   ]
+   ],
+   "en": "Level seven…"
   },
   {
    "t": [
@@ -191,7 +198,8 @@
    "y": [
     1345,
     1462
-   ]
+   ],
+   "en": "…Grandma?"
   },
   {
    "t": [
@@ -205,7 +213,8 @@
    "y": [
     1346,
     1461
-   ]
+   ],
+   "en": "Look how skinny you've gotten."
   },
   {
    "t": [
@@ -219,7 +228,8 @@
    "y": [
     1361,
     1446
-   ]
+   ],
+   "en": "(Guest: feels nothing)"
   },
   {
    "t": [
@@ -233,7 +243,8 @@
    "y": [
     1343,
     1464
-   ]
+   ],
+   "en": "Level. Ten."
   },
   {
    "t": [
@@ -247,7 +258,8 @@
    "y": [
     1345,
     1462
-   ]
+   ],
+   "en": "Ch… challenge complete."
   },
   {
    "t": [
@@ -261,7 +273,8 @@
    "y": [
     1355,
     1452
-   ]
+   ],
+   "en": "Sorry, that was just the garnish."
   },
   {
    "t": [
@@ -275,7 +288,8 @@
    "y": [
     1392,
     1539
-   ]
+   ],
+   "en": "This is level one."
   }
  ],
  "labels": [],
@@ -321,8 +335,13 @@
    53.04
   ]
  ],
- "ig": "辣度挑戰，一共十級🌶️\n規則：吃一口，打一球。\n\n第一級，還行。\n第三級，有點熱。\n第五級，主持人聽到海的聲音。\n第七級，主持人看到外婆。「你怎麼瘦成這樣。」\n（來賓：沒感覺）\n\n第十級結束，牛奶端著一個盤子走進來：\n「不好意思，剛剛是擺盤。」\n\n你最多吃到幾級？老實說。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #辣度挑戰 #吃辣",
+ "ig": "辣度挑戰，一共十級🌶️\n規則：吃一口，打一球。\n\n第一級，還行。\n第三級，有點熱。\n第五級，主持人聽到海的聲音。\n第七級，主持人看到外婆。「你怎麼瘦成這樣。」\n（來賓：沒感覺）\n\n第十級結束，牛奶端著一個盤子走進來：\n「不好意思，剛剛是擺盤。」\n\n你最多吃到幾級？老實說。\n\nOne bite, one ball, ten levels. By level seven the host is talking to his grandma. Then the real dish arrives 🌶️\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #辣度挑戰 #吃辣",
  "threads": "辣度挑戰第七級，主持人看到外婆。\n\n第十級結束，攝影棚燒掉一半，牛奶端著盤子走進來：「不好意思，剛剛是擺盤。」\n\n你最多吃到幾級？老實說。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "4c529ecb18879caebe9c66a17b56be9c215b3588",
+ "en": {
+  "title": "10 levels of spicy. How far can you go?",
+  "ig": "One bite, one ball, ten levels. By level seven the host is talking to his grandma. Then the real dish arrives 🌶️"
+ }
 }
