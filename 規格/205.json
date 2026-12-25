@@ -77,7 +77,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Same shot, three times. Why 6 m apart?"
   },
   {
    "t": [
@@ -91,7 +92,8 @@
    "y": [
     1369,
     1458
-   ]
+   ],
+   "en": "You can't see wind. With smoke, you can."
   },
   {
    "t": [
@@ -105,7 +107,8 @@
    "y": [
     240,
     1458
-   ]
+   ],
+   "en": "No wind: it lands one meter in."
   },
   {
    "t": [
@@ -119,7 +122,8 @@
    "y": [
     240,
     1458
-   ]
+   ],
+   "en": "Tailwind: the same shot goes 3 m longer."
   },
   {
    "t": [
@@ -133,7 +137,8 @@
    "y": [
     240,
     1458
-   ]
+   ],
+   "en": "Headwind: the same shot drops 3 m shorter."
   },
   {
    "t": [
@@ -147,7 +152,8 @@
    "y": [
     240,
     1458
-   ]
+   ],
+   "en": "Crosswind: it drifts over a meter wide."
   },
   {
    "t": [
@@ -161,7 +167,8 @@
    "y": [
     1365,
     1462
-   ]
+   ],
+   "en": "And this wind only rustles the leaves."
   },
   {
    "t": [
@@ -175,7 +182,8 @@
    "y": [
     1372,
     1455
-   ]
+   ],
+   "en": "So aim one meter farther inside."
   },
   {
    "t": [
@@ -189,7 +197,8 @@
    "y": [
     1360,
     1467
-   ]
+   ],
+   "en": "Tailwind: hit low. Headwind: hit deep."
   },
   {
    "t": [
@@ -203,7 +212,8 @@
    "y": [
     1365,
     1462
-   ]
+   ],
+   "en": "Before you play, check the leaves."
   },
   {
    "t": [
@@ -217,7 +227,8 @@
    "y": [
     1369,
     1452
-   ]
+   ],
+   "en": "You didn't miss. The wind borrowed it."
   }
  ],
  "labels": [
@@ -399,7 +410,7 @@
    43.75
   ]
  ],
- "ig": "同一拍，順風多飛三公尺，逆風少飛三公尺，側風偏一公尺多。\n\n這還只是三級風，樹葉一直在動的那種。\n\n風大的日子：\n目標往裡面縮一公尺。\n順風打低，逆風打深。\n打之前，先看一眼樹葉。\n\n不是你打歪，是風借走了。\n\n你最怕順風、逆風，還是側風？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #風",
+ "ig": "同一拍，順風多飛三公尺，逆風少飛三公尺，側風偏一公尺多。\n\n這還只是三級風，樹葉一直在動的那種。\n\n風大的日子：\n目標往裡面縮一公尺。\n順風打低，逆風打深。\n打之前，先看一眼樹葉。\n\n不是你打歪，是風借走了。\n\n你最怕順風、逆風，還是側風？\n\nOne swing, three winds: a tailwind adds three meters, a headwind takes three away, and a crosswind moves it over a meter 🍃 On windy days, aim a meter farther inside. And check the leaves first.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #風",
  "threads": "同一拍，順風和逆風的落點差六公尺。這還只是三級風。\n\n風大就把目標往裡面縮一公尺。你最怕哪一種風？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -419,5 +430,10 @@
    "Tennis Ireland：順風過網壓低、加上旋、少用力；Tennis.com「Winning in the wind」：逆風可以瞄深一點"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "c11ef55a492d22f7a85d0db687e3722c5d086077",
+ "en": {
+  "title": "Same shot, three times. Why 6 m apart?",
+  "ig": "One swing, three winds: a tailwind adds three meters, a headwind takes three away, and a crosswind moves it over a meter 🍃 On windy days, aim a meter farther inside. And check the leaves first."
+ }
 }
