@@ -3,12 +3,12 @@
  "series": "霓虹網球教室",
  "ep": 75,
  "color": "#00F0FF",
- "name": "鞋底的人字紋在做什麼",
- "file": "影片/251_鞋底的人字紋在做什麼.mp4",
- "cover": "首圖/251_鞋底的人字紋在做什麼.jpg",
- "music": "音軌/251_鞋底的人字紋在做什麼_音樂.m4a",
- "sfx": "音軌/251_鞋底的人字紋在做什麼_音效.m4a",
- "key": "做什麼",
+ "name": "急停會滑_看一下你的鞋底",
+ "file": "影片/251_急停會滑_看一下你的鞋底.mp4",
+ "cover": "首圖/251_急停會滑_看一下你的鞋底.jpg",
+ "music": "音軌/251_急停會滑_看一下你的鞋底_音樂.m4a",
+ "sfx": "音軌/251_急停會滑_看一下你的鞋底_音效.m4a",
+ "key": "你的鞋底",
  "size": [
   1080,
   1920
@@ -65,11 +65,12 @@
    ],
    "need": 3.75,
    "words": 13,
-   "text": "網球鞋底的紋路／到底在做什麼？",
+   "text": "急停會滑？／看一下你的鞋底",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Sliding when you stop? Check your soles."
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1385,
     1487
-   ]
+   ],
+   "en": "This isn't a tire."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1385,
     1487
-   ]
+   ],
+   "en": "It's the bottom of your shoe."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1334,
     1538
-   ]
+   ],
+   "en": "Every surface has its own pattern."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1385,
     1487
-   ]
+   ],
+   "en": "Herringbone bites into the clay,"
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1385,
     1487
-   ]
+   ],
+   "en": "then shakes it off."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1385,
     1487
-   ]
+   ],
+   "en": "Same speed, sudden stop."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     422,
     1538
-   ]
+   ],
+   "en": "Short on hard court. Longer on clay."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1385,
     1487
-   ]
+   ],
+   "en": "(He's not wearing shoes)"
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     1385,
     1487
-   ]
+   ],
+   "en": "(Neither is he)"
   },
   {
    "t": [
@@ -209,7 +219,8 @@
    "y": [
     1385,
     1487
-   ]
+   ],
+   "en": "You can't stop if you can't grip."
   }
  ],
  "labels": [
@@ -333,7 +344,7 @@
    51.54
   ]
  ],
- "ig": "這不是輪胎，是你的鞋底。\n\n紅土鞋整片人字紋，咬得住土，也甩得掉土。硬地鞋混著來，腳掌多一塊轉圈的地方。草地鞋是小圓釘。\n\n同樣的速度急停，硬地大概 0.8 公尺停住，紅土要滑到 1.4 公尺。\n所以在紅土要早一點煞車。\n\n你的鞋底是哪一種？現在翻過來看看。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球鞋 #鞋底",
+ "ig": "這不是輪胎，是你的鞋底。\n\n紅土鞋整片人字紋，咬得住土，也甩得掉土。硬地鞋混著來，腳掌多一塊轉圈的地方。草地鞋是小圓釘。\n\n同樣的速度急停，硬地大概 0.8 公尺停住，紅土要滑到 1.4 公尺。\n所以在紅土要早一點煞車。\n\n你的鞋底是哪一種？現在翻過來看看。\n\nThat's not a tire, it's your shoe 👟 Clay soles are all herringbone, hard-court soles are a mix, and grass soles have little studs. From the same speed you stop in 0.8 m on hard court and 1.4 m on clay, so brake early.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球鞋 #鞋底",
  "threads": "同樣的速度急停：\n硬地大概 0.8 公尺，紅土 1.4 公尺。\n\n所以在紅土要早一點煞車。\n\n你的鞋底是哪一種紋路？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -349,5 +360,10 @@
    "自己算的：每秒 4 公尺急停，距離 = 速度² ÷（2 × 摩擦係數 × 9.8），紅土用 0.6、硬地用 1.0"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "d16c75204e0a4d2a837393281c3f86420345153d",
+ "en": {
+  "title": "Sliding when you stop? Check your soles.",
+  "ig": "That's not a tire, it's your shoe 👟 Clay soles are all herringbone, hard-court soles are a mix, and grass soles have little studs. From the same speed you stop in 0.8 m on hard court and 1.4 m on clay, so brake early."
+ }
 }
