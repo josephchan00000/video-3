@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Forehand: should the left foot step in?"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1301,
     1501
-   ]
+   ],
+   "en": "Forehand manual. Parts: left foot, right foot."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1355,
     1447
-   ]
+   ],
+   "en": "They used to teach: left foot, step in."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "need": 4.25,
    "words": 15,
    "text": "球太快的時候，跨到一半，球就過去了。",
-   "y": null
+   "y": null,
+   "en": "On fast balls, it's gone before you step."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1301,
     1499
-   ]
+   ],
+   "en": "So now: open stance. Plant right, and turn."
   },
   {
    "t": [
@@ -133,7 +138,8 @@
    "need": 5.0,
    "words": 18,
    "text": "職業選手的正拍，一百球有八十四球，這樣打。",
-   "y": null
+   "y": null,
+   "en": "84 of 100 pro forehands are hit this way."
   },
   {
    "t": [
@@ -144,7 +150,8 @@
    "need": 4.25,
    "words": 15,
    "text": "可是球慢、來得及，就跨：球速多六公里。",
-   "y": null
+   "y": null,
+   "en": "Slow ball? Step in: six km/h faster."
   },
   {
    "t": [
@@ -158,7 +165,8 @@
    "y": [
     1301,
     1501
-   ]
+   ],
+   "en": "Today: right foot first. Time left? Step in."
   },
   {
    "t": [
@@ -172,7 +180,8 @@
    "y": [
     1355,
     1447
-   ]
+   ],
+   "en": "If you have an extra foot, call support."
   }
  ],
  "labels": [
@@ -321,7 +330,7 @@
    54.0
   ]
  ],
- "ig": "正拍說明書，零件：左腳一隻、右腳一隻。\n\n以前都教你左腳跨出去。\n現在的職業選手，一百顆正拍有八十四顆是「打開站」：\n右腳踩住，轉身就打。因為球太快，跨到一半就過去了。\n\n可是球慢、來得及的時候，還是要跨，球速平均多 6 公里。\n\n今天就練：先踩右腳。來得及，左腳再跨。\n（左撇子的朋友，左右對調就好）\n\n如果多出一隻腳，請打客服。🦶\n\n你打正拍，是打開站還是跨出去？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #正拍 #網球教學",
+ "ig": "正拍說明書，零件：左腳一隻、右腳一隻。\n\n以前都教你左腳跨出去。\n現在的職業選手，一百顆正拍有八十四顆是「打開站」：\n右腳踩住，轉身就打。因為球太快，跨到一半就過去了。\n\n可是球慢、來得及的時候，還是要跨，球速平均多 6 公里。\n\n今天就練：先踩右腳。來得及，左腳再跨。\n（左撇子的朋友，左右對調就好）\n\n如果多出一隻腳，請打客服。🦶\n\n你打正拍，是打開站還是跨出去？\n\nPros hit about 84% of forehands from an open stance 🦶 When the ball is slow and you have time, step in: it's about 6 km/h faster.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #正拍 #網球教學",
  "threads": "職業選手的正拍，一百顆有八十四顆是打開站，左腳根本沒跨。\n\n但是球慢的時候跨出去，球速平均多 6 公里。\n所以先踩右腳，來得及左腳再跨就好。\n\n你是哪一派？多出來的腳請打客服。🦶\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -341,5 +350,10 @@
    "練習建議：兩種站法的第一步都是外側腳，這句是教學順序，不是統計"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "8f49d098917a244553b3a1fe70b596e5d40e1e99",
+ "en": {
+  "title": "Forehand: should the left foot step in?",
+  "ig": "Pros hit about 84% of forehands from an open stance 🦶 When the ball is slow and you have time, step in: it's about 6 km/h faster."
+ }
 }
