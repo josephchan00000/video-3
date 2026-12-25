@@ -77,7 +77,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "How do you beat someone who never misses?"
   },
   {
    "t": [
@@ -91,7 +92,8 @@
    "y": [
     1374,
     1469
-   ]
+   ],
+   "en": "We have received your ball."
   },
   {
    "t": [
@@ -105,7 +107,8 @@
    "y": [
     1367,
     1482
-   ]
+   ],
+   "en": "It has been returned."
   },
   {
    "t": [
@@ -119,7 +122,8 @@
    "y": [
     1367,
     1477
-   ]
+   ],
+   "en": "To hit left, press one."
   },
   {
    "t": [
@@ -133,7 +137,8 @@
    "y": [
     1367,
     1477
-   ]
+   ],
+   "en": "To hit right, press three."
   },
   {
    "t": [
@@ -147,7 +152,8 @@
    "y": [
     1367,
     1480
-   ]
+   ],
+   "en": "Whatever you press, he's there."
   },
   {
    "t": [
@@ -161,7 +167,8 @@
    "y": [
     1370,
     1474
-   ]
+   ],
+   "en": "Each of your shots goes in 90%."
   },
   {
    "t": [
@@ -175,7 +182,8 @@
    "y": [
     1370,
     1474
-   ]
+   ],
+   "en": "Ten in a row? Only 35%."
   },
   {
    "t": [
@@ -189,7 +197,8 @@
    "y": [
     1367,
     1482
-   ]
+   ],
+   "en": "Don't try to outlast him."
   },
   {
    "t": [
@@ -203,7 +212,8 @@
    "y": [
     1370,
     1477
-   ]
+   ],
+   "en": "For short and low, press zero."
   },
   {
    "t": [
@@ -217,7 +227,8 @@
    "y": [
     1379,
     1465
-   ]
+   ],
+   "en": "Inside the service line is enough."
   },
   {
    "t": [
@@ -231,7 +242,8 @@
    "y": [
     1367,
     1480
-   ]
+   ],
+   "en": "Now he has to leave his seat."
   },
   {
    "t": [
@@ -245,7 +257,8 @@
    "y": [
     1370,
     1477
-   ]
+   ],
+   "en": "He's not comfortable at the net."
   },
   {
    "t": [
@@ -259,7 +272,8 @@
    "y": [
     1370,
     1474
-   ]
+   ],
+   "en": "Hit the space behind him."
   },
   {
    "t": [
@@ -273,7 +287,8 @@
    "y": [
     1367,
     1476
-   ]
+   ],
+   "en": "Thank you for calling."
   },
   {
    "t": [
@@ -287,7 +302,8 @@
    "y": [
     1374,
     1473
-   ]
+   ],
+   "en": "There are 47 balls ahead of you."
   }
  ],
  "labels": [
@@ -348,7 +364,7 @@
    53.46
   ]
  ],
- "ig": "您的來球，我們已收到📞\n已為您轉回。\n\n打左邊請按一，打右邊請按三，不管按幾他都在。\n這種人不攻擊，只是一直還，等你自己失誤。\n\n算給你看：你每一拍有九成會進，連續十拍都進，只剩三成五。\n所以別跟他比耐心。\n\n要按零。切短、切低，落在發球線裡面就夠了，不用切得多漂亮。\n他只好離開座位往前跑，到了網前又不習慣，這時候再打他身後的空位。\n\n恭喜，贏一分。您前面還有四十七球。\n\n你們球場有沒有一個這樣的人？是誰先不要講名字😂\n\n（0.9 連乘十次＝0.35。叫他上網是好幾位教練對付這種打法的共同建議）\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球戰術",
+ "ig": "您的來球，我們已收到📞\n已為您轉回。\n\n打左邊請按一，打右邊請按三，不管按幾他都在。\n這種人不攻擊，只是一直還，等你自己失誤。\n\n算給你看：你每一拍有九成會進，連續十拍都進，只剩三成五。\n所以別跟他比耐心。\n\n要按零。切短、切低，落在發球線裡面就夠了，不用切得多漂亮。\n他只好離開座位往前跑，到了網前又不習慣，這時候再打他身後的空位。\n\n恭喜，贏一分。您前面還有四十七球。\n\n你們球場有沒有一個這樣的人？是誰先不要講名字😂\n\n（0.9 連乘十次＝0.35。叫他上網是好幾位教練對付這種打法的共同建議）\n\nPlaying someone who gets everything back? Don't out-wait him. Slice it short, bring him to the net, then hit behind him. 📞\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球戰術",
  "threads": "有一種人，球打過去永遠有人接，問題就是解決不了📞\n\n每拍九成會進，連十拍只剩三成五，比耐心你會輸。\n\n切短、切低，落在發球線裡面，叫他離開底線。\n他到了網前，再打他身後的空位。\n\n你們球場也有一台這種客服嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -376,5 +392,9 @@
    "ITF Rules of Tennis，Rule 1：21 英呎＝6.40 公尺"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "en": {
+  "title": "How do you beat someone who never misses?",
+  "ig": "Playing someone who gets everything back? Don't out-wait him. Slice it short, bring him to the net, then hit behind him. 📞"
+ }
 }
