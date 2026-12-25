@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Lost a point? How long can you be upset?"
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1397,
     1500
-   ]
+   ],
+   "en": "Lost another point."
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     1397,
     1502
-   ]
+   ],
+   "en": "The racket went to outer space."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1408,
     1491
-   ]
+   ],
+   "en": "Welcome back. Today's class: ten seconds."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     1405,
     1492
-   ]
+   ],
+   "en": "Between points, you get 25 seconds."
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     1397,
     1502
-   ]
+   ],
+   "en": "For the first ten, you may be upset."
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     1401,
     1498
-   ]
+   ],
+   "en": "For the last 15, only the next ball."
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     1401,
     1496
-   ]
+   ],
+   "en": "Turn around. Racket in the other hand."
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     1397,
     1500
-   ]
+   ],
+   "en": "Breathe in."
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     1397,
     1500
-   ]
+   ],
+   "en": "A little more."
   },
   {
    "t": [
@@ -213,7 +223,8 @@
    "y": [
     1397,
     1500
-   ]
+   ],
+   "en": "Slowly out, until it's empty."
   },
   {
    "t": [
@@ -227,7 +238,8 @@
    "y": [
     1405,
     1493
-   ]
+   ],
+   "en": "Anger is a cloud. Watch it drift off."
   },
   {
    "t": [
@@ -241,7 +253,8 @@
    "y": [
     1408,
     1491
-   ]
+   ],
+   "en": "Then ask: where does the next ball go?"
   },
   {
    "t": [
@@ -255,7 +268,8 @@
    "y": [
     1411,
     1487
-   ]
+   ],
+   "en": "Today: do this after every lost point."
   },
   {
    "t": [
@@ -269,7 +283,8 @@
    "y": [
     1397,
     1501
-   ]
+   ],
+   "en": "Breathe in. …Breathe in again."
   }
  ],
  "labels": [
@@ -344,7 +359,7 @@
    54.12
   ]
  ],
- "ig": "輸一分可以難過。但是只有十秒。\n\n兩分中間最多 25 秒。前 10 秒拿來難過，後 15 秒只想下一球。\n\n① 先轉身，拍子換一隻手\n② 吸氣，再吸一點，然後慢慢吐到沒有\n③ 問自己一句：下一球，打哪裡？\n\n影片中間那段是真的十秒，可以跟著圓圈做一次。\n（她做完臉還是一樣，這是正常的。）\n\n你輸掉一分以後，第一個動作是什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球心理 #呼吸練習",
+ "ig": "輸一分可以難過。但是只有十秒。\n\n兩分中間最多 25 秒。前 10 秒拿來難過，後 15 秒只想下一球。\n\n① 先轉身，拍子換一隻手\n② 吸氣，再吸一點，然後慢慢吐到沒有\n③ 問自己一句：下一球，打哪裡？\n\n影片中間那段是真的十秒，可以跟著圓圈做一次。\n（她做完臉還是一樣，這是正常的。）\n\n你輸掉一分以後，第一個動作是什麼？\n\nYou get 25 seconds between points. Spend ten being upset and fifteen on the next ball 🧘 Turn around, breathe in, a little more, then slowly out. Her face stays like that. It's normal.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球心理 #呼吸練習",
  "threads": "輸掉一分，可以難過十秒，剩下十五秒要拿來想下一球。\n\n轉身、拍子換手、吸兩次、慢慢吐。影片裡那段是真的十秒，可以跟著做。\n\n你輸球以後最久氣多久？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -368,5 +383,10 @@
    "Loehr 第三階段「準備」：回到底線前，先決定下一球要做什麼"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "f711db1a0c67314df7643ff7133bdebcb7e4dff5",
+ "en": {
+  "title": "Lost a point? How long can you be upset?",
+  "ig": "You get 25 seconds between points. Spend ten being upset and fifteen on the next ball 🧘 Turn around, breathe in, a little more, then slowly out. Her face stays like that. It's normal."
+ }
 }
