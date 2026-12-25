@@ -77,7 +77,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Last one on Earth. Still training daily?"
   },
   {
    "t": [
@@ -91,7 +92,8 @@
    "y": [
     1335,
     1459
-   ]
+   ],
+   "en": "Day 9,000."
   },
   {
    "t": [
@@ -105,7 +107,8 @@
    "y": [
     1350,
     1447
-   ]
+   ],
+   "en": "Still no sound outside."
   },
   {
    "t": [
@@ -119,7 +122,8 @@
    "y": [
     1354,
     1443
-   ]
+   ],
+   "en": "Finished another tally mark today."
   },
   {
    "t": [
@@ -133,7 +137,8 @@
    "y": [
     1339,
     1458
-   ]
+   ],
+   "en": "There's plenty of food left."
   },
   {
    "t": [
@@ -147,7 +152,8 @@
    "y": [
     1339,
     1458
-   ]
+   ],
+   "en": "Sadly, it's all family."
   },
   {
    "t": [
@@ -161,7 +167,8 @@
    "y": [
     1345,
     1444
-   ]
+   ],
+   "en": "One ball against the wall, every day."
   },
   {
    "t": [
@@ -175,7 +182,8 @@
    "y": [
     1350,
     1439
-   ]
+   ],
+   "en": "The wall leads by 9,000."
   },
   {
    "t": [
@@ -189,7 +197,8 @@
    "y": [
     1350,
     1441
-   ]
+   ],
+   "en": "Today's ball rolled outside."
   },
   {
    "t": [
@@ -203,7 +212,8 @@
    "y": [
     1345,
     1446
-   ]
+   ],
+   "en": "That door hasn't opened in 9,000 days."
   },
   {
    "t": [
@@ -217,7 +227,8 @@
    "y": [
     1345,
     1446
-   ]
+   ],
+   "en": "That's okay. I can wait."
   },
   {
    "t": [
@@ -231,7 +242,8 @@
    "y": [
     1345,
     1446
-   ]
+   ],
+   "en": "Before bed, I check my date."
   },
   {
    "t": [
@@ -245,7 +257,8 @@
    "y": [
     1339,
     1458
-   ]
+   ],
+   "en": "Best before: forever."
   }
  ],
  "labels": [
@@ -295,8 +308,13 @@
    54.58
   ]
  ],
- "ig": "世界結束以後，酷罐頭一個人住在地堡裡。\n\n食物還很多，可惜都是親戚。\n他每天對牆打一球，目前牆領先九千分。\n\n第九千天，球滾出門縫了。\n然後，它自己滾回來了。\n\n你覺得，門外是誰？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #末日 #罐頭",
+ "ig": "世界結束以後，酷罐頭一個人住在地堡裡。\n\n食物還很多，可惜都是親戚。\n他每天對牆打一球，目前牆領先九千分。\n\n第九千天，球滾出門縫了。\n然後，它自己滾回來了。\n\n你覺得，門外是誰？\n\nAfter the end of the world, a can named Cool lives alone in a bunker 🥫 Plenty of food, but it's all family. The wall leads by 9,000. Then his ball rolls out under the door, and rolls back in by itself. Who do you think is outside?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #末日 #罐頭",
  "threads": "世界結束的第九千天。\n\n他每天對牆打一球，目前牆領先九千分。\n\n今天球滾出去了，又自己滾回來。門外是誰？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "025838cccbc42c4919399fb1c229dd61cbb9f3af",
+ "en": {
+  "title": "Last one on Earth. Still training daily?",
+  "ig": "After the end of the world, a can named Cool lives alone in a bunker 🥫 Plenty of food, but it's all family. The wall leads by 9,000. Then his ball rolls out under the door, and rolls back in by itself. Who do you think is outside?"
+ }
 }
