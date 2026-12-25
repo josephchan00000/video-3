@@ -3,12 +3,12 @@
  "series": "霓虹網球教室",
  "ep": 84,
  "color": "#00F0FF",
- "name": "第一發_十顆進六顆就夠",
- "file": "影片/281_第一發_十顆進六顆就夠.mp4",
- "cover": "首圖/281_第一發_十顆進六顆就夠.jpg",
- "music": "音軌/281_第一發_十顆進六顆就夠_音樂.m4a",
- "sfx": "音軌/281_第一發_十顆進六顆就夠_音效.m4a",
- "key": "才對",
+ "name": "職業選手第一發_十顆也失誤四顆",
+ "file": "影片/281_職業選手第一發_十顆也失誤四顆.mp4",
+ "cover": "首圖/281_職業選手第一發_十顆也失誤四顆.jpg",
+ "music": "音軌/281_職業選手第一發_十顆也失誤四顆_音樂.m4a",
+ "sfx": "音軌/281_職業選手第一發_十顆也失誤四顆_音效.m4a",
+ "key": "失誤四顆",
  "size": [
   1080,
   1920
@@ -65,11 +65,12 @@
    ],
    "need": 4.25,
    "words": 15,
-   "text": "一盤十個焦了四個／為什麼這樣才對？",
+   "text": "職業選手第一發／十顆也失誤四顆",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Pros miss 4 of 10 first serves, too"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1303,
     1564
-   ]
+   ],
+   "en": "First serves are like baking bread."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1370,
     1497
-   ]
+   ],
+   "en": "Turn the heat all the way up."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1368,
     1499
-   ]
+   ],
+   "en": "Four burned."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1368,
     1499
-   ]
+   ],
+   "en": "Six you can sell."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1378,
     1489
-   ]
+   ],
+   "en": "Pros get just over 60% in, too."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1378,
     1489
-   ]
+   ],
+   "en": "Too little heat, and none of them burn."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1367,
     1500
-   ]
+   ],
+   "en": "But nobody wants them."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1370,
     1497
-   ]
+   ],
+   "en": "The second tray is the key:"
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     1297,
     1570
-   ]
+   ],
+   "en": "a little less heat, and every one is good."
   },
   {
    "t": [
@@ -209,7 +219,8 @@
    "y": [
     1370,
     1497
-   ]
+   ],
+   "en": "Put both trays together. Perfect."
   },
   {
    "t": [
@@ -223,7 +234,8 @@
    "y": [
     1365,
     1502
-   ]
+   ],
+   "en": "Six. Ready to sell."
   }
  ],
  "labels": [
@@ -284,7 +296,7 @@
    51.25
   ]
  ],
- "ig": "第一發，跟烤麵包一樣。\n\n火開到最大，本來就會焦幾個。世界前五十名的第一發，平均也只進六成三。\n火太小，一個都不會焦，可是也沒有人想買。\n\n重點是第二盤：火小一點，每一個都要好。\n\n你的第一發，十顆會進幾顆？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #第一發 #麵包出爐",
+ "ig": "第一發，跟烤麵包一樣。\n\n火開到最大，本來就會焦幾個。世界前五十名的第一發，平均也只進六成三。\n火太小，一個都不會焦，可是也沒有人想買。\n\n重點是第二盤：火小一點，每一個都要好。\n\n你的第一發，十顆會進幾顆？\n\nA first serve is like baking with the heat all the way up: some will burn 🥖 Even the top 50 only get about 63% in. Your second serve is the next tray. A little less heat, and every one has to be good.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #第一發 #麵包出爐",
  "threads": "第一發十顆進六顆，就夠了。\n\n世界前五十名平均也只有六成三。全部都進，代表你火開太小。\n\n你的第一發，十顆會進幾顆？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -296,5 +308,10 @@
    "教學重點；ATP 官網〈Alcaraz & Sinner: Beyond The Numbers〉2024-07：巡迴賽第二發平均得分率 51%"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "bc06ccf6ac8a134030d76ef9edefdf1421c5222a",
+ "en": {
+  "title": "Pros miss 4 of 10 first serves, too",
+  "ig": "A first serve is like baking with the heat all the way up: some will burn 🥖 Even the top 50 only get about 63% in. Your second serve is the next tray. A little less heat, and every one has to be good."
+ }
 }

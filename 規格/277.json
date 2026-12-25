@@ -3,12 +3,12 @@
  "series": "霓虹網球教室",
  "ep": 82,
  "color": "#00F0FF",
- "name": "四個瓶蓋_練出準度",
- "file": "影片/277_四個瓶蓋_練出準度.mp4",
- "cover": "首圖/277_四個瓶蓋_練出準度.jpg",
- "music": "音軌/277_四個瓶蓋_練出準度_音樂.m4a",
- "sfx": "音軌/277_四個瓶蓋_練出準度_音效.m4a",
- "key": "怎麼教",
+ "name": "打球打不準_放四個瓶蓋練",
+ "file": "影片/277_打球打不準_放四個瓶蓋練.mp4",
+ "cover": "首圖/277_打球打不準_放四個瓶蓋練.jpg",
+ "music": "音軌/277_打球打不準_放四個瓶蓋練_音樂.m4a",
+ "sfx": "音軌/277_打球打不準_放四個瓶蓋練_音效.m4a",
+ "key": "四個瓶蓋",
  "size": [
   1080,
   1920
@@ -65,11 +65,12 @@
    ],
    "need": 3.75,
    "words": 13,
-   "text": "打球打不準／夜市老闆會怎麼教？",
+   "text": "打球打不準？／放四個瓶蓋練",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Can't hit your target? Use 4 bottle caps"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1385,
     1478
-   ]
+   ],
+   "en": "\"Step right up! Hit three, win a prize!\""
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1376,
     1487
-   ]
+   ],
+   "en": "Swing wild, and you hit nothing."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1381,
     1479
-   ]
+   ],
+   "en": "Put down four bottle caps as targets."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1376,
     1484
-   ]
+   ],
+   "en": "Aim at one at a time."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1381,
     1479
-   ]
+   ],
+   "en": "Watch the target. Forget your hand."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1376,
     1487
-   ]
+   ],
+   "en": "Hit it three times out of ten,"
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1376,
     1487
-   ]
+   ],
+   "en": "then move it farther out."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1376,
     1487
-   ]
+   ],
+   "en": "\"One short.\""
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     1376,
     1484
-   ]
+   ],
+   "en": "\"Want to go again?\""
   }
  ],
  "labels": [
@@ -263,7 +273,7 @@
    47.17
   ]
  ],
- "ig": "亂打，一顆都不會中。夜市早就教過你。\n\n① 放四個瓶蓋，當落點\n② 一次，只瞄一個\n③ 看目標，不要想你的手\n④ 十球打中三球，再把它往外移\n\n「差一顆。要不要再來一次？」\n\n你在夜市花最多錢的，是哪一攤？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #夜市",
+ "ig": "亂打，一顆都不會中。夜市早就教過你。\n\n① 放四個瓶蓋，當落點\n② 一次，只瞄一個\n③ 看目標，不要想你的手\n④ 十球打中三球，再把它往外移\n\n「差一顆。要不要再來一次？」\n\n你在夜市花最多錢的，是哪一攤？\n\nWant better aim? Learn from the balloon stall 🎯 Put down four bottle caps and aim at one at a time. Watch the target, not your hand. Hit it three times out of ten, then move it farther out.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #夜市",
  "threads": "打不準，可能是你沒有在瞄。\n\n放四個瓶蓋，一次只瞄一個，十球中三球再往外移。\n\n你打球的時候，真的有選落點嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -279,5 +289,10 @@
    "Tennis.com〈Target practice〉、TennisOne〈The Art of Target Practice〉"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "bc06ccf6ac8a134030d76ef9edefdf1421c5222a",
+ "en": {
+  "title": "Can't hit your target? Use 4 bottle caps",
+  "ig": "Want better aim? Learn from the balloon stall 🎯 Put down four bottle caps and aim at one at a time. Watch the target, not your hand. Hit it three times out of ten, then move it farther out."
+ }
 }
