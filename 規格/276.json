@@ -3,12 +3,12 @@
  "series": "霓虹世界檔案",
  "ep": 90,
  "color": "#A855F7",
- "name": "天上的三百個光點",
- "file": "影片/276_天上的三百個光點.mp4",
- "cover": "首圖/276_天上的三百個光點.jpg",
- "music": "音軌/276_天上的三百個光點_音樂.m4a",
- "sfx": "音軌/276_天上的三百個光點_音效.m4a",
- "key": "天上",
+ "name": "三百台無人機_排出一個人發球",
+ "file": "影片/276_三百台無人機_排出一個人發球.mp4",
+ "cover": "首圖/276_三百台無人機_排出一個人發球.jpg",
+ "music": "音軌/276_三百台無人機_排出一個人發球_音樂.m4a",
+ "sfx": "音軌/276_三百台無人機_排出一個人發球_音效.m4a",
+ "key": "一個人發球",
  "size": [
   1080,
   1920
@@ -65,11 +65,12 @@
    ],
    "need": 3.5,
    "words": 12,
-   "text": "今晚的球場／為什麼開在天上？",
+   "text": "三百台無人機／排出一個人發球",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "300 drones. One giant tennis serve."
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "need": 2.5,
    "words": 8,
    "text": "今晚的球場，在天上。",
-   "y": null
+   "y": null,
+   "en": "Tonight, the court is in the sky."
   },
   {
    "t": [
@@ -91,7 +93,8 @@
    "need": 3.0,
    "words": 10,
    "text": "三百個光點，排成一個人。",
-   "y": null
+   "y": null,
+   "en": "300 lights make one person."
   },
   {
    "t": [
@@ -102,7 +105,8 @@
    "need": 3.25,
    "words": 11,
    "text": "每一顆，只負責亮一個地方。",
-   "y": null
+   "y": null,
+   "en": "Each one has just one spot to light."
   },
   {
    "t": [
@@ -113,7 +117,8 @@
    "need": 2.25,
    "words": 7,
    "text": "球，飛過整座城市。",
-   "y": null
+   "y": null,
+   "en": "The ball flies over the whole city."
   },
   {
    "t": [
@@ -124,7 +129,8 @@
    "need": 3.0,
    "words": 10,
    "text": "每個人，都抬頭看了一下。",
-   "y": null
+   "y": null,
+   "en": "Everyone looked up for a moment."
   },
   {
    "t": [
@@ -135,7 +141,8 @@
    "need": 1.8,
    "words": 4,
    "text": "然後，熄掉。",
-   "y": null
+   "y": null,
+   "en": "Then the lights went out."
   },
   {
    "t": [
@@ -146,7 +153,8 @@
    "need": 2.25,
    "words": 7,
    "text": "電池，剩百分之八。",
-   "y": null
+   "y": null,
+   "en": "Battery: 8%."
   }
  ],
  "labels": [],
@@ -184,8 +192,13 @@
    50.08
   ]
  ],
- "ig": "今晚的球場，在天上。\n\n三百架無人機，排成一個人。\n每一顆只負責亮一個地方，合起來就會發球。\n\n那顆球飛過整座城市，每個人都抬頭看了一下。\n然後，熄掉。\n\n（電池，剩百分之八。）\n\n你家樓上看得到星星嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #無人機 #夜景",
+ "ig": "今晚的球場，在天上。\n\n三百架無人機，排成一個人。\n每一顆只負責亮一個地方，合起來就會發球。\n\n那顆球飛過整座城市，每個人都抬頭看了一下。\n然後，熄掉。\n\n（電池，剩百分之八。）\n\n你家樓上看得到星星嗎？\n\nTonight, the court is in the sky ✨ 300 drones make one person, and each one lights up just one spot. The ball flew over the whole city, and everyone looked up. Then the lights went out. Can you see the stars from your roof?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #無人機 #夜景",
  "threads": "三百個光點排成一個人，發了一顆球。\n\n球飛過整座城市，然後熄掉。\n\n如果是你，想在天上排出什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "f711db1a0c67314df7643ff7133bdebcb7e4dff5",
+ "en": {
+  "title": "300 drones. One giant tennis serve.",
+  "ig": "Tonight, the court is in the sky ✨ 300 drones make one person, and each one lights up just one spot. The ball flew over the whole city, and everyone looked up. Then the lights went out. Can you see the stars from your roof?"
+ }
 }
