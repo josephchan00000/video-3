@@ -3,12 +3,12 @@
  "series": "霓虹網球教室",
  "ep": 69,
  "color": "#00F0FF",
- "name": "二十顆不掉_穩比強重要",
- "file": "影片/234_二十顆不掉_穩比強重要.mp4",
- "cover": "首圖/234_二十顆不掉_穩比強重要.jpg",
- "music": "音軌/234_二十顆不掉_穩比強重要_音樂.m4a",
- "sfx": "音軌/234_二十顆不掉_穩比強重要_音效.m4a",
- "key": "二十顆",
+ "name": "九成會進的球_連打二十顆剩一成",
+ "file": "影片/234_九成會進的球_連打二十顆剩一成.mp4",
+ "cover": "首圖/234_九成會進的球_連打二十顆剩一成.jpg",
+ "music": "音軌/234_九成會進的球_連打二十顆剩一成_音樂.m4a",
+ "sfx": "音軌/234_九成會進的球_連打二十顆剩一成_音效.m4a",
+ "key": "剩一成",
  "size": [
   1080,
   1920
@@ -61,11 +61,12 @@
    ],
    "need": 3.75,
    "words": 13,
-   "text": "每顆九成把握／能連過二十顆嗎？",
+   "text": "九成會進的球／連打二十顆剩一成",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "90% sure each time, but 20 in a row?"
   },
   {
    "t": [
@@ -79,7 +80,8 @@
    "y": [
     1379,
     1481
-   ]
+   ],
+   "en": "One block every time it clears the net."
   },
   {
    "t": [
@@ -93,7 +95,8 @@
    "y": [
     1379,
     1484
-   ]
+   ],
+   "en": "The goal: 20 blocks."
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "y": [
     1391,
     1469
-   ]
+   ],
+   "en": "90% on every ball sounds safe."
   },
   {
    "t": [
@@ -121,7 +125,8 @@
    "y": [
     1385,
     1474
-   ]
+   ],
+   "en": "20 in a row? Only 12%."
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "y": [
     1384,
     1479
-   ]
+   ],
+   "en": "At 95% a ball, it's 36%."
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "y": [
     1384,
     1476
-   ]
+   ],
+   "en": "At 98% a ball, it's 67%."
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "y": [
     1379,
     1481
-   ]
+   ],
+   "en": "A bit steadier helps a lot."
   },
   {
    "t": [
@@ -177,7 +185,8 @@
    "y": [
     1396,
     1464
-   ]
+   ],
+   "en": "Even pros give one away every 12 or 13."
   },
   {
    "t": [
@@ -191,7 +200,8 @@
    "y": [
     1379,
     1484
-   ]
+   ],
+   "en": "Block 17."
   },
   {
    "t": [
@@ -205,7 +215,8 @@
    "y": [
     1387,
     1475
-   ]
+   ],
+   "en": "Block 18. He goes for something fancy."
   },
   {
    "t": [
@@ -219,7 +230,8 @@
    "y": [
     1379,
     1484
-   ]
+   ],
+   "en": "\"Nineteen.\""
   },
   {
    "t": [
@@ -233,7 +245,8 @@
    "y": [
     1398,
     1462
-   ]
+   ],
+   "en": "Today: 1 meter over the net, 20 in a row."
   },
   {
    "t": [
@@ -247,7 +260,8 @@
    "y": [
     1379,
     1482
-   ]
+   ],
+   "en": "\"…From the top.\""
   }
  ],
  "labels": [
@@ -323,7 +337,7 @@
    59.17
   ]
  ],
- "ig": "每過一次網，就疊一塊積木。目標：二十塊。\n\n「我每顆都有九成把握啊。」\n連過二十顆的機會，只剩 12%。\n練到九成五，變 36%。\n練到九成八，變 67%。\n\n穩一點點，差很多。\n\n職業選手比賽裡，平均每打十二三顆，也會送一顆。\n然後第十八塊，有人想打漂亮的。\n\n……從頭來。\n\n你跟球友最多連過幾顆？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球練習 #穩定性",
+ "ig": "每過一次網，就疊一塊積木。目標：二十塊。\n\n「我每顆都有九成把握啊。」\n連過二十顆的機會，只剩 12%。\n練到九成五，變 36%。\n練到九成八，變 67%。\n\n穩一點點，差很多。\n\n職業選手比賽裡，平均每打十二三顆，也會送一顆。\n然後第十八塊，有人想打漂亮的。\n\n……從頭來。\n\n你跟球友最多連過幾顆？\n\nOne block every time the ball clears the net 🧱 90% on every ball sounds great, but 20 in a row is only 12%. At 95% it's 36%, and at 98% it's 67%. Even pros give one away every 12 or 13 balls. Then, on block 18, someone wanted to be fancy. What's your longest rally?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球練習 #穩定性",
  "threads": "每顆球都有九成把握，連過二十顆的機會是多少？\n\n12%。\n\n練到九成八，才有 67%。\n所以先練不掉，再練好球。\n\n你們最高紀錄是幾顆？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -343,5 +357,10 @@
    "這支片子訂的練習目標，不是規定"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "3563d651ce27cb8388e5be5738c9913983c86224",
+ "en": {
+  "title": "90% sure each time, but 20 in a row?",
+  "ig": "One block every time the ball clears the net 🧱 90% on every ball sounds great, but 20 in a row is only 12%. At 95% it's 36%, and at 98% it's 67%. Even pros give one away every 12 or 13 balls. Then, on block 18, someone wanted to be fancy. What's your longest rally?"
+ }
 }
