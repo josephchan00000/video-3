@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Lob over your head? You can still hit it"
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1375,
     1473
-   ]
+   ],
+   "en": "Lob over your head? Jump back."
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "Turn sideways, then run back."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1121,
     1477
-   ]
+   ],
+   "en": "Push off your right foot."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     234,
     1478
-   ]
+   ],
+   "en": "Switch legs in the air, like scissors."
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     234,
     1478
-   ]
+   ],
+   "en": "Hit it down at the highest point."
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     234,
     1476
-   ]
+   ],
+   "en": "Land left foot first to stay balanced."
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     1370,
     1480
-   ]
+   ],
+   "en": "Push, switch, hit, land."
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "Then remember to stop."
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     1370,
     1480
-   ]
+   ],
+   "en": "Difficulty: 3.2."
   }
  ],
  "labels": [
@@ -495,7 +505,7 @@
    49.92
   ]
  ],
- "ig": "高球飛過頭頂的時候，不要倒著跑。\n\n先側身，再往後跑。右腳用力蹬，空中換腳，像剪刀。最高點把球打下去，左腳先落地，才站得穩。\n\n蹬、換、打、落，四個字就記住了。左撇子左右相反。\n\n第一次練，請確認後面沒有游泳池。\n\n你打高壓球，會跳起來嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #高壓球",
+ "ig": "高球飛過頭頂的時候，不要倒著跑。\n\n先側身，再往後跑。右腳用力蹬，空中換腳，像剪刀。最高點把球打下去，左腳先落地，才站得穩。\n\n蹬、換、打、落，四個字就記住了。左撇子左右相反。\n\n第一次練，請確認後面沒有游泳池。\n\n你打高壓球，會跳起來嗎？\n\nLob over your head? Don't run backward facing the net. Turn sideways, run, push off your right foot, switch legs in the air, hit, land on the left ✂️ Lefties, mirror it. And check for a pool behind you.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #高壓球",
  "threads": "高球過頭的救法，叫剪刀腳：\n\n右腳蹬，空中換腳，最高點打，左腳落地。\n\n動作難度三點二，水花零點五。\n\n你敢往後跳著打嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -511,5 +521,10 @@
    "tennis.com/news/articles/smash-hits"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "2136f9c08562a0ce8798440d062d635c41566222",
+ "en": {
+  "title": "Lob over your head? You can still hit it",
+  "ig": "Lob over your head? Don't run backward facing the net. Turn sideways, run, push off your right foot, switch legs in the air, hit, land on the left ✂️ Lefties, mirror it. And check for a pool behind you."
+ }
 }
