@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Running back to the middle? Stop."
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1377,
     1484
-   ]
+   ],
+   "en": "You hit and run back to the middle."
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     805,
     1485
-   ]
+   ],
+   "en": "And you're still a step short."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1375,
     1485
-   ]
+   ],
+   "en": "Everywhere he can hit"
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     1375,
     1484
-   ]
+   ],
+   "en": "is this slice of pizza."
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     1375,
     1488
-   ]
+   ],
+   "en": "From the middle, the cut's uneven."
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     1377,
     1484
-   ]
+   ],
+   "en": "Cut it into two equal halves."
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     1382,
     1478
-   ]
+   ],
+   "en": "Where the knife stops is where you stand."
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     245,
     1478
-   ]
+   ],
+   "en": "Hit crosscourt: move back 2.5 meters."
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     241,
     1478
-   ]
+   ],
+   "en": "Down the line: you run almost 5 meters."
   },
   {
    "t": [
@@ -213,7 +223,8 @@
    "y": [
     1377,
     1483
-   ]
+   ],
+   "en": "Today: after you hit, look at him,"
   },
   {
    "t": [
@@ -227,7 +238,8 @@
    "y": [
     1375,
     1488
-   ]
+   ],
+   "en": "cut the slice in half, stand there."
   },
   {
    "t": [
@@ -241,7 +253,8 @@
    "y": [
     1385,
     1474
-   ]
+   ],
+   "en": "Right spot: both sides are equally far."
   },
   {
    "t": [
@@ -255,7 +268,8 @@
    "y": [
     1367,
     1496
-   ]
+   ],
+   "en": "\"Pineapple?\""
   },
   {
    "t": [
@@ -269,7 +283,8 @@
    "y": [
     1367,
     1496
-   ]
+   ],
+   "en": "\"Out.\""
   }
  ],
  "labels": [
@@ -378,7 +393,7 @@
    50.25
   ]
  ],
- "ig": "打完就跑回正中間？\n\n他打得到的地方，其實是一片披薩。\n你要站的，是把這片披薩切成兩半的那一刀。\n\n打斜線：回大約 2.5 公尺就好。\n打直線：要跑大約 4.7 公尺。\n\n所以跑不動的時候，先打斜線。\n\n最後一題：披薩可以加鳳梨嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球步法 #網球教學",
+ "ig": "打完就跑回正中間？\n\n他打得到的地方，其實是一片披薩。\n你要站的，是把這片披薩切成兩半的那一刀。\n\n打斜線：回大約 2.5 公尺就好。\n打直線：要跑大約 4.7 公尺。\n\n所以跑不動的時候，先打斜線。\n\n最後一題：披薩可以加鳳梨嗎？\n\nWhere should you stand after your shot? Everything he can hit is a slice of pizza, and you stand where it splits in half 🍕 Crosscourt means a 2.5 m walk, down the line about 4.7 m. Tired? Go crosscourt.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球步法 #網球教學",
  "threads": "打完不是跑回正中間。\n\n他打得到的範圍是一片披薩，你站在切一半的那一刀上。\n\n打斜線回 2.5 公尺，打直線要跑 4.7 公尺。你都打哪一種？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -398,5 +413,10 @@
    "同一個算法：中間離平分線 1.1 公尺，大約一步"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "4c529ecb18879caebe9c66a17b56be9c215b3588",
+ "en": {
+  "title": "Running back to the middle? Stop.",
+  "ig": "Where should you stand after your shot? Everything he can hit is a slice of pizza, and you stand where it splits in half 🍕 Crosscourt means a 2.5 m walk, down the line about 4.7 m. Tired? Go crosscourt."
+ }
 }
