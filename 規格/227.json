@@ -65,7 +65,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "What does a tennis court sound like?"
   },
   {
    "t": [
@@ -79,7 +80,8 @@
    "y": [
     1375,
     1485
-   ]
+   ],
+   "en": "Before closing, one last record."
   },
   {
    "t": [
@@ -93,7 +95,8 @@
    "y": [
     1375,
     1484
-   ]
+   ],
+   "en": "The court is round."
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "y": [
     1375,
     1485
-   ]
+   ],
+   "en": "The needle runs along the baseline."
   },
   {
    "t": [
@@ -121,7 +125,8 @@
    "y": [
     1375,
     1484
-   ]
+   ],
+   "en": "It turns to the sea."
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "y": [
     1375,
     1484
-   ]
+   ],
+   "en": "To the ice."
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "y": [
     1375,
     1484
-   ]
+   ],
+   "en": "To the night market."
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "y": [
     1375,
     1484
-   ]
+   ],
+   "en": "To the desert."
   },
   {
    "t": [
@@ -177,7 +185,8 @@
    "y": [
     1375,
     1484
-   ]
+   ],
+   "en": "Side A is over."
   },
   {
    "t": [
@@ -191,7 +200,8 @@
    "y": [
     1375,
     1487
-   ]
+   ],
+   "en": "Side B is the sound of rain."
   }
  ],
  "labels": [],
@@ -233,8 +243,13 @@
    47.33
   ]
  ],
- "ig": "打烊前，最後一張。\n\n球場是圓的，唱針走在底線上。\n轉到海邊，轉到冰原，轉到夜市，轉到沙漠。\nA 面，放完了。\n\nB 面，是雨聲。\n\n如果你常去的那座球場是一張唱片，第一首會是什麼聲音？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #黑膠 #網球",
+ "ig": "打烊前，最後一張。\n\n球場是圓的，唱針走在底線上。\n轉到海邊，轉到冰原，轉到夜市，轉到沙漠。\nA 面，放完了。\n\nB 面，是雨聲。\n\n如果你常去的那座球場是一張唱片，第一首會是什麼聲音？\n\nBefore closing, one last record. The court is round, and the needle runs along the baseline: the sea, the ice, the night market, the desert. Side B is rain. 🎶 If your home court were a record, what would the first track be?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #黑膠 #網球",
  "threads": "球場做成一張唱片，唱針走在底線上。\n\nA 面有海邊、冰原、夜市、沙漠。\nB 面，是雨聲。\n\n你家旁邊那座球場，聽起來像什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "230094e0d4bba9d75dc88825a95ac009ca26e5d9",
+ "en": {
+  "title": "What does a tennis court sound like?",
+  "ig": "Before closing, one last record. The court is round, and the needle runs along the baseline: the sea, the ice, the night market, the desert. Side B is rain. 🎶 If your home court were a record, what would the first track be?"
+ }
 }

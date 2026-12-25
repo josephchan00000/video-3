@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Where he walks, the color disappears"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1394,
     1470
-   ]
+   ],
+   "en": "Wherever he walks, the color goes."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1391,
     1473
-   ]
+   ],
+   "en": "Flowers, signs, a whole bowl of shaved ice."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1387,
     1477
-   ]
+   ],
+   "en": "So he doesn't go near anyone."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1381,
     1483
-   ]
+   ],
+   "en": "One ball didn't change."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1381,
     1483
-   ]
+   ],
+   "en": "He looked at it for a long time."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1382,
     1482
-   ]
+   ],
+   "en": "...So that's the color."
   }
  ],
  "labels": [],
@@ -183,8 +190,13 @@
    46.04
   ]
  ],
- "ig": "他走過的地方，顏色都會不見🎨\n\n花，招牌，一整碗紅豆冰。\n所以他不靠近任何人。\n\n直到有一顆球滾過來。\n在他旁邊，它還是黃的。\n\n他看了很久，才伸手。\n\n……原來是這個顏色。\n\n如果你只能留下一種顏色，你要留哪一種？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #微電影",
+ "ig": "他走過的地方，顏色都會不見🎨\n\n花，招牌，一整碗紅豆冰。\n所以他不靠近任何人。\n\n直到有一顆球滾過來。\n在他旁邊，它還是黃的。\n\n他看了很久，才伸手。\n\n……原來是這個顏色。\n\n如果你只能留下一種顏色，你要留哪一種？\n\nWherever he walks, the color goes: flowers, signs, a whole bowl of shaved ice. So he doesn't go near anyone. Then a ball rolls over, and next to him it stays yellow. 🎨 If you could keep only one color, which one?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #微電影",
  "threads": "他走過的地方，顏色都會不見，所以他不靠近任何人。\n\n有一顆球，沒有變。\n\n他看了很久。\n\n如果只能留一種顏色，你留哪一種？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "230094e0d4bba9d75dc88825a95ac009ca26e5d9",
+ "en": {
+  "title": "Where he walks, the color disappears",
+  "ig": "Wherever he walks, the color goes: flowers, signs, a whole bowl of shaved ice. So he doesn't go near anyone. Then a ball rolls over, and next to him it stays yellow. 🎨 If you could keep only one color, which one?"
+ }
 }
