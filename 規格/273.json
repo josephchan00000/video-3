@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Work harder, get poorer. Why?"
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1299,
     1549
-   ]
+   ],
+   "en": "Good afternoon. The market just closed."
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     230,
     1449
-   ]
+   ],
+   "en": "Money Bag tried tennis for the first time."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1371,
     1449
-   ]
+   ],
+   "en": "Every step he takes, he drops a coin."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     1295,
     1406
-   ]
+   ],
+   "en": "This is just a technical correction."
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     1355,
     1464
-   ]
+   ],
+   "en": "The harder he runs,"
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     1355,
     1468
-   ]
+   ],
+   "en": "the faster he falls."
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     427,
     512
-   ]
+   ],
+   "en": "Below every moving average. Very healthy."
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     314,
     1496
-   ]
+   ],
+   "en": "Limit down."
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     1355,
     1466
-   ]
+   ],
+   "en": "Experts say:"
   },
   {
    "t": [
@@ -213,7 +223,8 @@
    "y": [
     1355,
     1465
-   ]
+   ],
+   "en": "Buy the dip. Pick up the ball."
   }
  ],
  "labels": [
@@ -377,8 +388,13 @@
    47.96
   ]
  ],
- "ig": "【收盤快訊】酷錢袋（4040）今天第一次打網球📉\n\n他每跑一步，就掉一枚硬幣。\n腳下就長出一根綠 K 棒。\n\n主播：這只是技術性修正。\n主播：跌破所有均線，也很健康。\n（主播的左手在幹嘛，請自己看）\n\n他跑得越努力，跌得越快。\n直到跌停。\n\n專家建議：逢低，撿球。\n\n你買過最「健康」的一次修正，跌了幾趴？\n\n（純屬搞笑，不是投資建議，也沒有 4040 這檔）\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #財經新聞",
+ "ig": "【收盤快訊】酷錢袋（4040）今天第一次打網球📉\n\n他每跑一步，就掉一枚硬幣。\n腳下就長出一根綠 K 棒。\n\n主播：這只是技術性修正。\n主播：跌破所有均線，也很健康。\n（主播的左手在幹嘛，請自己看）\n\n他跑得越努力，跌得越快。\n直到跌停。\n\n專家建議：逢低，撿球。\n\n你買過最「健康」的一次修正，跌了幾趴？\n\n（純屬搞笑，不是投資建議，也沒有 4040 這檔）\n\nHe tried tennis once and dropped a coin with every step. The anchor calls it a healthy correction. Now watch what his left hand is doing 📉 (Just a joke, not investment advice.)\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #財經新聞",
  "threads": "他每跑一步，就掉一枚硬幣，線圖就多一根綠的。\n\n主播說這只是技術性修正。\n主播的左手，一直在按賣出。\n\n專家建議：逢低，撿球。\n\n你聽過最扯的「利多」是哪一句？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "07f5931586dc13f6dcdb9a925471d681fef91f8c",
+ "en": {
+  "title": "Work harder, get poorer. Why?",
+  "ig": "He tried tennis once and dropped a coin with every step. The anchor calls it a healthy correction. Now watch what his left hand is doing 📉 (Just a joke, not investment advice.)"
+ }
 }
