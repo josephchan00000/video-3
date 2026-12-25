@@ -97,7 +97,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Did the broom ever agree to this?"
   },
   {
    "t": [
@@ -111,7 +112,8 @@
    "y": [
     1356,
     1452
-   ]
+   ],
+   "en": "Labor dispute. First hearing."
   },
   {
    "t": [
@@ -125,7 +127,8 @@
    "y": [
     1430,
     1517
-   ]
+   ],
+   "en": "(Recording starts)"
   },
   {
    "t": [
@@ -139,7 +142,8 @@
    "y": [
     1352,
     1459
-   ]
+   ],
+   "en": "I was hired to sweep the court."
   },
   {
    "t": [
@@ -153,7 +157,8 @@
    "y": [
     1356,
     1454
-   ]
+   ],
+   "en": "Day one, she just sat on me."
   },
   {
    "t": [
@@ -167,7 +172,8 @@
    "y": [
     1349,
     1462
-   ]
+   ],
+   "en": "But he can fly."
   },
   {
    "t": [
@@ -181,7 +187,8 @@
    "y": [
     1352,
     1456
-   ]
+   ],
+   "en": "Flying isn't giving people rides."
   },
   {
    "t": [
@@ -195,7 +202,8 @@
    "y": [
     1356,
     1455
-   ]
+   ],
+   "en": "Rides: 30 hours. Sweeping: zero."
   },
   {
    "t": [
@@ -209,7 +217,8 @@
    "y": [
     1352,
     1458
-   ]
+   ],
+   "en": "But you looked so happy."
   },
   {
    "t": [
@@ -223,7 +232,8 @@
    "y": [
     1349,
     1461
-   ]
+   ],
+   "en": "That's my work smile."
   },
   {
    "t": [
@@ -237,7 +247,8 @@
    "y": [
     901,
     1462
-   ]
+   ],
+   "en": "This is him on his day off."
   },
   {
    "t": [
@@ -251,7 +262,8 @@
    "y": [
     1349,
     1462
-   ]
+   ],
+   "en": "…the wind was nice that day."
   },
   {
    "t": [
@@ -265,7 +277,8 @@
    "y": [
     1349,
     1461
-   ]
+   ],
+   "en": "One ride, one sweep."
   },
   {
    "t": [
@@ -279,7 +292,8 @@
    "y": [
     1107,
     1612
-   ]
+   ],
+   "en": "Confirmed."
   },
   {
    "t": [
@@ -293,7 +307,8 @@
    "y": [
     1361,
     1447
-   ]
+   ],
+   "en": "…could you drop me home after work?"
   }
  ],
  "labels": [
@@ -446,8 +461,13 @@
    57.29
   ]
  ],
- "ig": "掃把去申請勞資調解了🧹\n\n「我應徵的是，掃球場。」\n「第一天，她就坐上來了。」\n出勤表：載人三十小時，掃地零。\n\n女巫不服：「可是，你也很開心啊。」（證物一）\n「那是營業用的笑。」\n「這張，是他放假。」（證物二）\n「……那天風很好。」\n\n調解結果：載一次，掃一次。確認✅\n錄音關掉以後，調解委員小小聲問了一句話。\n\n你做過最不像工作內容的工作，是什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #女巫 #勞資調解",
+ "ig": "掃把去申請勞資調解了🧹\n\n「我應徵的是，掃球場。」\n「第一天，她就坐上來了。」\n出勤表：載人三十小時，掃地零。\n\n女巫不服：「可是，你也很開心啊。」（證物一）\n「那是營業用的笑。」\n「這張，是他放假。」（證物二）\n「……那天風很好。」\n\n調解結果：載一次，掃一次。確認✅\n錄音關掉以後，調解委員小小聲問了一句話。\n\n你做過最不像工作內容的工作，是什麼？\n\nThe witch's broom has filed a labor complaint 🧹 He applied to sweep the tennis court. He has not swept once.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #女巫 #勞資調解",
  "threads": "掃把：「我應徵的是，掃球場。」\n女巫：「可是，你也很開心啊。」\n掃把：「那是營業用的笑。」\n\n調解委員關掉錄音，左右看了一下。\n「……下班可以順便載我嗎？」\n\n你做過最不像工作內容的工作，是什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "426497e455841433fe6935ed86594c50cf1093f1",
+ "en": {
+  "title": "Did the broom ever agree to this?",
+  "ig": "The witch's broom has filed a labor complaint 🧹 He applied to sweep the tennis court. He has not swept once."
+ }
 }
