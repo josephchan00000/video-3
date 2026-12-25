@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Why are lefties so hard to play?"
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     137,
     1460
-   ]
+   ],
+   "en": "Do you have a lefty at home?"
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     137,
     1450
-   ]
+   ],
+   "en": "13 of the top 100 are left-handed."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1371,
     1460
-   ]
+   ],
+   "en": "A righty's serve: we're all used to it."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     1376,
     1456
-   ]
+   ],
+   "en": "A lefty's slice runs away from your backhand."
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     443,
     1460
-   ]
+   ],
+   "en": "Most break points start on this side."
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     1365,
     1467
-   ]
+   ],
+   "en": "(Do not try this at home)"
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     1192,
     1460
-   ]
+   ],
+   "en": "Tip one: stand one step more to the left."
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     1367,
     1464
-   ]
+   ],
+   "en": "Tip two: go crosscourt with your forehand."
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     819,
     1467
-   ]
+   ],
+   "en": "That's where their backhand is."
   },
   {
    "t": [
@@ -213,7 +223,8 @@
    "y": [
     1376,
     1456
-   ]
+   ],
+   "en": "Flip left and right in your head."
   },
   {
    "t": [
@@ -227,7 +238,8 @@
    "y": [
     1365,
     1467
-   ]
+   ],
+   "en": "For left hands only."
   },
   {
    "t": [
@@ -241,7 +253,8 @@
    "y": [
     496,
     1467
-   ]
+   ],
+   "en": "No refunds."
   }
  ],
  "labels": [
@@ -349,7 +362,7 @@
    49.5
   ]
  ],
- "ig": "您家裡，也有左撇子嗎？\n\n職業男子前一百名，大約十三個是左撇子。\n他的切球，會往你反拍外面一直跑，而且破發點多半就發那一邊。\n\n第一招：接發往左多站一步。\n第二招：正拍打斜線，那邊就是他的反拍。\n\n左手專用，買錯不退。\n\n你打球的朋友裡，有幾個左撇子？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #左撇子",
+ "ig": "您家裡，也有左撇子嗎？\n\n職業男子前一百名，大約十三個是左撇子。\n他的切球，會往你反拍外面一直跑，而且破發點多半就發那一邊。\n\n第一招：接發往左多站一步。\n第二招：正拍打斜線，那邊就是他的反拍。\n\n左手專用，買錯不退。\n\n你打球的朋友裡，有幾個左撇子？\n\nAbout 13 of the top 100 men are left-handed. Their slice serve runs away from your backhand, so take one step left and send your forehand crosscourt 🫲\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #左撇子",
  "threads": "左撇子的切球，剛好往你反拍外面跑，而且破發點多半就發那一邊。\n\n接發往左多站一步就好很多。你身邊有左撇子球友嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -373,5 +386,9 @@
    "幾何：右手人的正拍斜線落在對手的右半邊，左撇子的反拍在右邊"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "en": {
+  "title": "Why are lefties so hard to play?",
+  "ig": "About 13 of the top 100 men are left-handed. Their slice serve runs away from your backhand, so take one step left and send your forehand crosscourt 🫲"
+ }
 }
