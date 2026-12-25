@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Where should you hit it? Fast, no sting"
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     287,
     1631
-   ]
+   ],
+   "en": "This trampoline is a tennis racket."
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     269,
     1563
-   ]
+   ],
+   "en": "The middle sends you highest."
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     275,
     1563
-   ]
+   ],
+   "en": "Jump at the edge, and it hardly moves."
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     279,
     380
-   ]
+   ],
+   "en": "Same jump, seven times the bounce."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     290,
     552
-   ]
+   ],
+   "en": "Swing at 100, hit the middle, and it's 140."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     287,
     372
-   ]
+   ],
+   "en": "Hit the edge, and it's only 115."
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     274,
     385
-   ]
+   ],
+   "en": "If your hand stings, you missed the middle."
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     297,
     362
-   ]
+   ],
+   "en": "Today: 30 bounces up, sweet spot only."
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     274,
     385
-   ]
+   ],
+   "en": "The sign at the edge says: No jumping."
   }
  ],
  "labels": [
@@ -407,7 +417,7 @@
    45.25
   ]
  ],
- "ig": "歡迎光臨彈跳床樂園🐰\n（這張床，其實是一支網球拍）\n\n跳中間：飛最高\n跳邊邊：叩。\n\n同樣揮一百公里，打中間，球速一百四；打到邊邊，剩一百一十五。\n不用更用力，打準一點就多 25 公里。\n\n手會麻，就是打歪了。\n\n今天就練：原地往上拍球三十下，每一下都用中間。\n\n你上次手麻，是打到拍頭、拍框，還是拍喉？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球拍",
+ "ig": "歡迎光臨彈跳床樂園🐰\n（這張床，其實是一支網球拍）\n\n跳中間：飛最高\n跳邊邊：叩。\n\n同樣揮一百公里，打中間，球速一百四；打到邊邊，剩一百一十五。\n不用更用力，打準一點就多 25 公里。\n\n手會麻，就是打歪了。\n\n今天就練：原地往上拍球三十下，每一下都用中間。\n\n你上次手麻，是打到拍頭、拍框，還是拍喉？\n\nWelcome to the trampoline park 🐰 (It's actually a tennis racket.) Jump in the middle, and you fly. Jump at the edge, and thud. Same 100 km/h swing: 140 off the middle, 115 off the edge. If your hand stings, you missed the sweet spot. When did your hand last sting?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球拍",
  "threads": "你的網球拍是一張彈跳床。\n\n跳中間飛最高，跳邊邊，叩。\n同樣揮一百公里，打中間球速一百四，打邊邊剩一百一十五。手會麻，就是打歪了。\n\n往上拍球三十下只用中間，你可以連續幾下？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -426,5 +436,10 @@
    "打到中間附近的震動節點，手幾乎沒有感覺；離開它就會震",
    "Rod Cross「Physics of Tennis」雪梨大學；TWU「Racquet Shock, Vibration and Feel」"
   ]
- ]
+ ],
+ "zh": "8010a49f2b180c75c2ef7fcb390a2df35b77bab1",
+ "en": {
+  "title": "Where should you hit it? Fast, no sting",
+  "ig": "Welcome to the trampoline park 🐰 (It's actually a tennis racket.) Jump in the middle, and you fly. Jump at the edge, and thud. Same 100 km/h swing: 140 off the middle, 115 off the edge. If your hand stings, you missed the sweet spot. When did your hand last sting?"
+ }
 }
