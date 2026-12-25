@@ -77,7 +77,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Water it for 90 days. What will grow?"
   },
   {
    "t": [
@@ -91,7 +92,8 @@
    "y": [
     1387,
     1473
-   ]
+   ],
+   "en": "Today, we'll grow an opponent."
   },
   {
    "t": [
@@ -105,7 +107,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "Dig a hole. Drop in a seed."
   },
   {
    "t": [
@@ -119,7 +122,8 @@
    "y": [
     1378,
     1485
-   ]
+   ],
+   "en": "Water him daily, and talk to him."
   },
   {
    "t": [
@@ -133,7 +137,8 @@
    "y": [
     1387,
     1473
-   ]
+   ],
+   "en": "Day 30. Put up a net for him."
   },
   {
    "t": [
@@ -147,7 +152,8 @@
    "y": [
     1387,
     1474
-   ]
+   ],
+   "en": "Day 60. He starts to have a face."
   },
   {
    "t": [
@@ -161,7 +167,8 @@
    "y": [
     1387,
     1473
-   ]
+   ],
+   "en": "Day 90. He has grown a racket."
   },
   {
    "t": [
@@ -175,7 +182,8 @@
    "y": [
     1373,
     1490
-   ]
+   ],
+   "en": "Ready to harvest."
   },
   {
    "t": [
@@ -189,7 +197,8 @@
    "y": [
     1382,
     1478
-   ]
+   ],
+   "en": "Day 91. Now I'm growing him."
   },
   {
    "t": [
@@ -203,7 +212,8 @@
    "y": [
     1378,
     1483
-   ]
+   ],
+   "en": "I talk to him every day."
   },
   {
    "t": [
@@ -217,7 +227,8 @@
    "y": [
     1378,
     1483
-   ]
+   ],
+   "en": "He didn't say anything today, either."
   }
  ],
  "labels": [],
@@ -255,8 +266,13 @@
    49.71
   ]
  ],
- "ig": "歡迎收看園藝時間🌱\n今天，我們來種一個對手。\n\n挖個洞，放一顆種子。每天澆水，跟他說話。\n第三十天，幫他搭一張網。\n第六十天，他開始有表情。\n第九十天，他長出了球拍。\n\n可以採收了。\n（……）\n\n第九十一天，換他種我。\n「他今天，也沒有說話。」\n\n你有養過什麼，最後變成牠在養你？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #園藝 #南瓜",
+ "ig": "歡迎收看園藝時間🌱\n今天，我們來種一個對手。\n\n挖個洞，放一顆種子。每天澆水，跟他說話。\n第三十天，幫他搭一張網。\n第六十天，他開始有表情。\n第九十天，他長出了球拍。\n\n可以採收了。\n（……）\n\n第九十一天，換他種我。\n「他今天，也沒有說話。」\n\n你有養過什麼，最後變成牠在養你？\n\nWelcome to Garden Time 🌱 Today we're growing an opponent: dig a hole, water him, talk to him. On day 90 he grows a racket. On day 91… it's his turn. Have you ever raised something that ended up raising you?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #園藝 #南瓜",
  "threads": "園藝時間：今天來種一個對手。\n每天澆水，跟他說話，第九十天他長出了球拍。\n\n第九十一天，換他種我。\n\n你有養過什麼，最後變成牠在養你？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "4d145cdccdb2fb889304f959d6530b21b2eaabb4",
+ "en": {
+  "title": "Water it for 90 days. What will grow?",
+  "ig": "Welcome to Garden Time 🌱 Today we're growing an opponent: dig a hole, water him, talk to him. On day 90 he grows a racket. On day 91… it's his turn. Have you ever raised something that ended up raising you?"
+ }
 }
