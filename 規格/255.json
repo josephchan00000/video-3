@@ -65,7 +65,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Time in 30 strips. What happens to him?"
   },
   {
    "t": [
@@ -79,7 +80,8 @@
    "y": [
     1402,
     1483
-   ]
+   ],
+   "en": "In this theater, the clock runs backward."
   },
   {
    "t": [
@@ -93,7 +95,8 @@
    "y": [
     1390,
     1496
-   ]
+   ],
+   "en": "So time can be cut up."
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "y": [
     1410,
     1477
-   ]
+   ],
+   "en": "30 strips, each from a different moment."
   },
   {
    "t": [
@@ -121,7 +125,8 @@
    "y": [
     1390,
     1497
-   ]
+   ],
+   "en": "He ran past only once."
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "y": [
     1390,
     1497
-   ]
+   ],
+   "en": "One spin, and he turns into this."
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "y": [
     1394,
     1493
-   ]
+   ],
+   "en": "The whole shot, all at the same time."
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "y": [
     1390,
     1495
-   ]
+   ],
+   "en": "Line them all up, and that's now."
   },
   {
    "t": [
@@ -177,7 +185,8 @@
    "y": [
     1390,
     1495
-   ]
+   ],
+   "en": "Which strip are you in?"
   }
  ],
  "labels": [],
@@ -215,7 +224,7 @@
    52.08
   ]
  ],
- "ig": "逆秒大劇院的時鐘，會倒著走。\n\n所以時間可以切開。\n把同一個畫面切成三十條，每一條放不同的時間。\n\n他只跑過去一次，就變成一整排。\n轉一圈，就擰成麻花。\n打一球，從頭到尾都還在。⏳\n\n全部對齊，才叫現在。\n\n你現在在哪一條：昨天、現在，還是下禮拜的死線？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #視覺實驗 #時間",
+ "ig": "逆秒大劇院的時鐘，會倒著走。\n\n所以時間可以切開。\n把同一個畫面切成三十條，每一條放不同的時間。\n\n他只跑過去一次，就變成一整排。\n轉一圈，就擰成麻花。\n打一球，從頭到尾都還在。⏳\n\n全部對齊，才叫現在。\n\n你現在在哪一條：昨天、現在，還是下禮拜的死線？\n\nIn this theater, the clock runs backward, so time can be cut up ⏳ One picture, thirty strips, each from a different moment. He ran past only once and became a whole row. One spin, and he's twisted like a pretzel. Which strip are you in: yesterday, now, or next week's deadline?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #視覺實驗 #時間",
  "threads": "同一個畫面切成三十條，每一條是不同的時間。\n他只跑過去一次，就變成一整排的他。⏳\n\n你現在在哪一條：昨天、現在，還是下禮拜的死線？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -223,5 +232,10 @@
    "沒有複製角色：每一條各自取前後不同秒數的畫面"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "8a3a001fba231722515299cd3b12ccfeea83edab",
+ "en": {
+  "title": "Time in 30 strips. What happens to him?",
+  "ig": "In this theater, the clock runs backward, so time can be cut up ⏳ One picture, thirty strips, each from a different moment. He ran past only once and became a whole row. One spin, and he's twisted like a pretzel. Which strip are you in: yesterday, now, or next week's deadline?"
+ }
 }
