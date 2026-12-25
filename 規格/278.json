@@ -3,12 +3,12 @@
  "series": "霓虹世界檔案",
  "ep": 91,
  "color": "#A855F7",
- "name": "畢業紀念冊",
- "file": "影片/278_畢業紀念冊.mp4",
- "cover": "首圖/278_畢業紀念冊.jpg",
- "music": "音軌/278_畢業紀念冊_音樂.m4a",
- "sfx": "音軌/278_畢業紀念冊_音效.m4a",
- "key": "沒寫字",
+ "name": "全班都寫了一句話_只有他沒寫",
+ "file": "影片/278_全班都寫了一句話_只有他沒寫.mp4",
+ "cover": "首圖/278_全班都寫了一句話_只有他沒寫.jpg",
+ "music": "音軌/278_全班都寫了一句話_只有他沒寫_音樂.m4a",
+ "sfx": "音軌/278_全班都寫了一句話_只有他沒寫_音效.m4a",
+ "key": "只有他沒寫",
  "size": [
   1080,
   1920
@@ -61,11 +61,12 @@
    ],
    "need": 4.0,
    "words": 14,
-   "text": "全班最會打球的他／為什麼沒寫字？",
+   "text": "全班都寫了一句話／只有他沒寫",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Everyone signed the yearbook. Not him."
   },
   {
    "t": [
@@ -79,7 +80,8 @@
    "y": [
     1387,
     1485
-   ]
+   ],
+   "en": "June. Everyone writes one line."
   },
   {
    "t": [
@@ -93,7 +95,8 @@
    "y": [
     511,
     1475
-   ]
+   ],
+   "en": "Carrot: \"Not picky. Self-defense.\""
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "y": [
     511,
     1474
-   ]
+   ],
+   "en": "Battery: \"3% left. Graduating first.\""
   },
   {
    "t": [
@@ -121,7 +125,8 @@
    "y": [
     935,
     1480
-   ]
+   ],
+   "en": "Anchor: \"Go on. I can't move.\""
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "y": [
     935,
     1482
-   ]
+   ],
+   "en": "Cap, the best player, wrote nothing."
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "y": [
     1387,
     1488
-   ]
+   ],
+   "en": "On the back, there's an address."
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "y": [
     1382,
     1491
-   ]
+   ],
+   "en": "4 p.m. The usual place."
   }
  ],
  "labels": [
@@ -737,8 +745,12 @@
    49.42
   ]
  ],
- "ig": "六月，全班各寫一句話。\n\n蘿蔔頭：我不挑食，是自保。\n酷電池：剩 3%，先畢業。\n船錨：你們走吧，我走不了。\n\n全班最會打球的帽帽，什麼都沒寫。\n\n翻到背面，是一個球場的地址。\n\n下午四點，老地方。\n\n你們班的老地方，是哪裡？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #畢業季",
+ "ig": "六月，全班各寫一句話。\n\n蘿蔔頭：我不挑食，是自保。\n酷電池：剩 3%，先畢業。\n船錨：你們走吧，我走不了。\n\n全班最會打球的帽帽，什麼都沒寫。\n\n翻到背面，是一個球場的地址。\n\n下午四點，老地方。\n\n你們班的老地方，是哪裡？\n\nEveryone wrote one line in the yearbook. The best player left his blank, until you turn the page. Where was your class's usual place? 🎓\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #畢業季",
  "threads": "畢業紀念冊，每個人都寫了一句話。\n\n只有最會打球的那個，留了空白。\n\n翻到背面，是一個球場的地址。\n\n你還記得你們的老地方嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "en": {
+  "title": "Everyone signed the yearbook. Not him.",
+  "ig": "Everyone wrote one line in the yearbook. The best player left his blank, until you turn the page. Where was your class's usual place? 🎓"
+ }
 }

@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "They paddled a dragon boat with rackets"
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1359,
     1448
-   ]
+   ],
+   "en": "Dragon Boat Festival. Two boats."
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     1352,
     1456
-   ]
+   ],
+   "en": "One drumbeat, one stroke."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1355,
     1452
-   ]
+   ],
+   "en": "Their paddles are tennis rackets."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     1352,
     1458
-   ]
+   ],
+   "en": "Rackets have holes."
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     1359,
     1448
-   ]
+   ],
+   "en": "So the boat just spins in circles."
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     1363,
     1444
-   ]
+   ],
+   "en": "\"Straight! I said STRAIGHT!\""
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     1359,
     1448
-   ]
+   ],
+   "en": "The louder he yells, the faster it spins."
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     1363,
     1444
-   ]
+   ],
+   "en": "The other team's ashore, eating dumplings."
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     1352,
     1459
-   ]
+   ],
+   "en": "Second place."
   },
   {
    "t": [
@@ -213,7 +223,8 @@
    "y": [
     1352,
     1456
-   ]
+   ],
+   "en": "There were only two boats."
   }
  ],
  "labels": [
@@ -399,8 +410,12 @@
    46.92
   ]
  ],
- "ig": "端午節，河上兩條龍舟。\n其中一條，槳是網球拍。\n\n球拍有洞，所以船一直在原地轉。\n喊得越大聲，轉得越快。\n\n對手早就上岸吃粽子了。\n他們最後拿到第二名，今天只有兩條船。\n\n你吃北部粽還是南部粽？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #端午節 #龍舟",
+ "ig": "端午節，河上兩條龍舟。\n其中一條，槳是網球拍。\n\n球拍有洞，所以船一直在原地轉。\n喊得越大聲，轉得越快。\n\n對手早就上岸吃粽子了。\n他們最後拿到第二名，今天只有兩條船。\n\n你吃北部粽還是南部粽？\n\nA dragon boat race, except the paddles are tennis rackets. They still made the podium 🐉 Would you get on this boat?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #端午節 #龍舟",
  "threads": "十二個人拿網球拍划龍舟，船一直在原地轉。\n\n最後拿到第二名。你吃北部粽還是南部粽？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "en": {
+  "title": "They paddled a dragon boat with rackets",
+  "ig": "A dragon boat race, except the paddles are tennis rackets. They still made the podium 🐉 Would you get on this boat?"
+ }
 }
