@@ -89,7 +89,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "What's he hiding behind his back?"
   },
   {
    "t": [
@@ -103,7 +104,8 @@
    "y": [
     1378,
     1469
-   ]
+   ],
+   "en": "The other team sees a smile."
   },
   {
    "t": [
@@ -117,7 +119,8 @@
    "y": [
     1373,
     1474
-   ]
+   ],
+   "en": "His partner sees the hand."
   },
   {
    "t": [
@@ -131,7 +134,8 @@
    "y": [
     1383,
     1465
-   ]
+   ],
+   "en": "No plan? You both go for the same ball."
   },
   {
    "t": [
@@ -145,7 +149,8 @@
    "y": [
     194,
     1484
-   ]
+   ],
+   "en": "Fist: I'm staying."
   },
   {
    "t": [
@@ -159,7 +164,8 @@
    "y": [
     1378,
     1469
-   ]
+   ],
+   "en": "Open hand: I'm going to poach."
   },
   {
    "t": [
@@ -173,7 +179,8 @@
    "y": [
     1378,
     1469
-   ]
+   ],
+   "en": "Reach the ball, win 3 points out of 4."
   },
   {
    "t": [
@@ -187,7 +194,8 @@
    "y": [
     1373,
     1476
-   ]
+   ],
+   "en": "Wiggling fingers: I'll fake it."
   },
   {
    "t": [
@@ -201,7 +209,8 @@
    "y": [
     1378,
     1469
-   ]
+   ],
+   "en": "He goes down the line, right to you."
   },
   {
    "t": [
@@ -215,7 +224,8 @@
    "y": [
     1394,
     1455
-   ]
+   ],
+   "en": "Today: show the sign before every serve."
   },
   {
    "t": [
@@ -229,7 +239,8 @@
    "y": [
     1368,
     1482
-   ]
+   ],
+   "en": "Wait for the nod."
   },
   {
    "t": [
@@ -243,7 +254,8 @@
    "y": [
     1389,
     1458
-   ]
+   ],
+   "en": "…What did that one mean?"
   }
  ],
  "labels": [
@@ -307,7 +319,7 @@
    53.21
   ]
  ],
- "ig": "雙打的時候，網前那個人的手，常常放在背後。\n\n不是在抓癢，是在偷偷跟搭檔講話。\n\n握拳：我不動。\n張開：我要衝過去搶。\n動手指：假裝要搶，其實不走。\n\n為什麼要搶？有人數過 549 分女子職業雙打，衝過去搶到的球，四分大約贏三分。\n\n今天就練：發球前先比給搭檔看，搭檔點頭了再發。沒點頭，就是沒看懂。\n\n標記你的雙打搭檔，問他看不看得懂你的手勢。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #雙打 #網球戰術",
+ "ig": "雙打的時候，網前那個人的手，常常放在背後。\n\n不是在抓癢，是在偷偷跟搭檔講話。\n\n握拳：我不動。\n張開：我要衝過去搶。\n動手指：假裝要搶，其實不走。\n\n為什麼要搶？有人數過 549 分女子職業雙打，衝過去搶到的球，四分大約贏三分。\n\n今天就練：發球前先比給搭檔看，搭檔點頭了再發。沒點頭，就是沒看懂。\n\n標記你的雙打搭檔，問他看不看得懂你的手勢。\n\nThat hand behind the back in doubles is a secret message. Fist: I'm staying. Open hand: I'm poaching. Wiggling fingers: just faking. No nod, no serve 🤫\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #雙打 #網球戰術",
  "threads": "雙打的手勢，其實只有三個。\n\n握拳，我不動。\n張開，我要搶。\n動手指，我騙他的。\n\n你跟搭檔有自己的暗號嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -323,5 +335,10 @@
    "TennisOne（tennisplayer.net）WTA 雙打統計，2003～2006 年 8 場硬地 549 分：上前搶截大約贏 75%。職業女子、年代較早，片中講「大約」的整數比例"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "07f5931586dc13f6dcdb9a925471d681fef91f8c",
+ "en": {
+  "title": "What's he hiding behind his back?",
+  "ig": "That hand behind the back in doubles is a secret message. Fist: I'm staying. Open hand: I'm poaching. Wiggling fingers: just faking. No nod, no serve 🤫"
+ }
 }
