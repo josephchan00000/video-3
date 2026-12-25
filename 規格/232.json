@@ -3,12 +3,12 @@
  "series": "霓虹世界檔案",
  "ep": 77,
  "color": "#A855F7",
- "name": "每天經過的那座球場",
- "file": "影片/232_每天經過的那座球場.mp4",
- "cover": "首圖/232_每天經過的那座球場.jpg",
- "music": "音軌/232_每天經過的那座球場_音樂.m4a",
- "sfx": "音軌/232_每天經過的那座球場_音效.m4a",
- "key": "三年",
+ "name": "上班路上看她三年_隔天我下車了",
+ "file": "影片/232_上班路上看她三年_隔天我下車了.mp4",
+ "cover": "首圖/232_上班路上看她三年_隔天我下車了.jpg",
+ "music": "音軌/232_上班路上看她三年_隔天我下車了_音樂.m4a",
+ "sfx": "音軌/232_上班路上看她三年_隔天我下車了_音效.m4a",
+ "key": "我下車了",
  "size": [
   1080,
   1920
@@ -69,11 +69,12 @@
    ],
    "need": 3.25,
    "words": 11,
-   "text": "每天兩秒鐘／看了他們三年",
+   "text": "上班路上看她三年／隔天我下車了",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "3 years past her court. Then I got off"
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1389,
     1470
-   ]
+   ],
+   "en": "There's a tennis court on my way to work."
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "Every day, I see it for two seconds."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "In rain, they're there."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "In fall, they're there."
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "In snow, still there."
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "Once, she waved."
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     1381,
     1479
-   ]
+   ],
+   "en": "One day, there was only one of them."
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     1381,
     1479
-   ]
+   ],
+   "en": "After three years, I sort of know them."
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     1368,
     1492
-   ]
+   ],
+   "en": "The next day, I got off the train."
   }
  ],
  "labels": [],
@@ -241,8 +251,13 @@
    46.04
   ]
  ],
- "ig": "上班的路上，有一座球場🚃\n\n每天，看得到兩秒。\n下雨，在。落葉，在。下雪，也在。\n有一次，她揮了手。\n\n有一天，只剩一個人。\n\n看了三年，也算認識吧。\n\n隔天，我下車了。\n\n你每天通勤的路上，有沒有一個「認識的陌生人」？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #通勤 #火車窗外",
+ "ig": "上班的路上，有一座球場🚃\n\n每天，看得到兩秒。\n下雨，在。落葉，在。下雪，也在。\n有一次，她揮了手。\n\n有一天，只剩一個人。\n\n看了三年，也算認識吧。\n\n隔天，我下車了。\n\n你每天通勤的路上，有沒有一個「認識的陌生人」？\n\nTwo seconds a day, for three years. Rain, fall, snow, they were always there 🚃 One day there was only one. The next day, I got off the train.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #通勤 #火車窗外",
  "threads": "每天經過那座球場，只看得到兩秒。看了三年。\n\n有一天，只剩一個人。\n\n隔天，我下車了。\n\n你通勤的路上，有沒有一個認識的陌生人？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "831e6e319425cb702d7de2b2156a35e3dd9075e2",
+ "en": {
+  "title": "3 years past her court. Then I got off",
+  "ig": "Two seconds a day, for three years. Rain, fall, snow, they were always there 🚃 One day there was only one. The next day, I got off the train."
+ }
 }
