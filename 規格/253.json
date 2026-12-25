@@ -77,7 +77,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Before the lights: who's here so early?"
   },
   {
    "t": [
@@ -91,7 +92,8 @@
    "y": [
     1381,
     1478
-   ]
+   ],
+   "en": "Four hours before the match."
   },
   {
    "t": [
@@ -105,7 +107,8 @@
    "y": [
     1381,
     1478
-   ]
+   ],
+   "en": "Someone sweeps the lines."
   },
   {
    "t": [
@@ -119,7 +122,8 @@
    "y": [
     1381,
     1478
-   ]
+   ],
+   "en": "Someone measures the net."
   },
   {
    "t": [
@@ -133,7 +137,8 @@
    "y": [
     1381,
     1478
-   ]
+   ],
+   "en": "Someone wipes the seats."
   },
   {
    "t": [
@@ -147,7 +152,8 @@
    "y": [
     1381,
     1478
-   ]
+   ],
+   "en": "One by one."
   },
   {
    "t": [
@@ -161,7 +167,8 @@
    "y": [
     1381,
     1478
-   ]
+   ],
+   "en": "Someone lines up the balls."
   },
   {
    "t": [
@@ -175,7 +182,8 @@
    "y": [
     1381,
     1478
-   ]
+   ],
+   "en": "One by one."
   },
   {
    "t": [
@@ -189,7 +197,8 @@
    "y": [
     1381,
     1478
-   ]
+   ],
+   "en": "Nobody talks."
   },
   {
    "t": [
@@ -203,7 +212,8 @@
    "y": [
     1381,
     1478
-   ]
+   ],
+   "en": "...Ready."
   },
   {
    "t": [
@@ -217,7 +227,8 @@
    "y": [
     1381,
     1478
-   ]
+   ],
+   "en": "Lights on."
   }
  ],
  "labels": [
@@ -267,8 +278,13 @@
    52.96
   ]
  ],
- "ig": "開場前，四小時。\n\n有人掃線。有人量網子。\n有人擦椅子，一張，一張。\n有人把球擺好，一顆，一顆。\n沒有人說話。\n\n「……好了。開燈。」\n\n滿場🎾（有一顆每次都慢半拍）\n\n你去看比賽，會提早到，還是開打了才衝進去？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #幕後",
+ "ig": "開場前，四小時。\n\n有人掃線。有人量網子。\n有人擦椅子，一張，一張。\n有人把球擺好，一顆，一顆。\n沒有人說話。\n\n「……好了。開燈。」\n\n滿場🎾（有一顆每次都慢半拍）\n\n你去看比賽，會提早到，還是開打了才衝進去？\n\nFour hours before the match, someone sweeps the lines, someone measures the net, someone wipes the seats one by one. Nobody talks. Then: lights on. 💡 This one is for the people nobody sees.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #幕後",
  "threads": "開場前四小時，有人掃線，有人擦椅子，有人把球一顆一顆擺好。\n\n開燈以後才知道，那些球是觀眾。\n\n你去看比賽都提早到，還是開打了才衝進去？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "f12e51d695663a5b0d0b1c4d0b35792050aa989a",
+ "en": {
+  "title": "Before the lights: who's here so early?",
+  "ig": "Four hours before the match, someone sweeps the lines, someone measures the net, someone wipes the seats one by one. Nobody talks. Then: lights on. 💡 This one is for the people nobody sees."
+ }
 }
