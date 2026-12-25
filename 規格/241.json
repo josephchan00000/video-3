@@ -65,7 +65,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "The girl in the glass moved"
   },
   {
    "t": [
@@ -79,7 +80,8 @@
    "y": [
     1382,
     1484
-   ]
+   ],
+   "en": "At six a.m., the light comes in."
   },
   {
    "t": [
@@ -93,7 +95,8 @@
    "y": [
     1325,
     1541
-   ]
+   ],
+   "en": "In the glass, a court in the sky."
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "y": [
     1375,
     1487
-   ]
+   ],
+   "en": "She moved a little."
   },
   {
    "t": [
@@ -121,7 +125,8 @@
    "y": [
     1377,
     1487
-   ]
+   ],
+   "en": "The Moon plays the Sun."
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "y": [
     1323,
     1541
-   ]
+   ],
+   "en": "The ball flies by, a new color each pane."
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "y": [
     1323,
     1541
-   ]
+   ],
+   "en": "It lands as a patch of light."
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "y": [
     1378,
     1487
-   ]
+   ],
+   "en": "Light walks, very slowly."
   },
   {
    "t": [
@@ -177,7 +185,8 @@
    "y": [
     1376,
     1487
-   ]
+   ],
+   "en": "When the sun sets, the match is over."
   }
  ],
  "labels": [],
@@ -219,8 +228,13 @@
    51.08
   ]
  ],
- "ig": "早上六點，光才進來。\n\n玻璃裡有一座天上的球場，月亮打太陽。\n球飛過去，一格一個顏色，最後掉到地上，變成一塊光。\n\n太陽下山，就散場。\n\n你最想看哪一面窗戶動起來？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #彩色玻璃 #天穹浮城",
+ "ig": "早上六點，光才進來。\n\n玻璃裡有一座天上的球場，月亮打太陽。\n球飛過去，一格一個顏色，最後掉到地上，變成一塊光。\n\n太陽下山，就散場。\n\n你最想看哪一面窗戶動起來？\n\nAt six in the morning the light comes in, and the girl in the stained glass moves. The Moon plays the Sun, and the ball lands on the floor as a patch of light. 🌗\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #彩色玻璃 #天穹浮城",
  "threads": "玻璃裡有一座天上的球場。\n\n月亮打太陽，球飛過去，一格一個顏色。太陽下山，就散場。\n\n你最想看哪一面窗戶動起來？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "bfdb796a876e37870455c03882a3b6edd6e9355d",
+ "en": {
+  "title": "The girl in the glass moved",
+  "ig": "At six in the morning the light comes in, and the girl in the stained glass moves. The Moon plays the Sun, and the ball lands on the floor as a patch of light. 🌗"
+ }
 }
