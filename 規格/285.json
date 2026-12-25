@@ -77,7 +77,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "The people on these stamps play tennis?"
   },
   {
    "t": [
@@ -91,7 +92,8 @@
    "y": [
     1364,
     1455
-   ]
+   ],
+   "en": "One stamp, one tennis court."
   },
   {
    "t": [
@@ -105,7 +107,8 @@
    "y": [
     1375,
     1447
-   ]
+   ],
+   "en": "Lights off, and the people inside play."
   },
   {
    "t": [
@@ -119,7 +122,8 @@
    "y": [
     1364,
     1455
-   ]
+   ],
+   "en": "She hit one a little too hard."
   },
   {
    "t": [
@@ -133,7 +137,8 @@
    "y": [
     1369,
     1451
-   ]
+   ],
+   "en": "It flew next door, and next door returned it."
   },
   {
    "t": [
@@ -147,7 +152,8 @@
    "y": [
     1364,
     1458
-   ]
+   ],
+   "en": "And so it went, stamp to stamp."
   },
   {
    "t": [
@@ -161,7 +167,8 @@
    "y": [
     1358,
     1462
-   ]
+   ],
+   "en": "Even the edges got bent."
   },
   {
    "t": [
@@ -175,7 +182,8 @@
    "y": [
     1364,
     1455
-   ]
+   ],
+   "en": "Hit by the postmark? That's out."
   },
   {
    "t": [
@@ -189,7 +197,8 @@
    "y": [
     1358,
     1462
-   ]
+   ],
+   "en": "Lights on. Everybody, places."
   },
   {
    "t": [
@@ -203,7 +212,8 @@
    "y": [
     1369,
     1451
-   ]
+   ],
+   "en": "Nineteen courts. One stamp missing."
   },
   {
    "t": [
@@ -217,7 +227,8 @@
    "y": [
     1369,
     1451
-   ]
+   ],
+   "en": "What does the one near you look like?"
   }
  ],
  "labels": [],
@@ -255,8 +266,13 @@
    49.5
   ]
  ],
- "ig": "我有一本集郵冊，一張郵票是一座球場。\n\n關燈以後，裡面的人會自己打起球來。\n球從這張飛到那張，齒孔都撞歪了。\n還有一球剛好被郵戳蓋到，算界外。\n\n一開燈，大家又站得好好的。\n\n十九座球場，還缺一張。\n你家那座，長什麼樣子？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #郵票 #集郵",
+ "ig": "我有一本集郵冊，一張郵票是一座球場。\n\n關燈以後，裡面的人會自己打起球來。\n球從這張飛到那張，齒孔都撞歪了。\n還有一球剛好被郵戳蓋到，算界外。\n\n一開燈，大家又站得好好的。\n\n十九座球場，還缺一張。\n你家那座，長什麼樣子？\n\nAn album where every stamp is a tennis court. Lights off, and they start to play. Lights on, and everyone's standing perfectly still 📮 One stamp is still missing: yours.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #郵票 #集郵",
  "threads": "我的集郵冊，關燈以後裡面的人會自己打球。\n球從這張飛到那張，齒孔都撞歪了。\n\n十九座球場，還缺一張。你家那座，長什麼樣子？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "c8844f703dfa2c80111b8b72197d9cd3454ffa97",
+ "en": {
+  "title": "The people on these stamps play tennis?",
+  "ig": "An album where every stamp is a tennis court. Lights off, and they start to play. Lights on, and everyone's standing perfectly still 📮 One stamp is still missing: yours."
+ }
 }
