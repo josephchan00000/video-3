@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Why does your one-hander go crooked?"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1396,
     1475
-   ]
+   ],
+   "en": "A one-hander gives you just one cut."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1393,
     1478
-   ]
+   ],
+   "en": "Take it back like a hand on a sword."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1390,
     1482
-   ]
+   ],
+   "en": "Open your chest early, and the cut goes off."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1409,
     1494
-   ]
+   ],
+   "en": "At contact, your chest stays sideways."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1398,
     1505
-   ]
+   ],
+   "en": "Your other hand pulls back."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1226,
     1470
-   ]
+   ],
+   "en": "Meet it 19 cm further out than two hands."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1382,
     1489
-   ]
+   ],
+   "en": "One draw, all the way."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1402,
     1470
-   ]
+   ],
+   "en": "Today: hold three seconds, check your chest."
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     1344,
     1527
-   ]
+   ],
+   "en": "Sword away."
   }
  ],
  "labels": [
@@ -252,7 +262,7 @@
    47.33
   ]
  ],
- "ig": "單手反拍跟拔刀一樣，只有一次機會。最常見的錯，是球還沒到，胸口就先打開了。\n\n① 收拍：慣用手握好，另一隻手扶著拍頸，肩膀側對來球\n② 碰球點要更前面。研究量過：單手在身體前面 59 公分，雙手是 40 公分，差了 19 公分\n③ 碰球那一刻胸口還是側的，另一隻手往後拉，身體才不會跟著轉開\n\n今天就練：打完停三秒，低頭看胸口朝哪。朝側邊就對了，朝球網就是開太早。\n\n你是單手反拍，還是雙手反拍？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #單手反拍 #反拍",
+ "ig": "單手反拍跟拔刀一樣，只有一次機會。最常見的錯，是球還沒到，胸口就先打開了。\n\n① 收拍：慣用手握好，另一隻手扶著拍頸，肩膀側對來球\n② 碰球點要更前面。研究量過：單手在身體前面 59 公分，雙手是 40 公分，差了 19 公分\n③ 碰球那一刻胸口還是側的，另一隻手往後拉，身體才不會跟著轉開\n\n今天就練：打完停三秒，低頭看胸口朝哪。朝側邊就對了，朝球網就是開太早。\n\n你是單手反拍，還是雙手反拍？\n\nA one-handed backhand is like drawing a sword: you get one cut ⚔️ Keep your chest sideways at contact and pull the other hand back.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #單手反拍 #反拍",
  "threads": "單手反拍打歪，通常是胸口先打開了。\n\n碰球點要比雙手反拍再前面 19 公分，另一隻手往後拉，胸口就會留在側面。打完停三秒，看胸口朝哪就知道。\n\n你是單手派還是雙手派？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -272,5 +282,10 @@
    "練習用的口訣，不是論文數字"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "3cc7232ce7a6244bb68233d0f697da0a7133651e",
+ "en": {
+  "title": "Why does your one-hander go crooked?",
+  "ig": "A one-handed backhand is like drawing a sword: you get one cut ⚔️ Keep your chest sideways at contact and pull the other hand back."
+ }
 }

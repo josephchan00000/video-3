@@ -77,7 +77,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "How good is he? Read the back label"
   },
   {
    "t": [
@@ -91,7 +92,8 @@
    "y": [
     1386,
     1473
-   ]
+   ],
+   "en": "The front always says \"extra strong.\""
   },
   {
    "t": [
@@ -105,7 +107,8 @@
    "y": [
     1382,
     1478
-   ]
+   ],
+   "en": "The real ingredients are on the back."
   },
   {
    "t": [
@@ -119,7 +122,8 @@
    "y": [
     1382,
     1478
-   ]
+   ],
+   "en": "Five minutes of warm-up is plenty."
   },
   {
    "t": [
@@ -133,7 +137,8 @@
    "y": [
     1390,
     1470
-   ]
+   ],
+   "en": "Pro points: 70% end within four shots."
   },
   {
    "t": [
@@ -147,7 +152,8 @@
    "y": [
     1386,
     1474
-   ]
+   ],
+   "en": "Find out mid-match, and it's too late."
   },
   {
    "t": [
@@ -161,7 +167,8 @@
    "y": [
     1378,
     1485
-   ]
+   ],
+   "en": "Ball one: right at the middle of him."
   },
   {
    "t": [
@@ -175,7 +182,8 @@
    "y": [
     1378,
     1485
-   ]
+   ],
+   "en": "See which side he hides behind."
   },
   {
    "t": [
@@ -189,7 +197,8 @@
    "y": [
     1378,
     1485
-   ]
+   ],
+   "en": "Ball two high, ball three low."
   },
   {
    "t": [
@@ -203,7 +212,8 @@
    "y": [
     1382,
     1478
-   ]
+   ],
+   "en": "Remember which one comes back short."
   },
   {
    "t": [
@@ -217,7 +227,8 @@
    "y": [
     1386,
     1474
-   ]
+   ],
+   "en": "Ball four short. Watch his first step."
   },
   {
    "t": [
@@ -231,7 +242,8 @@
    "y": [
     1382,
     1478
-   ]
+   ],
+   "en": "Last, watch his face when he misses."
   },
   {
    "t": [
@@ -245,7 +257,8 @@
    "y": [
     1382,
     1478
-   ]
+   ],
+   "en": "Next warm-up, send these four."
   },
   {
    "t": [
@@ -259,7 +272,8 @@
    "y": [
     1374,
     1486
-   ]
+   ],
+   "en": "Four balls, one face."
   },
   {
    "t": [
@@ -273,7 +287,8 @@
    "y": [
     1374,
     1486
-   ]
+   ],
+   "en": "They're scanning you too."
   },
   {
    "t": [
@@ -287,7 +302,8 @@
    "y": [
     1382,
     1481
-   ]
+   ],
+   "en": "May contain traces of backhand."
   }
  ],
  "labels": [
@@ -418,7 +434,7 @@
    59.79
   ]
  ],
- "ig": "每個對手，包裝正面都寫「超強」。\n真正的成分，印在背面🏷️\n\n熱身最多五分鐘，剛好夠你看完：\n\n① 一顆打他正中間：看他躲去用哪一面，另一面就是弱的\n② 一顆高、一顆低：哪一顆回得短，比賽就多給那一種\n③ 一顆放短：看他第一步是往前衝，還是用滑的\n④ 他漏接的時候，看他的臉\n\n為什麼要趁熱身？職業比賽十分裡有七分，四拍內就結束。打到一半才發現，太晚了。\n\n你的背面會寫什麼：反拍微量，還是請勿搖晃？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球戰術",
+ "ig": "每個對手，包裝正面都寫「超強」。\n真正的成分，印在背面🏷️\n\n熱身最多五分鐘，剛好夠你看完：\n\n① 一顆打他正中間：看他躲去用哪一面，另一面就是弱的\n② 一顆高、一顆低：哪一顆回得短，比賽就多給那一種\n③ 一顆放短：看他第一步是往前衝，還是用滑的\n④ 他漏接的時候，看他的臉\n\n為什麼要趁熱身？職業比賽十分裡有七分，四拍內就結束。打到一半才發現，太晚了。\n\n你的背面會寫什麼：反拍微量，還是請勿搖晃？\n\nEvery opponent says \"extra strong\" on the front 🏷️ Use the warm-up to read the back: one ball at the body, one high, one low, one short.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球戰術",
  "threads": "每個對手，正面都寫「超強」，成分印在背面。\n\n熱身先送四顆：中間、高、低、短。\n再看一眼他漏接時的臉。\n\n你的標示會寫「反拍微量」，還是「請勿搖晃」？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -442,5 +458,10 @@
    "The Christian Science Monitor，1981-07-23：熱身時送幾顆短的、幾顆深的，看他哪裡猶豫"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "3cc7232ce7a6244bb68233d0f697da0a7133651e",
+ "en": {
+  "title": "How good is he? Read the back label",
+  "ig": "Every opponent says \"extra strong\" on the front 🏷️ Use the warm-up to read the back: one ball at the body, one high, one low, one short."
+ }
 }
