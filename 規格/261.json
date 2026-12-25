@@ -41,7 +41,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "They fought today. Why not go home?"
   },
   {
    "t": [
@@ -55,7 +56,8 @@
    "y": [
     1390,
     1490
-   ]
+   ],
+   "en": "Half past two in the morning."
   },
   {
    "t": [
@@ -69,7 +71,8 @@
    "y": [
     1392,
     1488
-   ]
+   ],
+   "en": "Three bosses. Three tables."
   },
   {
    "t": [
@@ -83,7 +86,8 @@
    "y": [
     1390,
     1490
-   ]
+   ],
+   "en": "They just played this afternoon."
   },
   {
    "t": [
@@ -97,7 +101,8 @@
    "y": [
     1390,
     1490
-   ]
+   ],
+   "en": "Nobody says a word."
   },
   {
    "t": [
@@ -111,7 +116,8 @@
    "y": [
     1390,
     1490
-   ]
+   ],
+   "en": "Nobody wants to leave first."
   },
   {
    "t": [
@@ -125,7 +131,8 @@
    "y": [
     1390,
     1490
-   ]
+   ],
+   "en": "The owner turned off half the lights."
   },
   {
    "t": [
@@ -139,7 +146,8 @@
    "y": [
     1390,
     1490
-   ]
+   ],
+   "en": "Then he brought out three more bowls."
   },
   {
    "t": [
@@ -153,7 +161,8 @@
    "y": [
     1390,
     1490
-   ]
+   ],
+   "en": "Excuse me, are you closed?"
   }
  ],
  "labels": [],
@@ -195,8 +204,13 @@
    50.75
   ]
  ],
- "ig": "半夜兩點半，街角的麵店。\n\n三個頭目，三張桌子，下午才剛打過。\n沒有人說話，也沒有人要先走。\n老闆關了一半的燈，然後又端來三碗。\n\n比賽場上的人，也會一個人吃宵夜。\n\n你半夜睡不著的時候，都去哪裡坐？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #深夜麵店 #兩點半",
+ "ig": "半夜兩點半，街角的麵店。\n\n三個頭目，三張桌子，下午才剛打過。\n沒有人說話，也沒有人要先走。\n老闆關了一半的燈，然後又端來三碗。\n\n比賽場上的人，也會一個人吃宵夜。\n\n你半夜睡不著的時候，都去哪裡坐？\n\n2:30 a.m. at the noodle shop on the corner 🍜 Three bosses, three tables, and they played each other just this afternoon. Nobody talks, and nobody leaves first. The owner turned off half the lights, then brought out three more bowls. Where do you go when you can't sleep?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #深夜麵店 #兩點半",
  "threads": "半夜兩點半的麵店，三個下午才打過的人，各坐一桌。\n\n老闆關了一半的燈，還是沒有人走。\n\n你半夜睡不著都去哪裡坐？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "2136f9c08562a0ce8798440d062d635c41566222",
+ "en": {
+  "title": "They fought today. Why not go home?",
+  "ig": "2:30 a.m. at the noodle shop on the corner 🍜 Three bosses, three tables, and they played each other just this afternoon. Nobody talks, and nobody leaves first. The owner turned off half the lights, then brought out three more bowls. Where do you go when you can't sleep?"
+ }
 }
