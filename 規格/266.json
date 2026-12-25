@@ -77,7 +77,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Where do all the lost tennis balls go?"
   },
   {
    "t": [
@@ -91,7 +92,8 @@
    "y": [
     1372,
     1475
-   ]
+   ],
+   "en": "This mailbox takes everything."
   },
   {
    "t": [
@@ -105,7 +107,8 @@
    "y": [
     1377,
     1470
-   ]
+   ],
+   "en": "This month, it got twelve balls."
   },
   {
    "t": [
@@ -119,7 +122,8 @@
    "y": [
     1377,
     1470
-   ]
+   ],
+   "en": "Every one of them wrote home."
   },
   {
    "t": [
@@ -130,7 +134,8 @@
    "need": 2.75,
    "words": 9,
    "text": "主人，對不起，我出界了。",
-   "y": null
+   "y": null,
+   "en": "Dear owner, sorry I went out."
   },
   {
    "t": [
@@ -141,7 +146,8 @@
    "need": 2.0,
    "words": 6,
    "text": "可是，是你打的。",
-   "y": null
+   "y": null,
+   "en": "But you're the one who hit me."
   },
   {
    "t": [
@@ -152,7 +158,8 @@
    "need": 2.5,
    "words": 8,
    "text": "你說，再打最後一顆。",
-   "y": null
+   "y": null,
+   "en": "You said, \"Just one last ball.\""
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "need": 1.8,
    "words": 5,
    "text": "那是三年前。",
-   "y": null
+   "y": null,
+   "en": "That was three years ago."
   },
   {
    "t": [
@@ -174,7 +182,8 @@
    "need": 2.0,
    "words": 6,
    "text": "主人，我不想你。",
-   "y": null
+   "y": null,
+   "en": "Dear owner, I don't miss you."
   },
   {
    "t": [
@@ -185,7 +194,8 @@
    "need": 1.8,
    "words": 3,
    "text": "我想狗。",
-   "y": null
+   "y": null,
+   "en": "I miss the dog."
   },
   {
    "t": [
@@ -196,7 +206,8 @@
    "need": 3.0,
    "words": 10,
    "text": "發球前，不要拍我十一下。",
-   "y": null
+   "y": null,
+   "en": "Stop bouncing me 11 times before you serve."
   },
   {
    "t": [
@@ -207,7 +218,8 @@
    "need": 1.8,
    "words": 3,
    "text": "我會暈。",
-   "y": null
+   "y": null,
+   "en": "I get dizzy."
   },
   {
    "t": [
@@ -221,7 +233,8 @@
    "y": [
     1369,
     1491
-   ]
+   ],
+   "en": "Have you seen my ball?"
   },
   {
    "t": [
@@ -235,7 +248,8 @@
    "y": [
     1369,
     1491
-   ]
+   ],
+   "en": "…No."
   },
   {
    "t": [
@@ -249,7 +263,8 @@
    "y": [
     1370,
     1477
-   ]
+   ],
+   "en": "It got quiet inside for three seconds."
   },
   {
    "t": [
@@ -260,7 +275,8 @@
    "need": 2.0,
    "words": 6,
    "text": "我在這裡很好，",
-   "y": null
+   "y": null,
+   "en": "I'm happy here."
   },
   {
    "t": [
@@ -271,7 +287,8 @@
    "need": 2.0,
    "words": 6,
    "text": "請不要來找我。",
-   "y": null
+   "y": null,
+   "en": "Please don't come looking for me."
   }
  ],
  "labels": [
@@ -336,8 +353,13 @@
    55.29
   ]
  ],
- "ig": "球場對面有一個郵筒，什麼都收，包括打歪的球。\n\n這個月收了十二顆。每一顆都很有禮貌，寫了信回家。\n\n「主人，對不起，我出界了。可是，是你打的。」\n「你說再打最後一顆。那是三年前。」\n「我不想你。我想狗。」\n\n失主有來問，郵筒說沒有。\n\n你打不見的那顆球，會寫什麼給你？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #打不見的球 #寫信",
+ "ig": "球場對面有一個郵筒，什麼都收，包括打歪的球。\n\n這個月收了十二顆。每一顆都很有禮貌，寫了信回家。\n\n「主人，對不起，我出界了。可是，是你打的。」\n「你說再打最後一顆。那是三年前。」\n「我不想你。我想狗。」\n\n失主有來問，郵筒說沒有。\n\n你打不見的那顆球，會寫什麼給你？\n\nThis mailbox takes everything, even lost tennis balls. Twelve this month, and every one of them wrote a letter home. \"I don't miss you. I miss the dog.\" 📮\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #打不見的球 #寫信",
  "threads": "打不見的球都寫了信回家。\n\n第一封：「主人，對不起，我出界了。可是，是你打的。」\n第七封：「我不想你。我想狗。」\n\n你打不見的那顆，會寫什麼給你？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "4ad5f83739270ed2a420b7aa122aa9587c4ab2c9",
+ "en": {
+  "title": "Where do all the lost tennis balls go?",
+  "ig": "This mailbox takes everything, even lost tennis balls. Twelve this month, and every one of them wrote a letter home. \"I don't miss you. I miss the dog.\" 📮"
+ }
 }
