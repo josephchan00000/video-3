@@ -85,7 +85,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Why did the alien give Earth 3 stars?"
   },
   {
    "t": [
@@ -99,7 +100,8 @@
    "y": [
     1358,
     1445
-   ]
+   ],
+   "en": "Hello to all my friends not on Earth."
   },
   {
    "t": [
@@ -113,7 +115,8 @@
    "y": [
     1341,
     1462
-   ]
+   ],
+   "en": "Today we're unboxing Earth."
   },
   {
    "t": [
@@ -127,7 +130,8 @@
    "y": [
     38,
     1462
-   ]
+   ],
+   "en": "Parking is expensive."
   },
   {
    "t": [
@@ -141,7 +145,8 @@
    "y": [
     1353,
     1450
-   ]
+   ],
+   "en": "The ground here keeps grabbing you."
   },
   {
    "t": [
@@ -155,7 +160,8 @@
    "y": [
     1353,
     1450
-   ]
+   ],
+   "en": "This is a traditional local activity."
   },
   {
    "t": [
@@ -169,7 +175,8 @@
    "y": [
     1361,
     1442
-   ]
+   ],
+   "en": "They keep a small fuzzy animal."
   },
   {
    "t": [
@@ -183,7 +190,8 @@
    "y": [
     1341,
     1462
-   ]
+   ],
+   "en": "...and then they hit it."
   },
   {
    "t": [
@@ -197,7 +205,8 @@
    "y": [
     1342,
     1461
-   ]
+   ],
+   "en": "Also, they can't count."
   },
   {
    "t": [
@@ -211,7 +220,8 @@
    "y": [
     1357,
     1446
-   ]
+   ],
+   "en": "Fifteen, thirty, forty. That's it."
   },
   {
    "t": [
@@ -225,7 +235,8 @@
    "y": [
     1349,
     1454
-   ]
+   ],
+   "en": "Zero points. They call it love."
   },
   {
    "t": [
@@ -239,7 +250,8 @@
    "y": [
     1341,
     1462
-   ]
+   ],
+   "en": "...I want zero points."
   },
   {
    "t": [
@@ -253,7 +265,8 @@
    "y": [
     1342,
     1461
-   ]
+   ],
+   "en": "The restroom is four light-years away."
   },
   {
    "t": [
@@ -267,7 +280,8 @@
    "y": [
     272,
     1442
-   ]
+   ],
+   "en": "On the last day, I rescued it."
   },
   {
    "t": [
@@ -281,7 +295,8 @@
    "y": [
     1341,
     1462
-   ]
+   ],
+   "en": "The locals are still swinging."
   },
   {
    "t": [
@@ -295,7 +310,8 @@
    "y": [
     1349,
     1454
-   ]
+   ],
+   "en": "Three stars. Bring your own ball."
   }
  ],
  "labels": [
@@ -422,8 +438,13 @@
    56.25
   ]
  ],
- "ig": "哈囉，地球以外的朋友們，今天開箱：地球👽\n\n停車很貴。\n這裡的地，會一直抓你。\n廁所很遠，四光年。\n\n當地人養了一顆毛茸茸的動物。\n……然後打牠。\n\n而且他們不會數數：十五、三十、四十，沒了。\n零分，他們說那是「愛」。\n\n最後一天，我把牠救出來了。\n三顆星。下次自備球。\n\n如果你是外星人，你會給地球幾顆星？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #旅遊vlog #外星人",
+ "ig": "哈囉，地球以外的朋友們，今天開箱：地球👽\n\n停車很貴。\n這裡的地，會一直抓你。\n廁所很遠，四光年。\n\n當地人養了一顆毛茸茸的動物。\n……然後打牠。\n\n而且他們不會數數：十五、三十、四十，沒了。\n零分，他們說那是「愛」。\n\n最後一天，我把牠救出來了。\n三顆星。下次自備球。\n\n如果你是外星人，你會給地球幾顆星？\n\nAn alien reviews planet Earth: expensive parking, sticky gravity, and the locals hit a small fuzzy animal for fun. ⭐⭐⭐ 👽\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #旅遊vlog #外星人",
  "threads": "外星人來地球玩，看到有人在打網球。\n\n他說：他們養了一顆毛茸茸的動物，然後打牠。\n還說零分就是「愛」，他也想要零分。\n\n你會給地球幾顆星？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "94e8ca3d22eba8e9b30c647cd7ce0efaa598a72d",
+ "en": {
+  "title": "Why did the alien give Earth 3 stars?",
+  "ig": "An alien reviews planet Earth: expensive parking, sticky gravity, and the locals hit a small fuzzy animal for fun. ⭐⭐⭐ 👽"
+ }
 }
