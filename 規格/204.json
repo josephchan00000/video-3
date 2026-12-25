@@ -41,7 +41,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "One ball flew for a year. Who scored?"
   },
   {
    "t": [
@@ -55,7 +56,8 @@
    "y": [
     1388,
     1500
-   ]
+   ],
+   "en": "In spring, he served."
   },
   {
    "t": [
@@ -69,7 +71,8 @@
    "y": [
     1388,
     1500
-   ]
+   ],
+   "en": "In summer, he returned it."
   },
   {
    "t": [
@@ -83,7 +86,8 @@
    "y": [
     1388,
     1500
-   ]
+   ],
+   "en": "In fall, it was still in the air."
   },
   {
    "t": [
@@ -97,7 +101,8 @@
    "y": [
     1388,
     1498
-   ]
+   ],
+   "en": "In winter, it landed."
   },
   {
    "t": [
@@ -111,7 +116,8 @@
    "y": [
     1388,
     1500
-   ]
+   ],
+   "en": "It didn't bounce."
   },
   {
    "t": [
@@ -125,7 +131,8 @@
    "y": [
     1388,
     1500
-   ]
+   ],
+   "en": "One year, one point."
   },
   {
    "t": [
@@ -139,7 +146,8 @@
    "y": [
     1388,
     1500
-   ]
+   ],
+   "en": "Next spring, it's your serve."
   }
  ],
  "labels": [],
@@ -173,8 +181,13 @@
    46.75
   ]
  ],
- "ig": "春天，他發球。\n夏天，他接到了。\n秋天，球還在天上。\n冬天，球落地。\n\n山上的球場，一年只打了一分。🌸🌿🍁❄️\n\n全片那顆球都在畫面同一個位置，換的是後面的一整年。\n\n你今年有哪一件事，也是花了四季才落地的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #四季 #動畫",
+ "ig": "春天，他發球。\n夏天，他接到了。\n秋天，球還在天上。\n冬天，球落地。\n\n山上的球場，一年只打了一分。🌸🌿🍁❄️\n\n全片那顆球都在畫面同一個位置，換的是後面的一整年。\n\n你今年有哪一件事，也是花了四季才落地的？\n\nHe served in spring. It landed in winter. One year on a mountain court, one single point 🌸🌿🍁❄️\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #四季 #動畫",
  "threads": "春天發球，夏天接到，秋天還在天上，冬天才落地。\n\n山上的球場，一年只打了一分。🌸🌿🍁❄️\n\n你今年有哪一件事，也是花了四季才落地的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "272d413b5d0e35dfa26839a3d2c423f81862c069",
+ "en": {
+  "title": "One ball flew for a year. Who scored?",
+  "ig": "He served in spring. It landed in winter. One year on a mountain court, one single point 🌸🌿🍁❄️"
+ }
 }
