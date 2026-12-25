@@ -65,7 +65,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Nobody could pull him out. Did they ask?"
   },
   {
    "t": [
@@ -79,7 +80,8 @@
    "y": [
     1337,
     1418
-   ]
+   ],
+   "en": "This sword has been stuck for 300 years."
   },
   {
    "t": [
@@ -93,7 +95,8 @@
    "y": [
     1325,
     1430
-   ]
+   ],
+   "en": "The king tried. Nothing."
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "y": [
     1333,
     1422
-   ]
+   ],
+   "en": "Five people pulled together. Nothing."
   },
   {
    "t": [
@@ -121,7 +125,8 @@
    "y": [
     1325,
     1430
-   ]
+   ],
+   "en": "Everybody kept pulling."
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "y": [
     1325,
     1430
-   ]
+   ],
+   "en": "Nobody ever asked him."
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "y": [
     1325,
     1430
-   ]
+   ],
+   "en": "He has a tennis match at three."
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "y": [
     1314,
     1441
-   ]
+   ],
+   "en": "Excuse me, I'm late."
   }
  ],
  "labels": [],
@@ -193,8 +201,13 @@
    46.92
   ]
  ],
- "ig": "這把劍，在石頭裡三百年了。\n\n國王拔過，沒有用。\n五個人一起拔，也沒有用。\n\n大家都在拔，沒有人問過他。\n\n……他三點，約了人打球。\n\n「借過，我遲到了。」🗡️🎾\n\n有些人不是出不來，是你沒說要幹嘛。\n傳給那個只有打球才肯出門的朋友。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #傳說 #打球",
+ "ig": "這把劍，在石頭裡三百年了。\n\n國王拔過，沒有用。\n五個人一起拔，也沒有用。\n\n大家都在拔，沒有人問過他。\n\n……他三點，約了人打球。\n\n「借過，我遲到了。」🗡️🎾\n\n有些人不是出不來，是你沒說要幹嘛。\n傳給那個只有打球才肯出門的朋友。\n\nThree hundred years in the stone, and nobody asked what he wanted. He had tennis at three. 🗡️🎾\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #傳說 #打球",
  "threads": "這把劍在石頭裡三百年，國王拔過，五個人一起拔過，都沒有用。\n\n今天他自己走出來了。\n因為三點約了人打球。\n\n「借過，我遲到了。」\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "c213741644e97c20cec46e9f6cb46c86f05501d0",
+ "en": {
+  "title": "Nobody could pull him out. Did they ask?",
+  "ig": "Three hundred years in the stone, and nobody asked what he wanted. He had tennis at three. 🗡️🎾"
+ }
 }
