@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Typhoon outside. What are they playing?"
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "need": 2.0,
    "words": 6,
    "text": "今天，放颱風假。",
-   "y": null
+   "y": null,
+   "en": "Typhoon day. No work, no school."
   },
   {
    "t": [
@@ -95,7 +97,8 @@
    "need": 1.8,
    "words": 5,
    "text": "球場，飛走了。",
-   "y": null
+   "y": null,
+   "en": "There goes the court."
   },
   {
    "t": [
@@ -106,7 +109,8 @@
    "need": 1.8,
    "words": 5,
    "text": "那就，在家打。",
-   "y": null
+   "y": null,
+   "en": "Fine. We'll play at home."
   },
   {
    "t": [
@@ -117,7 +121,8 @@
    "need": 2.0,
    "words": 6,
    "text": "一人一隻拖鞋。",
-   "y": null
+   "y": null,
+   "en": "One slipper each."
   },
   {
    "t": [
@@ -128,7 +133,8 @@
    "need": 3.0,
    "words": 10,
    "text": "外面十四級，裡面三比二。",
-   "y": null
+   "y": null,
+   "en": "Outside: force 14. Inside: 3–2."
   },
   {
    "t": [
@@ -139,7 +145,8 @@
    "need": 1.8,
    "words": 4,
    "text": "停電。繼續。",
-   "y": null
+   "y": null,
+   "en": "Power's out. Play on."
   },
   {
    "t": [
@@ -150,7 +157,8 @@
    "need": 1.8,
    "words": 3,
    "text": "風，停了。",
-   "y": null
+   "y": null,
+   "en": "The wind stops."
   },
   {
    "t": [
@@ -161,7 +169,8 @@
    "need": 2.5,
    "words": 8,
    "text": "……明天，正常上班上課。",
-   "y": null
+   "y": null,
+   "en": "…Work and school as usual tomorrow."
   }
  ],
  "labels": [],
@@ -195,8 +204,12 @@
    49.25
   ]
  ],
- "ig": "放颱風假。球場從窗戶外面飛走了。\n\n兩個人把沙發推開，曬衣繩當網子，一人一隻拖鞋。\n\n停電，點蠟燭，繼續打。\n\n然後，風停了。\n\n你最不想聽到的那句話，是不是也是這一句？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #颱風假 #藍白拖",
+ "ig": "放颱風假。球場從窗戶外面飛走了。\n\n兩個人把沙發推開，曬衣繩當網子，一人一隻拖鞋。\n\n停電，點蠟燭，繼續打。\n\n然後，風停了。\n\n你最不想聽到的那句話，是不是也是這一句？\n\nTyphoon day: no work, no school, and the court just flew past the window. So they play indoors, one slipper each. Then the wind stops. 🌀\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #颱風假 #藍白拖",
  "threads": "颱風天，球場飛走了，只好在客廳用拖鞋打。\n\n打到一半，風停了，電視亮了。\n\n你颱風假都在家做什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "en": {
+  "title": "Typhoon outside. What are they playing?",
+  "ig": "Typhoon day: no work, no school, and the court just flew past the window. So they play indoors, one slipper each. Then the wind stops. 🌀"
+ }
 }
