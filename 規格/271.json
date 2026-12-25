@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Two voices argue. The ball is long gone."
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1371,
     1497
-   ]
+   ],
+   "en": "Match point."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1221,
     1378
-   ]
+   ],
+   "en": "Drop shot!"
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1221,
     1378
-   ]
+   ],
+   "en": "Down the line!"
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1225,
     1374
-   ]
+   ],
+   "en": "Short!"
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1225,
     1374
-   ]
+   ],
+   "en": "Straight!"
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1149,
     1450
-   ]
+   ],
+   "en": "He's way back!"
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1158,
     1441
-   ]
+   ],
+   "en": "He's in the middle!"
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1161,
     1468
-   ]
+   ],
+   "en": "Listen to me!"
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     1174,
     1425
-   ]
+   ],
+   "en": "Last time you made him hit it out!"
   },
   {
    "t": [
@@ -209,7 +219,8 @@
    "y": [
     1174,
     1425
-   ]
+   ],
+   "en": "Last time you put it in the net!"
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "need": 1.8,
    "words": 0,
    "text": "…………",
-   "y": null
+   "y": null,
+   "en": "…"
   },
   {
    "t": [
@@ -234,7 +246,8 @@
    "y": [
     1371,
     1497
-   ]
+   ],
+   "en": "(The ball already went by)"
   },
   {
    "t": [
@@ -248,7 +261,8 @@
    "y": [
     1157,
     1472
-   ]
+   ],
+   "en": "I told you so."
   },
   {
    "t": [
@@ -262,7 +276,8 @@
    "y": [
     1307,
     1560
-   ]
+   ],
+   "en": "…So which of you is paying for this?"
   }
  ],
  "labels": [],
@@ -296,8 +311,13 @@
    52.67
   ]
  ],
- "ig": "賽末點，兩個聲音站在肩膀上。\n\n左邊：放小球！\n右邊：打直線！\n你上次害他出界！你上次害他下網！\n\n吵完的時候，球已經過去了。（戴耳機聽，左右耳各一個）\n\n你腦袋裡那兩個，最近在吵什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #賽末點 #內心小劇場",
+ "ig": "賽末點，兩個聲音站在肩膀上。\n\n左邊：放小球！\n右邊：打直線！\n你上次害他出界！你上次害他下網！\n\n吵完的時候，球已經過去了。（戴耳機聽，左右耳各一個）\n\n你腦袋裡那兩個，最近在吵什麼？\n\nMatch point, and there's a voice on each shoulder 😈 \"Drop shot!\" \"Down the line!\" By the time they're done arguing, the ball has already gone by. Wear headphones, one voice per ear.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #賽末點 #內心小劇場",
  "threads": "賽末點：\n\n左肩：放小球！\n右肩：打直線！\n\n吵完，球已經過去了。\n\n你腦袋裡那兩個，最近在吵什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "0d09acc3c6739de1bb1d229c9535a643140773cd",
+ "en": {
+  "title": "Two voices argue. The ball is long gone.",
+  "ig": "Match point, and there's a voice on each shoulder 😈 \"Drop shot!\" \"Down the line!\" By the time they're done arguing, the ball has already gone by. Wear headphones, one voice per ear."
+ }
 }
