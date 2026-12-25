@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Tennis balls used to be white. Why change?"
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1360,
     1463
-   ]
+   ],
+   "en": "Tennis balls used to be white."
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     1369,
     1451
-   ]
+   ],
+   "en": "Near a white line, the ball vanished."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1369,
     1451
-   ]
+   ],
+   "en": "Color TV came. Still hard to spot."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     1369,
     1454
-   ]
+   ],
+   "en": "Your turn: which one is clearest?"
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     1365,
     1458
-   ]
+   ],
+   "en": "In 1972, yellow was allowed."
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     1369,
     1451
-   ]
+   ],
+   "en": "Same ball. Which side do you see first?"
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     1372,
     1448
-   ]
+   ],
+   "en": "The oldest tournament waited until 1986."
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     1372,
     1448
-   ]
+   ],
+   "en": "That yellow was made for your screen."
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     1360,
     1463
-   ]
+   ],
+   "en": "The white one's in a museum now."
   }
  ],
  "labels": [
@@ -330,7 +340,7 @@
    46.08
   ]
  ],
- "ig": "以前的網球，是白的。\n\n電視上一碰到白線，球就不見了。\n彩色電視來了，還是很難找。\n\n一九七二年，規則才加上黃球，因為研究發現電視機前面的人比較看得到。\n最老的那個比賽，一直到一九八六年才換。\n\n所以現在那個黃，是給螢幕看的。\n\n你看到的網球，是黃色還是綠色？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球 #冷知識",
+ "ig": "以前的網球，是白的。\n\n電視上一碰到白線，球就不見了。\n彩色電視來了，還是很難找。\n\n一九七二年，規則才加上黃球，因為研究發現電視機前面的人比較看得到。\n最老的那個比賽，一直到一九八六年才換。\n\n所以現在那個黃，是給螢幕看的。\n\n你看到的網球，是黃色還是綠色？\n\nTennis balls were white until TV viewers kept losing them 📺 Yellow arrived in 1972. So, do you call it yellow or green?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球 #冷知識",
  "threads": "網球以前是白的，一九七二年為了電視才改成黃的。\n\n最老的比賽拖到一九八六年才換。你覺得網球是黃的還是綠的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -354,5 +364,9 @@
    "ITF 只核准黃色和白色（片中沒有說白球被禁止，只說現在在博物館，是玩笑）"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "en": {
+  "title": "Tennis balls used to be white. Why change?",
+  "ig": "Tennis balls were white until TV viewers kept losing them 📺 Yellow arrived in 1972. So, do you call it yellow or green?"
+ }
 }
