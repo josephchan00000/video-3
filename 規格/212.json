@@ -65,7 +65,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "3 a.m. at the store. Who's next?"
   },
   {
    "t": [
@@ -79,7 +80,8 @@
    "y": [
     1342,
     1447
-   ]
+   ],
+   "en": "3 a.m., convenience store."
   },
   {
    "t": [
@@ -93,7 +95,8 @@
    "y": [
     372,
     567
-   ]
+   ],
+   "en": "Ding-dong."
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "y": [
     1339,
     1446
-   ]
+   ],
+   "en": "\"One ball.\""
   },
   {
    "t": [
@@ -121,7 +125,8 @@
    "y": [
     374,
     565
-   ]
+   ],
+   "en": "Ding-dong."
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "y": [
     1346,
     1439
-   ]
+   ],
+   "en": "\"Onnne… baaall…\""
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "y": [
     369,
     570
-   ]
+   ],
+   "en": "Ding-dong."
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "y": [
     1339,
     1450
-   ]
+   ],
+   "en": "Also just the one ball."
   },
   {
    "t": [
@@ -177,7 +185,8 @@
    "y": [
     369,
     570
-   ]
+   ],
+   "en": "Ding-dong."
   },
   {
    "t": [
@@ -191,7 +200,8 @@
    "y": [
     1339,
     1446
-   ]
+   ],
+   "en": "\"…Thank you, come again.\""
   },
   {
    "t": [
@@ -205,7 +215,8 @@
    "y": [
     1346,
     1443
-   ]
+   ],
+   "en": "You meet all kinds at 3 a.m."
   },
   {
    "t": [
@@ -219,7 +230,8 @@
    "y": [
     1330,
     1459
-   ]
+   ],
+   "en": "\"Want that heated up?\""
   }
  ],
  "labels": [],
@@ -269,8 +281,13 @@
    47.33
   ]
  ],
- "ig": "凌晨三點，便利商店🏪\n\n叮咚。「一顆球。」\n叮咚。「一……顆……球……」\n叮咚。他，也只買一顆。\n叮咚。……？\n\n半夜三點，什麼人都有。\n\n「需要加熱嗎？」\n\n你半夜去便利商店，都買什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #便利商店 #大夜班",
+ "ig": "凌晨三點，便利商店🏪\n\n叮咚。「一顆球。」\n叮咚。「一……顆……球……」\n叮咚。他，也只買一顆。\n叮咚。……？\n\n半夜三點，什麼人都有。\n\n「需要加熱嗎？」\n\n你半夜去便利商店，都買什麼？\n\n3 a.m. at the convenience store. A ghost, a zombie and an astronaut walk in, and they all want the same thing: one tennis ball 🏪\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #便利商店 #大夜班",
  "threads": "凌晨三點的便利商店，每開一次門，就進來一個更奇怪的人。\n\n全部，只買一顆球。\n\n「需要加熱嗎？」\n\n你半夜都去買什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "ee8ae502b8122e82022d615ee20e94b5c3806b1a",
+ "en": {
+  "title": "3 a.m. at the store. Who's next?",
+  "ig": "3 a.m. at the convenience store. A ghost, a zombie and an astronaut walk in, and they all want the same thing: one tennis ball 🏪"
+ }
 }
