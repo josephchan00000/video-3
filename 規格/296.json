@@ -77,7 +77,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "How often do you replay the one you lost?"
   },
   {
    "t": [
@@ -91,7 +92,8 @@
    "y": [
     1369,
     1455
-   ]
+   ],
+   "en": "The last train. 11:52 p.m."
   },
   {
    "t": [
@@ -105,7 +107,8 @@
    "y": [
     1361,
     1463
-   ]
+   ],
+   "en": "He has the whole car to himself."
   },
   {
    "t": [
@@ -119,7 +122,8 @@
    "y": [
     1369,
     1455
-   ]
+   ],
+   "en": "He lost today's final to his brother."
   },
   {
    "t": [
@@ -133,7 +137,8 @@
    "y": [
     1361,
     1463
-   ]
+   ],
+   "en": "He left without shaking hands."
   },
   {
    "t": [
@@ -147,7 +152,8 @@
    "y": [
     1365,
     1458
-   ]
+   ],
+   "en": "The one in the window hasn't left yet."
   },
   {
    "t": [
@@ -161,7 +167,8 @@
    "y": [
     1361,
     1463
-   ]
+   ],
+   "en": "Into the net again."
   },
   {
    "t": [
@@ -175,7 +182,8 @@
    "y": [
     1361,
     1463
-   ]
+   ],
+   "en": "One more time."
   },
   {
    "t": [
@@ -189,7 +197,8 @@
    "y": [
     1361,
     1463
-   ]
+   ],
+   "en": "Out."
   },
   {
    "t": [
@@ -203,7 +212,8 @@
    "y": [
     1361,
     1463
-   ]
+   ],
+   "en": "Again."
   },
   {
    "t": [
@@ -217,7 +227,8 @@
    "y": [
     1361,
     1463
-   ]
+   ],
+   "en": "…It's in."
   },
   {
    "t": [
@@ -231,7 +242,8 @@
    "y": [
     1361,
     1463
-   ]
+   ],
+   "en": "But the score didn't change."
   },
   {
    "t": [
@@ -245,7 +257,8 @@
    "y": [
     1365,
     1458
-   ]
+   ],
+   "en": "In the last window, he doesn't swing."
   },
   {
    "t": [
@@ -259,7 +272,8 @@
    "y": [
     1369,
     1455
-   ]
+   ],
+   "en": "He walks up to the net and holds out his hand."
   },
   {
    "t": [
@@ -273,7 +287,8 @@
    "y": [
     1361,
     1463
-   ]
+   ],
+   "en": "Last stop."
   }
  ],
  "labels": [],
@@ -315,8 +330,13 @@
    56.0
   ]
  ],
- "ig": "輸球的人，都會在回家的車上把最後一球再打一次。\n\n第一次，掛網。\n第二次，出界。\n第三次終於進了，可是比數沒有變。\n\n小老弟輸給他哥，沒握手就自己先跑了。整節末班車只剩他一個，每一扇窗戶裡都還有另一個他，不肯走。\n\n最後一扇窗，他沒有打球。\n（順便說，第十秒，車廂最後面那扇門，你有看到嗎？）\n\n你輸過最放不下的一球，是哪一球？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #末班車 #兄弟",
+ "ig": "輸球的人，都會在回家的車上把最後一球再打一次。\n\n第一次，掛網。\n第二次，出界。\n第三次終於進了，可是比數沒有變。\n\n小老弟輸給他哥，沒握手就自己先跑了。整節末班車只剩他一個，每一扇窗戶裡都還有另一個他，不肯走。\n\n最後一扇窗，他沒有打球。\n（順便說，第十秒，車廂最後面那扇門，你有看到嗎？）\n\n你輸過最放不下的一球，是哪一球？\n\nEveryone replays the last point on the way home. Into the net. Out. Finally in, but the score never changes 🌙 In the last window, he walks up and offers his hand. Which point can't you let go of?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #末班車 #兄弟",
  "threads": "輸球的人都會在回家路上重打最後一球。\n\n他在車窗裡打了三次，第三次終於進了，可是比數沒有變。\n最後一扇窗，他沒有打，做了一件比贏更難的事。\n\n你最放不下的那一球，後來怎麼了？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "07f5931586dc13f6dcdb9a925471d681fef91f8c",
+ "en": {
+  "title": "How often do you replay the one you lost?",
+  "ig": "Everyone replays the last point on the way home. Into the net. Out. Finally in, but the score never changes 🌙 In the last window, he walks up and offers his hand. Which point can't you let go of?"
+ }
 }
