@@ -3,12 +3,12 @@
  "series": "霓虹網球教室",
  "ep": 70,
  "color": "#00F0FF",
- "name": "網球教室_分數是你自己寄給他的",
- "file": "影片/236_網球教室_分數是你自己寄給他的.mp4",
- "cover": "首圖/236_網球教室_分數是你自己寄給他的.jpg",
- "music": "音軌/236_網球教室_分數是你自己寄給他的_音樂.m4a",
- "sfx": "音軌/236_網球教室_分數是你自己寄給他的_音效.m4a",
- "key": "一直來",
+ "name": "他都沒動_分數是你送的",
+ "file": "影片/236_他都沒動_分數是你送的.mp4",
+ "cover": "首圖/236_他都沒動_分數是你送的.jpg",
+ "music": "音軌/236_他都沒動_分數是你送的_音樂.m4a",
+ "sfx": "音軌/236_他都沒動_分數是你送的_音效.m4a",
+ "key": "你送的",
  "size": [
   1080,
   1920
@@ -69,11 +69,12 @@
    ],
    "need": 4.0,
    "words": 14,
-   "text": "他躺著都沒動／分數為什麼一直來？",
+   "text": "他都沒動／分數是你送的",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "He didn't move. You gave him the points."
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "You hit this one out."
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     1374,
     1486
-   ]
+   ],
+   "en": "The point is out for delivery."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "The guy over there didn't even move."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     24,
     1487
-   ]
+   ],
+   "en": "Into the net: one package."
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     24,
     1487
-   ]
+   ],
+   "en": "Double fault: one more."
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     1386,
     1473
-   ]
+   ],
+   "en": "In amateur matches, 8 points out of 10"
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     1374,
     1486
-   ]
+   ],
+   "en": "are ones we send ourselves."
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     307,
     1474
-   ]
+   ],
+   "en": "Even for pros, 70% end in an error."
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     1374,
     1486
-   ]
+   ],
+   "en": "Want to send fewer? Go crosscourt."
   },
   {
    "t": [
@@ -213,7 +223,8 @@
    "y": [
     1386,
     1474
-   ]
+   ],
+   "en": "You get 1.4 more meters of court."
   },
   {
    "t": [
@@ -227,7 +238,8 @@
    "y": [
     1390,
     1470
-   ]
+   ],
+   "en": "Today: lose a point, write it down."
   },
   {
    "t": [
@@ -241,7 +253,8 @@
    "y": [
     1374,
     1490
-   ]
+   ],
+   "en": "Who was the sender?"
   },
   {
    "t": [
@@ -255,7 +268,8 @@
    "y": [
     1374,
     1486
-   ]
+   ],
+   "en": "Your point has been delivered."
   }
  ],
  "labels": [
@@ -419,7 +433,7 @@
    53.42
   ]
  ],
- "ig": "【配送通知】您寄出的「0-15」已由對手簽收📦\n\n打出界，一件。掛網，一件。雙誤，再一件。\n對面那位躺在椅子上，動都沒動。\n\n業餘比賽，十分裡大約有八分是自己送出去的。\n職業的也一樣，大滿貫有七成的分結束在失誤（包含被逼出來的）。\n\n① 想少寄，先走斜線：從角落到角落比直線多 1.4 公尺可以用\n② 今天就練：每丟一分記一筆，「我寄的」還是「他贏的」\n\n記完一盤，你就知道該練什麼了。\n你最常寄的是哪一種：出界、掛網，還是雙誤？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #宅配",
+ "ig": "【配送通知】您寄出的「0-15」已由對手簽收📦\n\n打出界，一件。掛網，一件。雙誤，再一件。\n對面那位躺在椅子上，動都沒動。\n\n業餘比賽，十分裡大約有八分是自己送出去的。\n職業的也一樣，大滿貫有七成的分結束在失誤（包含被逼出來的）。\n\n① 想少寄，先走斜線：從角落到角落比直線多 1.4 公尺可以用\n② 今天就練：每丟一分記一筆，「我寄的」還是「他贏的」\n\n記完一盤，你就知道該練什麼了。\n你最常寄的是哪一種：出界、掛網，還是雙誤？\n\nYour 0-15 has been signed for by your opponent 📦 One ball out, one in the net, one double fault, and he never got up from his chair. About 8 out of 10 amateur points are gifts like that. Go crosscourt for 1.4 more meters, and write down every point you lose. What do you send most often?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #宅配",
  "threads": "出界一件，掛網一件，雙誤再一件。\n對手躺著，動都沒動，分數一直送到。\n\n業餘比賽十分裡大約有八分是自己寄出去的。\n你最常寄的是出界、掛網，還是雙誤？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -439,5 +453,10 @@
    "Howard Brody〈Unforced errors and error reduction in tennis〉，British Journal of Sports Medicine 2006：斜線來就斜線回，改變方向會增加出邊線的機會"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "371c652895b041c45bf307bb93a797c1a48e86f9",
+ "en": {
+  "title": "He didn't move. You gave him the points.",
+  "ig": "Your 0-15 has been signed for by your opponent 📦 One ball out, one in the net, one double fault, and he never got up from his chair. About 8 out of 10 amateur points are gifts like that. Go crosscourt for 1.4 more meters, and write down every point you lose. What do you send most often?"
+ }
 }

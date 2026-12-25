@@ -65,7 +65,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "A baguette who thinks too much to serve"
   },
   {
    "t": [
@@ -79,7 +80,8 @@
    "y": [
     1356,
     1463
-   ]
+   ],
+   "en": "I often wonder"
   },
   {
    "t": [
@@ -93,7 +95,8 @@
    "y": [
     1356,
     1463
-   ]
+   ],
+   "en": "why we must cross the net."
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "y": [
     1356,
     1463
-   ]
+   ],
+   "en": "The net is not a wall."
   },
   {
    "t": [
@@ -121,7 +125,8 @@
    "y": [
     1356,
     1463
-   ]
+   ],
+   "en": "The net is a question."
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "y": [
     1361,
     1459
-   ]
+   ],
+   "en": "She asked if I was ever going to play."
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "y": [
     1356,
     1463
-   ]
+   ],
+   "en": "I said, let me finish."
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "y": [
     1369,
     1450
-   ]
+   ],
+   "en": "Once it's over the net, it isn't mine."
   },
   {
    "t": [
@@ -177,7 +185,8 @@
    "y": [
     1356,
     1463
-   ]
+   ],
+   "en": "So let me think a little longer."
   },
   {
    "t": [
@@ -191,7 +200,8 @@
    "y": [
     1356,
     1463
-   ]
+   ],
+   "en": "…A little longer."
   },
   {
    "t": [
@@ -205,7 +215,8 @@
    "y": [
     1356,
     1463
-   ]
+   ],
+   "en": "…(He never served.)"
   }
  ],
  "labels": [],
@@ -247,8 +258,13 @@
    46.42
   ]
  ],
- "ig": "〈我為什麼要過網〉\n一部黑白片，主演：法棍。🥖\n\n我常常在想，人，為什麼要過網。\n網子，不是一面牆。網子，是一個問題。\n\n她問我，到底打不打。\n我說，先聽我說完。\n\n（四十年後）\n\n……（他沒有發球）\n\n標記一個，發球前想很久的朋友。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #法國電影 #文藝片",
+ "ig": "〈我為什麼要過網〉\n一部黑白片，主演：法棍。🥖\n\n我常常在想，人，為什麼要過網。\n網子，不是一面牆。網子，是一個問題。\n\n她問我，到底打不打。\n我說，先聽我說完。\n\n（四十年後）\n\n……（他沒有發球）\n\n標記一個，發球前想很久的朋友。\n\n\"Why Must I Cross the Net?\" A black-and-white film starring a baguette 🥖 The net is not a wall. The net is a question. She asked if he was ever going to play. He said, let me finish. Forty years later, he still hasn't served. Which friend of yours thinks this long before a serve?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #法國電影 #文藝片",
  "threads": "「網子，不是一面牆。網子，是一個問題。」\n\n她問他，到底打不打。\n他說，先聽我說完。\n\n……（四十年後，他還沒有發球）\n\n標記一個，發球前想很久的朋友。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "94f6f5aafda80e164f45a7c3c92d9cfc289e35a6",
+ "en": {
+  "title": "A baguette who thinks too much to serve",
+  "ig": "\"Why Must I Cross the Net?\" A black-and-white film starring a baguette 🥖 The net is not a wall. The net is a question. She asked if he was ever going to play. He said, let me finish. Forty years later, he still hasn't served. Which friend of yours thinks this long before a serve?"
+ }
 }
