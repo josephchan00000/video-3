@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "She finally woke up. Or did she?"
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1379,
     1471
-   ]
+   ],
+   "en": "She played three sets and fell asleep."
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "need": 1.8,
    "words": 4,
    "text": "還有一盤。",
-   "y": null
+   "y": null,
+   "en": "\"One more set.\""
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     1372,
     1478
-   ]
+   ],
+   "en": "Outside the door, a desert."
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     1372,
     1481
-   ]
+   ],
+   "en": "The ball is the moon."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     1375,
     1478
-   ]
+   ],
+   "en": "The whole crowd is her."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     1372,
     1481
-   ]
+   ],
+   "en": "One of them is asleep."
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     1300,
     1502
-   ]
+   ],
+   "en": "The ball falls down, but bounces up."
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     1375,
     1478
-   ]
+   ],
+   "en": "The score: a hundred years to love."
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     1372,
     1481
-   ]
+   ],
+   "en": "She swings with all her might…"
   },
   {
    "t": [
@@ -210,7 +220,8 @@
    "y": [
     1372,
     1478
-   ]
+   ],
+   "en": "Phew. Just a dream."
   },
   {
    "t": [
@@ -224,7 +235,8 @@
    "y": [
     1372,
     1481
-   ]
+   ],
+   "en": "…The lamp is the moon."
   },
   {
    "t": [
@@ -235,7 +247,8 @@
    "need": 2.0,
    "words": 6,
    "text": "醒醒，換你發球。",
-   "y": null
+   "y": null,
+   "en": "\"Wake up. It's your serve.\""
   }
  ],
  "labels": [],
@@ -281,8 +294,13 @@
    51.67
   ]
  ],
- "ig": "她打完三盤，睡著了。\n門自己開了：「還有一盤。」\n\n門外面是沙漠。\n球是月亮。\n觀眾全是她自己。（有一個睡著了）\n比數，一百年比零。\n\n還好，是夢。\n……燈，是月亮。\n\n你最近一次在夢裡也在做的事，是什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #做夢 #惡夢",
+ "ig": "她打完三盤，睡著了。\n門自己開了：「還有一盤。」\n\n門外面是沙漠。\n球是月亮。\n觀眾全是她自己。（有一個睡著了）\n比數，一百年比零。\n\n還好，是夢。\n……燈，是月亮。\n\n你最近一次在夢裡也在做的事，是什麼？\n\nThree sets, then sleep. The door opens: \"One more set.\" The ball is the moon, the whole crowd is her, and the score is a hundred years to love 🌙 What do you keep doing even in your dreams?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #做夢 #惡夢",
  "threads": "打完三盤，睡著了。\n夢魘開門說：「還有一盤。」\n\n比數一百年比零，嚇醒。\n……開燈，燈是月亮。\n\n你們會在夢裡繼續上班嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "1a3e3d077f1b8aff6ff3143ae3618d18b392e428",
+ "en": {
+  "title": "She finally woke up. Or did she?",
+  "ig": "Three sets, then sleep. The door opens: \"One more set.\" The ball is the moon, the whole crowd is her, and the score is a hundred years to love 🌙 What do you keep doing even in your dreams?"
+ }
 }
