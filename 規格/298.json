@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Back to the net. How does he return it?"
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1375,
     1473
-   ]
+   ],
+   "en": "The lob's over your head. No time to turn."
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     1375,
     1473
-   ]
+   ],
+   "en": "Run past it. Faster than the ball."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "Wait until it drops below your knees."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     247,
     1476
-   ]
+   ],
+   "en": "Feet apart. Short legs work, too."
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     247,
     1478
-   ]
+   ],
+   "en": "Hit it back between your legs."
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     247,
     1472
-   ]
+   ],
+   "en": "Flick up, or it won't clear the net."
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     17,
     1481
-   ]
+   ],
+   "en": "Got time? Hit a forehand."
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     17,
     1478
-   ]
+   ],
+   "en": "No time? Then use this one."
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "And don't forget to land in style."
   },
   {
    "t": [
@@ -213,7 +223,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "9.5. Half a point off for the landing."
   }
  ],
  "labels": [
@@ -520,7 +531,7 @@
    49.96
   ]
  ],
- "ig": "高球過頭，來不及轉身，還有一招。\n\n先跑過球，跑得比它快。等球落到膝蓋下面，兩腳打開，從兩腿中間往後打。拍子往上撥，球才過得了網。\n\n來得及轉身就正常打，真的來不及才用這招。\n\n三位評審的分數：10、10、8.5。平均九點五，落地扣半分。\n\n你在球場上試過胯下球嗎？有打過網嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #胯下擊球",
+ "ig": "高球過頭，來不及轉身，還有一招。\n\n先跑過球，跑得比它快。等球落到膝蓋下面，兩腳打開，從兩腿中間往後打。拍子往上撥，球才過得了網。\n\n來得及轉身就正常打，真的來不及才用這招。\n\n三位評審的分數：10、10、8.5。平均九點五，落地扣半分。\n\n你在球場上試過胯下球嗎？有打過網嗎？\n\nThe lob's over your head and there's no time to turn. Run past it, wait until it's below your knees, and flick it back between your legs 🎾 Three judges: 10, 10, 8.5. Have you ever got one over the net?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #胯下擊球",
  "threads": "胯下球的步驟：\n\n跑過球，等它掉到膝蓋下面，兩腳打開，從中間往後打。\n\n腿短也可以。落地好不好看，另外算。\n\n你試過嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -536,5 +547,10 @@
    "pickleballunion.com/how-to-hit-a-pickleball-tweener/"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "75a4ddcad4bbb0a8abf6b5243c97e81fbdbee525",
+ "en": {
+  "title": "Back to the net. How does he return it?",
+  "ig": "The lob's over your head and there's no time to turn. Run past it, wait until it's below your knees, and flick it back between your legs 🎾 Three judges: 10, 10, 8.5. Have you ever got one over the net?"
+ }
 }
