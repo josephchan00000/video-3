@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "All one line. What if it runs out?"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1363,
     1488
-   ]
+   ],
+   "en": "A line walks in."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1375,
     1473
-   ]
+   ],
+   "en": "It draws itself into a person."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1363,
     1485
-   ]
+   ],
+   "en": "It draws a net,"
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1363,
     1486
-   ]
+   ],
+   "en": "and then an opponent."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1363,
     1488
-   ]
+   ],
+   "en": "The end of the line is the ball."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1363,
     1485
-   ]
+   ],
+   "en": "Play."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "…The line is getting short."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1363,
     1486
-   ]
+   ],
+   "en": "But he didn't stop."
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     1363,
     1487
-   ]
+   ],
+   "en": "The line ran out."
   }
  ],
  "labels": [],
@@ -237,8 +247,13 @@
    46.33
   ]
  ],
- "ig": "一條線，走進來。\n它把自己，畫成一個人。\n畫了一張網，再畫一個對手。\n線頭，就是球。\n\n打著打著，線好像不太夠。\n可是他沒有停。\n\n線用完了。\n\n你有沒有一件事，明知道會用完，還是一直做？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #一筆畫 #動畫",
+ "ig": "一條線，走進來。\n它把自己，畫成一個人。\n畫了一張網，再畫一個對手。\n線頭，就是球。\n\n打著打著，線好像不太夠。\n可是他沒有停。\n\n線用完了。\n\n你有沒有一件事，明知道會用完，還是一直做？\n\nA line walks in and draws itself into a person 🖍️ It draws a net, then an opponent, and the end of the line is the ball. The line gets shorter and shorter, but he keeps playing. What do you keep doing, even though you know it will run out?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #一筆畫 #動畫",
  "threads": "整支影片只有一條線，從頭到尾沒有離開過紙。\n\n球每飛一次，他就少一點。\n\n你看出他是先少哪裡嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "d16c75204e0a4d2a837393281c3f86420345153d",
+ "en": {
+  "title": "All one line. What if it runs out?",
+  "ig": "A line walks in and draws itself into a person 🖍️ It draws a net, then an opponent, and the end of the line is the ball. The line gets shorter and shorter, but he keeps playing. What do you keep doing, even though you know it will run out?"
+ }
 }
