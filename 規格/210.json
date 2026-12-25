@@ -65,7 +65,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Captain, pirate, wind: all one voice"
   },
   {
    "t": [
@@ -79,7 +80,8 @@
    "y": [
     1311,
     1555
-   ]
+   ],
+   "en": "The drums roll. The show begins."
   },
   {
    "t": [
@@ -93,7 +95,8 @@
    "y": [
     1364,
     1495
-   ]
+   ],
+   "en": "Captain: Give me back my ball!"
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "y": [
     1307,
     1558
-   ]
+   ],
+   "en": "Pirate: Come and get it!"
   },
   {
    "t": [
@@ -121,7 +125,8 @@
    "y": [
     1367,
     1493
-   ]
+   ],
+   "en": "One hit: smoke."
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "y": [
     1367,
     1493
-   ]
+   ],
+   "en": "Two hits: fire."
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "y": [
     1321,
     1538
-   ]
+   ],
+   "en": "Fly!"
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "y": [
     1321,
     1538
-   ]
+   ],
+   "en": "Roll!"
   },
   {
    "t": [
@@ -177,7 +185,8 @@
    "y": [
     1311,
     1555
-   ]
+   ],
+   "en": "Captain, pirate, the wind, the fire:"
   },
   {
    "t": [
@@ -191,7 +200,8 @@
    "y": [
     1373,
     1487
-   ]
+   ],
+   "en": "he does every single voice."
   },
   {
    "t": [
@@ -205,7 +215,8 @@
    "y": [
     1311,
     1555
-   ]
+   ],
+   "en": "Who wins? Find out on the next ball."
   }
  ],
  "labels": [],
@@ -247,8 +258,13 @@
    49.0
   ]
  ],
- "ig": "鑼鼓一響，好戲開場。\n\n船長：還我球來！\n海盜：有本事，自己來拿！\n\n一拍，放煙。兩拍，噴火。\n飛天，翻滾，再一拍。\n\n後台只有一隻烏龜，\n船長、海盜、風聲、火聲，都是他一個人配的。\n\n欲知勝負如何，且看下一球。\n\n你押船長，還是押海盜？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #布袋戲 #掌中戲",
+ "ig": "鑼鼓一響，好戲開場。\n\n船長：還我球來！\n海盜：有本事，自己來拿！\n\n一拍，放煙。兩拍，噴火。\n飛天，翻滾，再一拍。\n\n後台只有一隻烏龜，\n船長、海盜、風聲、火聲，都是他一個人配的。\n\n欲知勝負如何，且看下一球。\n\n你押船長，還是押海盜？\n\nThe drums roll and the puppet show begins 🥁 Captain: \"Give me back my ball!\" Pirate: \"Come and get it!\" Backstage there's one turtle doing every voice, the wind and the fire too.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #布袋戲 #掌中戲",
  "threads": "掌中戲版的網球：一拍放煙，兩拍噴火。\n\n後台所有的聲音，都是同一隻烏龜配的。\n\n你押船長，還是押海盜？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "d945803bb4df92ca4d0da2ae3ed310ec3a60becd",
+ "en": {
+  "title": "Captain, pirate, wind: all one voice",
+  "ig": "The drums roll and the puppet show begins 🥁 Captain: \"Give me back my ball!\" Pirate: \"Come and get it!\" Backstage there's one turtle doing every voice, the wind and the fire too."
+ }
 }
