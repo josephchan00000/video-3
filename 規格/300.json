@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "20 penguins. Who's hatching the ball?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.0,
    "words": 6,
    "text": "盯住牠，別眨眼。",
-   "y": null
+   "y": null,
+   "en": "Lock on. Don't blink."
   },
   {
    "t": [
@@ -127,7 +129,8 @@
    "need": 1.8,
    "words": 1,
    "text": "停。",
-   "y": null
+   "y": null,
+   "en": "Stop."
   },
   {
    "t": [
@@ -138,7 +141,8 @@
    "need": 1.8,
    "words": 4,
    "text": "牠在幾號？",
-   "y": null
+   "y": null,
+   "en": "Which number is it?"
   },
   {
    "t": [
@@ -149,7 +153,8 @@
    "need": 1.8,
    "words": 3,
    "text": "十五號！",
-   "y": null
+   "y": null,
+   "en": "Number 15!"
   },
   {
    "t": [
@@ -160,7 +165,8 @@
    "need": 1.8,
    "words": 5,
    "text": "等等，它在動。",
-   "y": null
+   "y": null,
+   "en": "Wait, it's moving."
   },
   {
    "t": [
@@ -171,7 +177,8 @@
    "need": 2.25,
    "words": 7,
    "text": "記住剛剛的眼神。",
-   "y": null
+   "y": null,
+   "en": "Remember that stare of yours."
   },
   {
    "t": [
@@ -182,7 +189,8 @@
    "need": 2.75,
    "words": 9,
    "text": "打球，盯到揮完再抬頭。",
-   "y": null
+   "y": null,
+   "en": "In tennis, stare until your swing is done."
   }
  ],
  "labels": [],
@@ -216,7 +224,7 @@
    47.25
   ]
  ],
- "ig": "二十隻企鵝，只有一隻在孵球🐧\n\n你選幾號？先選好，再看答案。\n\n一共五關，越換越快。\n旁邊那十九隻，全部都在騙你的眼睛。\n\n打網球也是這樣：對手在跑、腳步在響，\n你的眼睛只能跟著一樣東西。\n\n下次打球，碰到球先別抬頭。\n盯著碰球的那個點，揮完再看球飛去哪。\n\n你是第幾關跟丟的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "二十隻企鵝，只有一隻在孵球🐧\n\n你選幾號？先選好，再看答案。\n\n一共五關，越換越快。\n旁邊那十九隻，全部都在騙你的眼睛。\n\n打網球也是這樣：對手在跑、腳步在響，\n你的眼睛只能跟著一樣東西。\n\n下次打球，碰到球先別抬頭。\n盯著碰球的那個點，揮完再看球飛去哪。\n\n你是第幾關跟丟的？\n\nTwenty penguins, but only one is hatching a ball 🐧 Pick a number before the answer. Five rounds, faster each time. Tennis is the same: keep your eyes on the contact point until you finish the swing.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰🐧\n\n二十隻企鵝，一隻在孵網球。\n五關，越換越快。\n\n我自己排的，我自己第四關就跟丟。\n\n打球也是輸在這裡：還沒碰到，眼睛就先跑了。\n碰球那個點，盯到揮完再抬頭。\n\n你選幾號？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -235,5 +243,10 @@
    "企鵝把網球當蛋孵",
    "劇情，沒有真的企鵝這樣"
   ]
- ]
+ ],
+ "zh": "a3e1e589d193c83c7d98e81a0cbea9c285c53a56",
+ "en": {
+  "title": "20 penguins. Who's hatching the ball?",
+  "ig": "Twenty penguins, but only one is hatching a ball 🐧 Pick a number before the answer. Five rounds, faster each time. Tennis is the same: keep your eyes on the contact point until you finish the swing."
+ }
 }
