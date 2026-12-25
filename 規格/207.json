@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "It hit your partner's head. Whose point?"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1376,
     1484
-   ]
+   ],
+   "en": "Tennis court is now in session."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1376,
     1484
-   ]
+   ],
+   "en": "Case one: it hits the net post"
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1376,
     1486
-   ]
+   ],
+   "en": "and bounces in."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     364,
     1487
-   ]
+   ],
+   "en": "It's good. Play on."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1376,
     1484
-   ]
+   ],
+   "en": "Case two: it clears the net,"
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1376,
     1484
-   ]
+   ],
+   "en": "then spins back over."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1376,
     1484
-   ]
+   ],
+   "en": "You may reach over and hit it."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1381,
     1479
-   ]
+   ],
+   "en": "Case three: it hits your partner's head"
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     1376,
     1484
-   ]
+   ],
+   "en": "and still lands in."
   },
   {
    "t": [
@@ -209,7 +219,8 @@
    "y": [
     391,
     1484
-   ]
+   ],
+   "en": "No good. You lose the point."
   },
   {
    "t": [
@@ -223,7 +234,8 @@
    "y": [
     1376,
     1484
-   ]
+   ],
+   "en": "Your partner will appeal."
   },
   {
    "t": [
@@ -237,7 +249,8 @@
    "y": [
     1376,
     1483
-   ]
+   ],
+   "en": "Court adjourned."
   }
  ],
  "labels": [
@@ -349,7 +362,7 @@
    40.79
   ]
  ],
- "ig": "規則法庭，開庭。\n\n第一案：打到網柱，又彈進場內。\n→ 有效，繼續打。\n\n第二案：球過了網，落地，又自己轉回去。\n→ 對手可以伸過網去打，不要碰到網就好。\n\n第三案：打到隊友的頭，還彈過去進了。\n→ 不算，你們失分。隊友表示要上訴。\n\n你們球場吵最久的，是哪一種球？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球規則 #雙打",
+ "ig": "規則法庭，開庭。\n\n第一案：打到網柱，又彈進場內。\n→ 有效，繼續打。\n\n第二案：球過了網，落地，又自己轉回去。\n→ 對手可以伸過網去打，不要碰到網就好。\n\n第三案：打到隊友的頭，還彈過去進了。\n→ 不算，你們失分。隊友表示要上訴。\n\n你們球場吵最久的，是哪一種球？\n\nTennis court is in session. A ball off the net post, a ball that spins back, and a ball off your partner's head. Which ones count? ⚖️\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球規則 #雙打",
  "threads": "打到隊友的頭，還彈過去進了，算不算？\n\n不算，而且是你們失分。\n\n你打中過隊友哪裡？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -365,5 +378,9 @@
    "USTA〈What’s the call: The ball hit my doubles partner〉（引 ITF 規則第 24 條）"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "en": {
+  "title": "It hit your partner's head. Whose point?",
+  "ig": "Tennis court is in session. A ball off the net post, a ball that spins back, and a ball off your partner's head. Which ones count? ⚖️"
+ }
 }
