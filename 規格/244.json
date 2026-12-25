@@ -85,7 +85,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Ever talked to the person across the way?"
   },
   {
    "t": [
@@ -99,7 +100,8 @@
    "y": [
     1361,
     1458
-   ]
+   ],
+   "en": "Two buildings, one street between them."
   },
   {
    "t": [
@@ -113,7 +115,8 @@
    "y": [
     1360,
     1460
-   ]
+   ],
+   "en": "He lives on the 12th floor."
   },
   {
    "t": [
@@ -127,7 +130,8 @@
    "y": [
     1360,
     1460
-   ]
+   ],
+   "en": "So does she."
   },
   {
    "t": [
@@ -141,7 +145,8 @@
    "y": [
     1361,
     1458
-   ]
+   ],
+   "en": "Every night at ten, he serves."
   },
   {
    "t": [
@@ -155,7 +160,8 @@
    "y": [
     1360,
     1460
-   ]
+   ],
+   "en": "The light comes over. She hits it back."
   },
   {
    "t": [
@@ -169,7 +175,8 @@
    "y": [
     1361,
     1458
-   ]
+   ],
+   "en": "No net. No score."
   },
   {
    "t": [
@@ -183,7 +190,8 @@
    "y": [
     1360,
     1460
-   ]
+   ],
+   "en": "They play in the rain, too."
   },
   {
    "t": [
@@ -197,7 +205,8 @@
    "y": [
     1361,
     1458
-   ]
+   ],
+   "en": "She doesn't know his name."
   },
   {
    "t": [
@@ -211,7 +220,8 @@
    "y": [
     1361,
     1458
-   ]
+   ],
+   "en": "Only that his backhand is weak."
   },
   {
    "t": [
@@ -225,7 +235,8 @@
    "y": [
     1361,
     1458
-   ]
+   ],
+   "en": "One night, his light didn't come on."
   },
   {
    "t": [
@@ -239,7 +250,8 @@
    "y": [
     1360,
     1460
-   ]
+   ],
+   "en": "…She went downstairs."
   }
  ],
  "labels": [],
@@ -281,8 +293,13 @@
    56.0
   ]
  ],
- "ig": "兩棟樓，隔一條馬路。\n\n他住十二樓，她也是。\n每天晚上十點，他先發球。\n光過來，她打回去。沒有網子，沒有比分，下雨也打。\n\n不知道他叫什麼名字，只知道他反拍很弱。\n\n那天，他的燈沒有亮。\n……她下樓了。\n\n你家對面那扇窗，住著什麼樣的人？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #都市傳說 #夜景",
+ "ig": "兩棟樓，隔一條馬路。\n\n他住十二樓，她也是。\n每天晚上十點，他先發球。\n光過來，她打回去。沒有網子，沒有比分，下雨也打。\n\n不知道他叫什麼名字，只知道他反拍很弱。\n\n那天，他的燈沒有亮。\n……她下樓了。\n\n你家對面那扇窗，住著什麼樣的人？\n\nTwo buildings, one street. Every night at ten they rally with light: no net, no score, no names 🌃 She only knows his backhand is weak. Then one night, his window stays dark.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #都市傳說 #夜景",
  "threads": "每天晚上十點，對面那棟的人會打一顆光過來。\n她打回去。\n\n不知道他叫什麼名字，只知道他反拍很弱。\n那天，他的燈沒有亮。\n\n你家對面那扇窗，住著什麼樣的人？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "4c529ecb18879caebe9c66a17b56be9c215b3588",
+ "en": {
+  "title": "Ever talked to the person across the way?",
+  "ig": "Two buildings, one street. Every night at ten they rally with light: no net, no score, no names 🌃 She only knows his backhand is weak. Then one night, his window stays dark."
+ }
 }
